@@ -124,7 +124,9 @@ The proof that your visual perception of the diagram had only a triggering role,
     {
       id: "section-3",
       title: "Section 3",
-      content: `3.0 The distinction between triggering and information-transmitting roles of sense-perception—were to forget what it looked like, who drew it, where you saw, or even that you saw it—it would have no effect on the geometrical truths that you learned that day. The reason is that those geometrical truths (e.g., area of a triangles = bh/2) were simply not part of the content of what your senses were telling you.
+      content: `3.0 Sense-perception as Cognitive Trigger
+
+were to forget what it looked like, who drew it, where you saw, or even that you saw it—it would have no effect on the geometrical truths that you learned that day. The reason is that those geometrical truths (e.g., area of a triangles = bh/2) were simply not part of the content of what your senses were telling you.
 
 By contrast, if you forget ever seeing the dog (described in the last section), you will forget the information that, on that occasion, your senses led you to have. The reason is that, in that context, your senses weren’t serving the purpose of jogging your ability to acquire knowledge in some non-sensory way (viz. through rational insight) but were themselves the bearers of the information learned.
 
