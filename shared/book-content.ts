@@ -1,3 +1,5 @@
+import type { BookContent } from "./schema";
+
 export const bookContent: BookContent = {
   title: "Epistemology",
   author: "J.-M. Kuczynski",

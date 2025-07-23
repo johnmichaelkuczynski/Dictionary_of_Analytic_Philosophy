@@ -1,36 +1,90 @@
 import { ScrollArea } from "@/components/ui/scroll-area";
 import { bookContent as paperContent } from "@shared/book-content";
 
-// Create a table of contents based on the current book content
+// Create a table of contents based on the Epistemology content
 const createTableOfContents = () => {
-  const tableOfContents: Array<{ id: string; title: string; level: number }> = [];
-  
-  paperContent.sections.forEach((section) => {
-    // Extract only main numbered sections (1.0, 2.0, 3.0, etc.) from the content
-    const lines = section.content.split('\n');
-    
-    lines.forEach((line, lineIndex) => {
-      const trimmedLine = line.trim();
-      // Match patterns like "1.0 Title", "2.0 Title", etc. (only main sections, not subsections)
-      const match = trimmedLine.match(/^(\d+\.0)\s+(.+)$/);
-      
-      if (match) {
-        const [, number, title] = match;
-        
-        // Create a unique ID based on the section number
-        const numberId = `section-${number.replace(/\./g, '-')}`;
-        
-        // Only add if title is substantial (not just a few words)
-        if (title.length > 5) {
-          tableOfContents.push({
-            id: numberId,
-            title: `${number} ${title}`,
-            level: 0 // All main sections at same level
-          });
-        }
-      }
-    });
-  });
+  const tableOfContents: Array<{ id: string; title: string; level: number }> = [
+    {
+      id: "section-1-0",
+      title: "1.0 The ambiguity of the word \"know\"",
+      level: 0
+    },
+    {
+      id: "section-1-1", 
+      title: "1.1 The philosophical meaning of the word \"know\"",
+      level: 1
+    },
+    {
+      id: "section-2-0",
+      title: "2.0 Knowledge as justified true belief",
+      level: 0
+    },
+    {
+      id: "section-2-1",
+      title: "2.1 What constitutes justification?",
+      level: 1
+    },
+    {
+      id: "section-2-2",
+      title: "2.2 Can testimony constitute a source of justification?",
+      level: 1
+    },
+    {
+      id: "section-2-2-1",
+      title: "2.2.1 A point concerning testimonial knowledge",
+      level: 2
+    },
+    {
+      id: "section-3-0",
+      title: "3.0 Knowledge as hyper-justified true belief",
+      level: 0
+    },
+    {
+      id: "section-3-1",
+      title: "3.1 Knowledge as non-accidentally justified true belief",
+      level: 1
+    },
+    {
+      id: "section-3-2",
+      title: "3.2 This position refined",
+      level: 1
+    },
+    {
+      id: "section-4-0",
+      title: "4.0 Conceptual (analytic) versus empirical (synthetic) knowledge",
+      level: 0
+    },
+    {
+      id: "section-4-1",
+      title: "4.1 More on the analytic-synthetic distinction",
+      level: 1
+    },
+    {
+      id: "section-5-0",
+      title: "5.0 Knowledge of specific facts versus knowledge of dependence-relations among facts",
+      level: 0
+    },
+    {
+      id: "section-6-0",
+      title: "6.0 Knowledge of the future, the past, and the merely possible",
+      level: 0
+    },
+    {
+      id: "section-6-1",
+      title: "6.1 Knowledge of the past",
+      level: 1
+    },
+    {
+      id: "section-6-2",
+      title: "6.2 Counterfactual knowledge",
+      level: 1
+    },
+    {
+      id: "section-7-0",
+      title: "7.0 Theoretical versus observational knowledge",
+      level: 0
+    }
+  ];
   
   return tableOfContents;
 };

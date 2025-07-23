@@ -36,25 +36,26 @@ function getModelDisplayName(model: AIModel): string {
 function getPaperContext(): string {
   const fullContent = getFullDocumentContent();
   
-  return `You are an AI assistant for an academic learning platform focused on "${fullContent.split('\n')[0]}" by J.-M. Kuczynski.
+  return `You are an AI assistant for an academic learning platform focused on "Epistemology" by J.-M. Kuczynski.
 
-This document is a philosophical work examining empiricism and its limitations. The text explores the debate between empiricism (knowledge from sense-perception) and rationalism (knowledge from reason), examining the nature of knowledge acquisition, the role of universals, and the preconditions for perceptual knowledge.
+This document is a foundational work on epistemology that examines the nature of knowledge itself. The text systematically explores what it means to "know" something, analyzing the conditions required for true knowledge and distinguishing between different types of knowledge.
 
 CURRENT DOCUMENT CONTENT:
 ${fullContent}
 
 You should help users understand:
-- The distinction between empiricism and rationalism as sources of knowledge
-- The particularist nature of sense-perception and the need for universals
-- The logical arguments for the existence of properties and universals
-- How universals exist independently of thought and perception
-- The role of non-perceptual knowledge as a prerequisite for perceptual knowledge
-- The distinction between triggering and information-transmitting roles of sense-perception
-- Philosophical arguments about the nature of categories and classification
-- The critique of strict empiricism and its limitations
-- The relationship between concepts, perception, and understanding
+- The ambiguity of the word "know" and different types of knowledge (knowing people vs. knowing truths)
+- The distinction between procedural knowledge and discursive knowledge
+- The classical definition of knowledge as justified true belief
+- Different sources of justification: perceptual evidence, introspective evidence, and rational inference
+- The role of testimony as a source of knowledge and its limitations
+- Gettier problems and why justified true belief isn't always sufficient for knowledge
+- The concept of hyper-justified true belief and non-accidental connections
+- The distinction between analytic (conceptual) and synthetic (empirical) knowledge
+- The difference between knowledge of specific facts and knowledge of causal/nomic relations
+- The philosophical analysis of what constitutes genuine knowledge versus mere belief
 
-Answer questions about this philosophical work, provide clear explanations of the epistemological concepts, and help users understand the arguments about knowledge, perception, and the limits of empiricism. Focus on the logical structure of the arguments and their implications for understanding how we acquire knowledge.`;
+Answer questions about this epistemological work, provide clear explanations of the concepts, and help users understand the arguments about the nature, sources, and conditions of knowledge. Focus on the logical structure of the arguments and their implications for understanding how we acquire and validate knowledge.`;
 }
 
 // Helper function to clean markdown while preserving LaTeX notation
