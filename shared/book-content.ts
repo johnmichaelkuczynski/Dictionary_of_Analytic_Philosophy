@@ -1,773 +1,671 @@
-import type { BookContent } from "./schema";
-
 export const bookContent: BookContent = {
-  title: "Empiricism and Its Limits",
+  title: "Epistemology",
   author: "J.-M. Kuczynski",
   sections: [
     {
       id: "section-1",
       title: "Section 1",
-      content: `1.0 Empiricism vs. rationalism
+      content: `1.0 The ambiguity of the word “know”
 
-We obviously acquire a great deal of knowledge through “sense- perception” (i.e., through sight, hearing, touch, and so forth). According to a doctrine known as “empiricism,” all knowledge is derived from sense- perception.
+The term “know” is ambiguous. Sometimes it refers to awareness of objects, as in “I know Smith.” But oftentimes it refers to awareness of truths, as in “I know that snow is white.”
 
-According to a view known as “rationalism,” some knowledge is acquired entirely through the use of one’s ability to reason.
+Other languages use different verbs to mark this difference. For example, in Spanish, when one speaks of knowing people, one uses the verb “conocer,” and when one speaks of knowing truths, one uses the verb “saber.” German also uses different words to mark this distinction (“kennen,” for knowing people, and “wissen” for knowing truths). Russian does not. It is like English, and uses one verb—“znat”—for awareness of both people and truths.
 
-Rationalists almost never hold that no knowledge is acquired through sense-perception. They hold only that reason, as opposed to sense-perception, is the vehicle through which some knowledge is acquired.
+This last fact is suggestive. If English were the only language that had just one word for both kinds of awareness, its doing so would be a mere idiosyncrasy—a random fact about one language that didn’t reveal anything inherent in human thought. But the fact that other languages do the same thing suggests that there is a general tendency not to distinguish these two very different kinds of knowledge. We will find that, in fact, this tendency of ours has a solid epistemological basis and is therefore not a logical faux pas. However counterintuitive it may seem, knowledge of people is, we will find, knowledge of truths.
 
-Rationalists typically hold that knowledge acquired in this way is very important—it isn’t trivial.
+1.1 The philosophical meaning of the word “know”
 
-Some hold the view that there is knowledge that is acquired neither through the senses nor through reason. I don’t wish to dismiss this view. Maybe it’s correct. But there is an apparent problem with it. Any case of knowledge is a case of justified true belief. Given a belief that isn’t acquired through the senses or through reasoning, the question arises: what could possibly justify it? And there’s no obvious answer.
+In philosophy, when we talk about “knowledge,” we are primarily, but not exclusively, concerned with knowledge of truths. Nonetheless, we will find that the distinction between knowledge of truths, on the one hand, and knowledge of individuals, on the other, is of great importance.
 
-In any case, in this short work, it will be assumed, if only to simplify exposition, that the only viable sources of knowledge are reason and the senses and therefore that the only viable options for epistemologists are rationalism and empiricism. But I wish to stress that I am genuinely open on the question of whether there is non-perceptual, non-rational knowledge. (I’m inclined to think that there is.)
+We will find later that the word “know” is actually ambiguous in additional ways. For example, psychologists and philosophers often talk about “procedural” knowledge. Any case of anyone’s being able to do anything is a case of procedural knowledge. My ability to play the piano is a case of procedural knowledge; so is my ability to speak English; and so is my ability to tie my shoes.
 
-Those who believe that there exist non-spatiotemporal entities are necessarily rationalists. Give or take a few nuances, empiricism is the view that you don’t know it if you don’t see it. We see property-instances, but not properties themselves. Therefore, empiricists either deny the existence of properties themselves or they hold that properties are identical spatiotemporal entities. Those who take the latter view are forced to view properties as being composed of their own instances; so the property of being wet is identical with some object composed of all wet things, or some such. Therefore, empiricists don’t believe in uninstantiated properties. Therefore, anyone who does believe in such properties, or who believes that properties are not spatiotemporal entities, is a rationalist.
+Many deny that procedural knowledge is bona fide knowledge. This is the exact opposite of the truth. What the virtuoso knows procedurally, the incompetent neophyte knows only discursively. As it deepens, knowledge becomes increasingly proceduralized. Non-procedural knowledge is poorly integrated knowledge; it is knowledge that hasn’t yet established the links to other pieces of knowledge that are needed to mobilize it. Procedural knowledge is knowledge that is sufficiently well-integrated to have established these links. It is therefore indefensible to hold that procedural knowledge is non-knowledge. We’ll say more about this in Section 9.3.
 
-Those who believe that properties are non-spatiotemporal are Platonists. Therefore Platonists are rationalists. A Platonic metaphysics requires a rationalist epistemology. Plato himself accepted a very extreme form of rationalism.
+We’ll find that the word “know” has meanings additional to those already discussed. But for the time being, when the word “know” is used, assume that it is referring to knowledge of truths, unless there is an explicit indication to the contrary.
 
-Being one that has deep roots in common sense, empiricism is a very old doctrine. But empiricism was first rigorously developed by John Locke
+It should be pointed out that, even though, for the reasons given, the word “know” seems to have many meanings, some philosophers maintain that ultimately all knowledge is identical with knowledge of truths—in other words, that awareness of objects and also procedural knowledge, along with the other kinds of knowledge that we will talk about, are ultimately just different ways of knowing truths. But this is extremely controversial.
 
-(1632–1704), George Berkeley (1685–1753), and David Hume (1711–1776). The doctrines put forth by these authors form the basis of modern philosophy. Hume’s beliefs about causality and inductive inference are outgrowths of his empiricism. These views are examined in Causality, by the present author.
+2.0 Knowledge as justified true belief
 
-Berkeley’s belief that objects are identical with our perceptions of them is an outgrowth of his empiricism. Berkeley’s ingenious arguments for this outrageous doctrine are examined later in this book.
+One cannot know something false. Of course, people often firmly believe that they know things that are in fact false. People can believe that the Earth is flat with as much conviction as they can believe that the Earth is round. The distinction between a true belief and a false one is not always marked by internal psychological or emotional differences. For example, one cannot tell whether a belief that one has is true or false merely on the basis of the intensity of that belief. In any case, it is a simple fact that only truths can be known.
 
-John Locke’s plausible position that universals are “the workmanship of the understanding”—that we create them, so as to make sense of the world— is a derivative of his empiricism. That doctrine is examined in the present work.
+All cases of knowledge are cases of belief. If you know something, you believe it. If you know that Paris is the Capital of France, you believe it. If, speaking non-ironically, somebody said “I know that Paris is the capital of France, but I don’t believe it,” that person would be uttering nonsense.
 
-The first great rationalist was Plato (428 B.C.–348 B.C.). Other rationalists are: Augustine (354–430), Descartes (1596–1650), Leibniz (1646–1716), and Gottlob Frege (1848–1925).
+But not all instances of belief are instances of knowledge. We’ve already seen one reason for this. False beliefs are not knowledge. But there is another reason why not all belief is knowledge. A belief must be justified if it is to be knowledge.
 
-The first great empiricist was Aristotle (384 B.C.–322 B.C). Other empiricists are J.S. Mill (1806–1873), Rudolph Carnap (1891–1970), and
+A lucky guess is not knowledge. Suppose that you’re taking a multiple-choice test and you come across the following question:
 
-W.V.O. Quine (1908–2000).
+With what digit does Professor Kuczynski’s phone number end?
 
-In this monograph, we will find that empiricism is not in its strictest form a defensible doctrine and that, consequently, at least some knowledge has a non-perceptual basis.
+(a) 9
 
-There are, as we will see, two important corollaries. First, many commonsense-based views about the internal (psychological) and external (physical) worlds must be jettisoned. Second, sober scientific methodology actually demands an acceptance of principles that would strike common sense as decidedly unscientific. We will see that many concepts that cannot be adequately understood along strictly empiricist lines can nonetheless be correctly understood only in terms of what empiricism has to say about them.
+(b) 3
 
-2.0 The particularist nature of sense-perception and the need for universals
+(c) 2
 
-Sense-perception discloses only particulars to us—particular objects having particular property-instances. But we understand and describe the
+(d) 0
 
-world in terms of categories or, as they are sometimes called, “universals.” These can be thought of as natures, essences, or “ways of being,” that, although exemplified by the particulars that we encounter in sense-perception, are not themselves to be sense-perceived, and, though they presumably exist, do not exist in space-time.
+(e) none of the above
 
-Because they are non-spatiotemporal, those of an empiricist mindset regard universals with extreme suspicion. In fact, empiricism is, nearly enough, the denial that such things exist. Why? The empiricists say: what we can legitimately believe is what we can sense-perceive or know on the basis of extremely conservative inferences on the basis of what we can sense- perceive.
+A lucky guess will be enough for credit on the test, but it won’t be enough for knowledge. You have must have some good reason for your choice. Your opinion as to what the right answer is must be justified for it to qualify as knowledge.
 
-The problem is that there is no way to understand the world except in terms of universals. To understand things is to know how, in virtue of having such and such characteristics (i.e., in virtue of falling under such and such universals), they are subject to thus and such principles or laws. “Why did Max steal the money? Because Max is greedy and amoral and he believed it to be to his strategic advantage to steal the money.” Max’s behavior is explained by showing how, given the operative conditions, his having those characteristics makes it inevitable that he will act in that way. This explanation presupposes the existence of many different universals. (Among them are those denoted by the terms “greed,” “amorality,” “money,” and “theft.”) This explanation is not unique in this respect: all explanations presuppose the existence of universals. The very idea of an explanation that didn’t do so is an incoherent one.
+There are a lot of ways that you can have such a justification. Maybe I’ve told you my number. Maybe you saw it on one of my class handouts. Maybe you hired a private detective to find it out. All of these would be good sources of justification. But without some such source, you don’t have knowledge.
 
-Universals are outside of space-time. For this reason, they cannot have effects on anything. (Causal relations hold only among spatiotemporal entities.) One cannot sense-perceive an object without being affected by it. (It is only because your ocular surfaces are disturbed by light-rays bouncing off of the page in front of you that you can see it.) It follows that universals cannot be sense-perceived. It also follows that no evidence of them can be sense-perceived. This is because x is evidence of y only if x and y are causally interconnected in such a way that, given x’s existence, y’s may reasonably be assumed. (Smoke is evidence of fire because smoke and fire are causally connected in such a way that, given the presence of smoke, the presence of fire may be inferred.) It is therefore impossible as a matter of logic to find any observational basis for the existence of universals. This means that, if empiricism is correct, we cannot possibly have any good reason to posit the existence of universals. Given how endemic universals are to thought, language, and explanation, the right move is to reject empiricism.
+Also, spurious reasons that happen to lead to the right answer are not enough for knowledge. Suppose that you believe, wrongly, that all people with red hair have cancer; and also suppose that, for that reason, you believe that your red-haired friend Bob has cancer. It may be that Bob does have cancer. But your reason for believing this is spurious; so you don’t know it.
 
-2.1 The empiricist response to these problems
+It is a general principle of logic that false premises can lead to true conclusion; misinformation can lead to correct beliefs. Of course, accurate information is much more reliable than misinformation. A person whose methods are sound and whose premises are correct is considerably more likely than he would otherwise be to find out the truth. But false premises and unsound methodologies can lead to truth. When it happens, it’s a kind of accident, as our previous example shows. But accidents do happen.
 
-Empiricists have responded by saying that, although instances of universals obviously exist, universals per se do not. (Remember that, in this context, “universal” is synonymous with “property.”)
+So for something to be knowledge it must have the following three characteristics:
 
-The problem with this view is that, as previously noted, every sentence and every thought demands the existence of at least one universal.`
+(1) it must be true;
+
+(2) it must be a belief; and
+
+(3) it must be justified.
+
+Thus, all cases of knowledge are cases of justified true belief.
+
+2.1 What constitutes justification?
+
+We must define a few more terms before we can answer this question. The term “perceptual” means having to do with sense-perception—that is, with sight, hearing, sound, taste, smell, bodily sensations (e.g., stomach aches), and also sensations of motion and resistance. I know that there is a computer in front of me because I can see it. (In any case, this is part of the story: there’s more to it, as we’ll see later.) I know that the stove is hot because I touched it. I know that one cup is heavier than another because I feel a greater degree of resistance when I try to move the one than when I try to move the other. (Notice that this last kind of perception isn’t identical with one’s sense of touch, even though it involves the use of touch.)
+
+The term “introspective” refers to the direct awareness that one often has of one’s own mental contents. Right now I am aware of the fact that I am having thoughts—that, more specifically, I am having thoughts about the theory of knowledge (I’m writing about it), about this chapter (I hope that I’ve finished writing it by tomorrow), and about tonight’s dinner (it’ll be chicken). My knowledge of this is not based on the use of my senses: I don’t see or touch those thoughts. At the same time, that knowledge seems not to involve my making inferences: I seem to be directly, non-inferentially aware that I am having them.`
     },
     {
       id: "section-2",
       title: "Section 2",
-      content: `Also, some basic logic shows that universals exist. Consider the following inference: “Bob and Ted are both human; therefore, there is some characteristic that they have in common.” That is a valid inference; and the conclusion affirms the existence of a universal. (“Characteristic” is synonymous with “universal.”)
+      content: `Bearing all of this in mind, let us consider the question: under what circumstances is one justified in having a belief? Many different kinds of facts can be known; and, as we’ll see, the way in which a belief must be justified for it to be knowledge depends on the category into which the fact in question falls. But there are ultimately only three sources of justification: (a) perceptual evidence, (b) introspective evidence and (c) rational inference. Some cases of knowledge involve only (c); some cases of knowledge are a combination of (a) and (b); the majority of cases involve a combination of both (a) and (c). Some philosophers have argued that whenever (a) is involved, so is (b).
 
-Finally, many statements straightforwardly presuppose or affirm the existence of universals; and were it not for statements of this kind, many obvious truths couldn’t be expressed. Consider the following statements:
+2.2 Can testimony constitute a source of justification?
 
-Hitler and Stalin had a lot in common;
+There is much that a given person knows that he hasn’t personally verified—much that he knows because he is told it. Such telling can take various forms: it can consist of written or spoken speech, photographs, and drawings. (This list is not complete.)
 
-Smith has what it takes to be a great pianist, but he doesn’t have what it takes to be a great composer;
+I haven’t personally looked at the Earth from outer space. But I still know that it is approximately spherical. How do I know this? Because I’ve been told it. Using speech, writing, photographs, drawings, and possibly other media, various people have told me various things that justify me in believing that the Earth is spherical. For similar reasons, I have at least some knowledge about what kinds of activities are likely to bring about lung cancer and about the political situation in distant parts of the Earth, even though I have not personally done cancer research or personally visited those parts of the Earth.
 
-Even though Smith is different from Jones, that has nothing to do with the fact that they don’t like each other.
+But, of course, not all beliefs that are based on testimony qualify as knowledge. First of all, much of what we are told is false. But even true beliefs that are based on testimony are not always knowledge. To qualify as knowledge, testimony-based belief must (a) come from a reliable source and (b) the person being given the testimony must have independent evidence of the reliability of that source.
 
-The meanings of these sentences are, respectively:
+A story may clarify this. I belong to a cult. My cult leader wants me to drink a certain beverage. He has told me that it is extremely nutritious. As it happens, it is nutritious—the cult leader has told me the truth. Further, I believe that the beverage is nutritious. But the reason for this is not that I have any actual evidence that the cult leader is well-informed or truthful; the reason is that, for purely emotional reasons, I believe everything the cult leader tells me.
 
-(i*) There are many properties such that, given any one of them, Hitler had it and so did Stalin;
+Here I have a true belief—I believe, correctly, that the beverage is nutritious. But do I know this fact? No. And the reason is that I don’t have good reason to believe that the cult leader is in fact telling the truth—even though, in this case, he is telling the truth. The data that I have concerning the cult leader—more specifically, concerning the likelihood of his stating truths as opposed to falsehoods—does not warrant my accepting what he is saying.
 
-(ii*) There are properties such that, if one has them, one is a great pianist and such that, moreover, Smith has them; and there are
+Here’s another story. A world-renowned physician has told me that I have arthritis. His opinion is based on his expertise and also on the results of various tests that he has performed on me. He is right—I do in fact
 
-properties such that, if one lacks them, one isn’t a great composer and such that, moreover, Smith lacks them;
+have a mild case of arthritis. Further, I am aware of the fact that he is an arthritis expert and that he has conducted various tests.
 
-(iii*) There are properties such that Smith has them and Jones does not, but this fact isn’t responsible for the fact that they don’t like each other.
+In this case, I obviously do have reason to believe the testimony I am being given. My belief is therefore justified and it is, or at least could be, a case of knowledge. (I say “or at least could be” because, for reasons that we’ll discuss later, even beliefs that are true and justified aren’t always knowledge.)
 
-–(iii) cannot be translated into statements that don’t presuppose or affirm the existence of properties. So it isn’t really an option to hold that properties don’t exist.
+So a testimony-based, true belief can be knowledge. But it is necessary that the person who has that belief have some reason to believe that the source of the testimony is accurate.
 
-As soon as one grants that anything resembles anything, one must grant that universals exist independently of thought. For two objects to be similar in some respect is for there to exist some property that they both have. For two objects to have the same shape is for there to exist some morphological property such that each object is an instance of that property. It’s obviously possible for two objects to have the same shape in a world devoid of sentient beings. Therefore, there exist properties in worlds where there are no sentient beings. Therefore, properties aren’t created by such beings and aren’t otherwise dependent on them.
+Notice that testimony-based belief involves a combination of perceptual knowledge and also of rational inference. You must perceive the words that are being told to you. (You hear them or see them, depending on whether they are written or spoken.) You must also have perceived some kind of evidence of the truthfulness of the source of testimony. Finally, from those two sources of perceptual information, you must infer that the source of testimony is reliable. So testimony-based knowledge involves a combination of (a) and (c).
 
-Properties are identical with categories. For x to fall into a given category is for x to have a given property. (For x to fall into the category of round things is for x to have the property of being round.) Given that properties exist independently of thought, the same is true of categories. Thus, contrary to what some empiricists (e.g., Locke) say, categories are not devices that human beings created in order to expedite thought.
+2.2.1 A point concerning testimonial knowledge
 
-It is easy to find independent corroboration for this view. Let each of x and y be a pint of pure, clean glacial water, and let z be a pint of gasoline. The chef or chemist or auto mechanic who chooses to co-categorize x and z, as opposed to x and y, is in for some very unpleasant surprises. Why? Because his categories don’t cut “nature at the joints,” to use Francis Bacon’s expression. In other words, there is some relevant property that x and y have in common that x and z don’t have in common, and this person’s system of categories embodies an ignorance of that fact.
+When we’re growing up, we’re told many true things by parents, teachers, and other figures of authority. During our earlier years, we obviously don’t have independent corroboration for the testimony of these people. And yet we’re inclined to say that we know the things they told us.
 
-Non-perceptual knowledge a prerequisite for perceptual knowledge
+What I believe to be going on is that, at first, we didn’t know these things. We just believed them. But then we either came to have evidence of the reliableness of the people who told them to us or we discovered them for ourselves.
 
-It’s not as though tables, rocks, trees, etc., create little images of themselves that they deposit in our hitherto empty crania. Our minds have to supply the “paint,” so to speak, with which our mental representations of those objects are painted.
+3.0 Knowledge as hyper-justified true belief
 
-In fact, our minds must supply everything. External objects don’t supply our minds with anything. All they do is tell our minds when to deploy what is already in them. External objects don’t stock our minds; they activate what’s already in them. A rock will never experience an image. It doesn’t matter how many light beams you fire at it. There’s nothing in it to be brought forth; there are, so to speak, no images in there to begin with. For similar reasons, the acoustical disturbances that, in a human, would lead to knowledge of English or of philosophical principles will have no comparable effect on a rock. Thoughts are taught by being elicited, not by being deposited. This is the most fundamental problem with empiricism.
+Not all cases of justified true belief are cases of knowledge. It is only when one has a belief that is true and that is justified in a rather specific way that one has knowledge. More specifically, one has knowledge only when one has a belief that is true and justified and, moreover, one’s being justified in holding that belief is non-accidentally related to that belief’s being true.
 
-A precondition for sense-perceiving anything is that we be able to represent it as having a location (relative to us) in space and time, that we be able to represent it as having a certain shape, state of motion, color, etc. Although we learn a great deal through perception, what we don’t learn through it are the concepts—space, time, motion, shape, color, etc.—out of which sense-perceptions are constructed. So those things, and all that having them involves, must be in the mind prior to sense-perception, as a necessary precondition for it.
+A story will help clarify this. You work at some company. Smith is a fellow employee of yours. He is an excellent worker; the boss likes him; he’s overdue for a promotion; and the boss, who is honest and rewards good work, has just announced that he’s going to give a promotion to somebody (but he hasn’t said who). Further, you know all of these facts. You also know that Smith drives a Ford. On the basis of this information, you form the belief that:
 
-These considerations expose what I believe to be the deepest confusion of which empiricism is guilty. Empiricists fail to distinguish between two very different roles that sense-perceptions can have: they can have a triggering role and they can also have an information-transmitting role.
+(*) somebody who drives a Ford is about to be given a promotion.
 
-Sense-perception as transmitter of information about the external world
+Obviously this belief is justified, since your reasons for holding it are solid.
 
-You see a dog. On that basis you have the belief that there is a nearby dog. Here your eyes transmitted information to you about the external world. They “told” you, so to speak, that there was a dog in a certain place. Your could not possibly have learned this fact through pure logic-chopping or conceptual analysis. You could learn it only through the senses (either by
+And that belief turns out to be true—but not for the reason that you have in mind. Smith does not get the promotion. The boss gives the promotion to Jones. Jones is a terrible employee, as you know. But what you don’t know, and had no way of knowing is that the boss owes a huge favor to Jones’ dad, who is a local and exceptionally vindictive Mafia boss. So, acting with an uncharacteristic disregard for merit, the boss gives the promotion to Jones. By sheer coincidence, Jones drives a Ford.
 
-seeing the dog or by sense-perceiving some other sort of evidence of the dog). In this context, then, information about the external world is being transmitted to you through your senses. Your senses (specifically, your sense of sight) is thus functioning in what we might call an “information transmitting” capacity.
+In light of this, let’s look at your belief in *. First of all, that belief is true—a Ford driver (namely, Jones) was given a promotion. Second, it’s justified. We’ve already seen why. You were justified in believing that Smith, whom you knew to be a Ford driver, was going to be a given a promotion. That belief turned out to be wrong—but it was still justified.
 
-Sense-perception as cognitive trigger
+So your belief in * is true and justified. It is thus a justified true belief.
 
-Sense-perceptions have a triggering role when they provide the recipient with new information not by telling him something about the external world, but by activating or “triggering” some already existing cognitive faculty.
+But is it knowledge? No. It’s pure coincidence that Jones, who you had no way of knowing would get the promotion, drives a Ford. You’re right a Ford driver would get the promotion, and your belief is justified. But you still believe it for the wrong reasons. (A justified belief can thus be had for the wrong reasons.) And that’s 
 
-You are in a geometry class. The teacher draws something that is supposed to represent a triangle but only vaguely looks like one. He draws various lines through it, around it, etc. And from these diagrams you learn various facts about triangles.
+why it isn’t knowledge.
 
-What did you actually see? What did your eyes show you? A triangle? No
-—only a few uneven lines that formed something that vaguely looked like a triangle. How did your seeing this non-triangle get you to know that, for example, the area of a triangle is 1/2 base times height? Since you didn’t see any triangles, you didn’t see any triangles’ height, base, or area. The things you saw were symbols for things that had to be supplied to you by something other than your senses—that had to be supplied to you by your intellect.
+This shows that there can be justified true beliefs that are not knowledge. It shows that, for something to be knowledge, it is not sufficient that it satisfy conditions (1)–(3), even though, for the reasons discussed earlier, it is necessary.
 
-This is not to say that the diagram was useless. Plainly it was not. It may be that, but for seeing it, you wouldn’t have learned anything about triangles. But your seeing the diagram led to your knowing those truths about triangles not because any triangle, or any fact about triangles, was any part of the information imparted to you by your perception, but rather by triggering or activating certain conceptual faculties of yours. In this context, your senses are (to the extent that you are learning actual geometrical truths as opposed to mathematically irrelevant facts about the blackboard, chalk-marks, etc.) providing you with knowledge by getting you to acquire knowledge in some non-sensory way, viz. by getting you to grasp, and analyze relations among, concepts.
-
-The proof that your visual perception of the diagram had only a triggering role, and that it did not itself contain any information relating to what you learned, is that, if you were to forget ever having seen that diagram`
+The argument just stated was given by Edmund Gettier (1963). Bertrand Russell (1912) gave a similar argument. You look at a clock that is in fact broken but that you believe, and have every reason to believe, is in good working order. According to the clock, the time is 4:00 P.M. In fact, that is the actual time. But the clock is broken, and it is therefore a fluke that it gave you the right time. Your belief that it is 4:00 P.M. is thus true and justified, but it isn’t knowledge.`
     },
     {
       id: "section-3",
       title: "Section 3",
-      content: `3.0 Sense-perception as Cognitive Trigger
+      content: `3.1 Knowledge as non-accidentally justified true belief
 
-were to forget what it looked like, who drew it, where you saw, or even that you saw it—it would have no effect on the geometrical truths that you learned that day. The reason is that those geometrical truths (e.g., area of a triangles = bh/2) were simply not part of the content of what your senses were telling you.
+We’ve seen that for something to be knowledge, it isn’t enough that it be a justified, true belief, and that it must therefore satisfy some fourth condition. There is considerable debate as to the precise nature of that fourth condition, but it is seems clear that, when stated very approximately, it must be this:
 
-By contrast, if you forget ever seeing the dog (described in the last section), you will forget the information that, on that occasion, your senses led you to have. The reason is that, in that context, your senses weren’t serving the purpose of jogging your ability to acquire knowledge in some non-sensory way (viz. through rational insight) but were themselves the bearers of the information learned.
+(4) if a given belief is to be knowledge, there must be a non-accidental connection between one’s reason for having that belief, on the one hand, and the fact in virtue of which that belief is true, on the other: justification and truth must be non-accidentally connected.
 
-An anti-empiricist consequence of the distinction between triggering and information transmitting
+So for something to be knowledge is for it to satisfy the following four conditions:
 
-According to strict empiricists, everything that is learned, including purely logical principles, is learned through sense-perception. When this appears to happen, it’s because sense-perception is simply “turning on” some non-sensory mode of knowledge acquisition. “Truths of reason,” as Hume called them, aren’t learned through sense-perception, even though sense- perception may awaken the non-sensory faculty through which we do become aware of them.
+(1) it must be true;
 
-Some empiricists are aware of this objection, and they generally deal with it by saying one of two things:
+(2) it must be a belief;
 
-Truths of reason really are truths about the irregular figures on blackboards, that truths of arithmetic really are truths about what happens when apples are put on top of other apples, etc.
+(3) it must be justified; and
 
-The so-called “truths of reason” are just linguistic or typographical conventions. “1+1=2” is an empty, purely definitional truth. “2” is defined as “1 + 1,” and “3” is defined as “1 + 2.” Every other fact about mathematics can be reduced to definitions, linguistic conventions; and all of mathematics turns out to be typographical. (As a matter of typography, you can replace “1 + 1” with “2,” just as you can replace “five” with “5.”) And all the so-called “truths of reason” that lie outside of mathematics are thought to be explained in the same way.
+(4) there must be a non-accidental connection between the justification for the belief and the fact which makes the belief true.
 
-Why (1) is wrong
+Thus:
 
-Your knowledge that 113 + 876 = 989 isn’t empirical; you didn’t see 113 pears being counted, then see 876 pineapples being counted, and then see the whole lot be counted. (And even if you did have such an experience in connection with those particular numbers, there are many other pairs of numbers whose sums—not to mention quotients, products, differences, etc.— you know, or could readily figure out, but in connection with which you’ve never seen anything like the situation just described.) Your knowledge of arithmetical truths is based on a grasp of non-empirical principles. Even if (what I think is necessarily false) you learned that 1 + 1 = 2 from watching one thing be put on top of another, you still would not, on that basis alone, have any way of generalizing that knowledge—of inferring the other mathematical truths you know. To make the needed inferences, you’d need access to rules of inference that you couldn’t possibly know about if your knowledge were strictly sense-based.
+(K) knowledge is a non-accidentally justified true belief.
 
-Another reason why (1) is wrong: Even one’s knowledge that 1 + 1 = 2 isn’t known empirically. As David Hume made clear, observation tells you how things are, not how they should be. It reveals facts, not norms. But one’s knowledge that 1 + 1 = 2 has normative force. If two people enter what you thought was an empty house, and three people leave, you don’t reconsider your belief that 1 + 1 = 2. You take that belief as fixed and, in light of it, reconsider your belief that the house was in fact empty. If it turned out that, according to a certain scale, rocks R and R* had a collective weight of more than 2 pounds, even though you previously thought that each weight no more than 1 pound, you’d take your belief that 1 + 1 = 2 as fixed, and would revise some other belief of yours (e.g., your views concerning the rocks’ individual weights or the accuracy of the scale or possibly even the laws of physics).[1] We interpret observations in light of the principle that 1 + 1 = 2, not vice versa.
+There must, in other words, be some kind of principled, as opposed to a strictly fortuitous, relationship between the justification of the belief, on the one hand, and its being true, on the other.
 
-Why (2) is wrong
+But K is much too vague to be considered a solution to the problem at hand. What does the word “non-accidentally” mean in this context? Until we know the answer to that, we don’t know what knowledge is. We’ll now try to supply that answer.
 
-Conventions are indeed arbitrary. But whether the conventions one adopts are consistent with one another is not itself a matter of convention. It’s a matter of convention that “1” denotes 1, that “+” denotes addition, and it may even be strictly a matter of convention (though I think not: see below) that “2” refers to the same number as “1 + 1.” But once these conventions have been laid down—once convention has fixed what “1,” “+,” “=,” “3,” etc. mean—various facts that are not among those conventions follow. For example, given our convention of referring to “1” as 1, to “+,” as plus, etc. it follows that there is no pair of whole numbers p and q such that (p/q)[2] = 2 (in other words, 2 has no rational square root). But it’s not a matter of convention that “2 has no rational square root” is true. It is a non- conventional consequence of our conventions. (Nor—to make a different point—is it a matter of convention that what is meant by that sentence is true. The fact that 2 has no rational square root isn’t a consequence of our conventions; it has nothing to do with conventions, as we’ll discuss in a moment.) So even though our conventions don’t directly say anything about the permissibility of the following sentence—”there is a pair of whole numbers p/q such that (p/q)2”—those conventions prohibit us from adding that sentence to those same conventions. Were we to do so, our conventions would be inconsistent. In general, not all truths of reason (or any, actually, as well now see) can be conventionalized, since consistency among conventions is not itself a matter of convention.
+3.2 This position refined
 
-Another reason why (2) is wrong
+Let’s consider Russell’s clock story. You were right to believe that it’s 4:00 P.M., and you are also justified in having that belief. Your immediate justification consists in your belief that:
 
-Also, we have to distinguish sentences from the things they express. For argument’s sake, suppose that “2” is defined as “1 + 1,” and suppose that “=” is defined in the normal way. In that case, the sentence “1 + 1 = 2” will indeed be a matter of definition. But that leaves it completely open which truth that sentence expresses. For suppose that, as a matter of convention, “1” referred to 8, and “1 + 1” referred to “7 + 1.” Or suppose that as a matter of convention, “1 + 1” referred to Superman and “2” also referred to Superman. In each of those cases, the sentence “1 + 1 = 2” would be true by convention, but each would express a truth very different from the one actually expressed
-by “1 + 1 = 2.” The truth actually expressed by that sentence concerns the number one—not Superman, not the number eight—and it says of it that, when added to itself, the result is two—not Superman, not eight.
+(RT) The clock is now telling me that it’s 4:00 P.M.
 
-Could “1 + 1 = 2” express that very truth—the one just described—and be false? No. If a sentence affirms that one and one make two, then—because of facts about one and two and addition and equality—it’s going to be true. So what makes “1 + 1 = 2” true isn’t convention, and is instead non- conventional facts about numbers. To be sure, conventions are involved: it is a matter of convention that “1” refers to one, “+” refers to addition, etc. And it follows from those conventions that “1 + 1 = 2” says that one, added to itself, yields two. But it’s a matter of mathematical, non-conventional fact that one plus one equals two.
+But by itself a belief in RT wouldn’t be enough to justify you in believing that it’s 4:00 P.M. If you had no grounds for accepting RT, or only bad grounds, your acceptance of it would not provide you with any justification for believing the time to be 4:00 P.M. But you are justified in accepting RT; and here is that justification:
 
-4.0 Why pre-perceptual and, therefore, non-empirical knowledge is a prerequisite for empirical knowledge`
+(OB) In my extensive past experience, the clock has always been right. I also know that the building superintendent, who is in charge of making sure all the clocks are working, is very capable and diligent. These facts ensured that, if the clock says that it’s a certain time of day, that’s because it really is that time of day. That’s why the clock is now telling me that t it’s 4:00 P.M.
+
+Of course, the italicized part of OB is identical with rt.
+
+Notice that OB is an explanation of a fact—of the fact that the clock is now telling you that it’s 4:00 P.M. It is on the basis of your acceptance of RT that you believe the time to be 4:00 P.M. But OB is the wrong explanation of RT. The right explanation is that the clock is broken and, for that reason, always reads 4:00 P.M.
+
+A story will help us move forward. You believe that Larry is in Texas, and your belief is justified. Earlier today, you saw Larry get on a plane. By all indications, the plane was Texas-bound. (It’s flight 71 and, according to the overhead monitor, that flight is bound for Texas.) When Larry got to Texas, he called you on his cell phone/video phone. He was standing next to a well-known Texas landmark (or, at the very least, a perfect duplicate therefore). On that basis, you believe that, indeed, Larry is in Texas. And, in fact, he is in Texas.
+
+Moreover, no off-the-wall, Gettier-type event infiltrated this sequence. In other words, what happened is nothing like the following:
+
+Alternative Scenario (AS): Larry got on the plane. But Martians re-routed the plane to Barbados. For some reason, they then transported Larry to Texas. In Texas, somebody other than Larry, who looks and sounds just like him, calls you and tells you that “he” (which you take to mean “Larry”) safely arrived in Texas. On that basis, you believe that Larry is in Texas. Which he is, and which you’re justified in believing, but which, clearly, you don’t know to be the case.
+
+No—neither AS nor anything at all like it occurred. What happened is exactly what you thought happened. And you therefore know that Larry is in Texas. (Let’s say that this story—the one where you know that Larry is in Texas—takes place in the “real world,” even though, of course, it’s no less a hypothetical than AS.) 
+
+Why do you know it in the real world, but not in the world described by AS? Let’s look at the data on which, in the real world, your belief is based. Although you see Larry get on the plane, you don’t see him deplane in Texas. You do see various images (on your cell phone/video phone) that are consistent with his being in Texas; and you encounter a lot of other things that, were Larry not to be in Texas, would be very hard to explain. Your belief that Larry is in Texas (after sitting on a certain plane, etc.) is not only justified: it also constitutes a correct explanation of the data that justifies your belief that he is in Texas. Your belief that, after sitting on a certain plane (etc.), Larry is in Texas correctly explains why your cell phone is giving rise to these various images and noises.
+
+Thus, your belief is not only justified, but hyper-justified. A belief is hyper-justified if it’s justified and, moreover, embodies a correct explanation of the data that is doing the justifying.
+
+In AS, your belief is justified, but not hyper-justified. Your belief is based on the same images and, in general, the same data that it’s based on in the real world. But, in AS, your beliefs as to what caused those images and noises to occur are wrong. (You explained their occurrence by wrongly supposing that Larry produced them after being transported by non-Martians to Texas.) So, in AS, your justified belief isn’t knowledge because it isn’t hyper-justified. I propose, then, that:
+
+(KN) Knowledge is hyper-justified true belief.
+
+4.0 Conceptual (analytic) versus empirical (synthetic) knowledge
+
+Some knowledge is purely conceptual; and some knowledge has a non-conceptual component. Knowledge that is purely conceptual is described as “analytic.” Knowledge that has a non-conceptual component is described as “synthetic.”
+
+Consider the statement:
+
+(#) Circles are figures of uniform curvature.
+
+# is true. And you know that it's true. You thus have knowledge of #. How does one become justified in believing #? Answer: by examining the statement itself. More specifically, by examining the components of that statement—the concepts circle, curvature, uniform, and so on. So your knowledge of # is purely conceptual. In other words, it is “analytic.”
+
+Analytic knowledge is so-called because it is acquired by analyzing the object of belief. Whenever statement-analysis is sufficient, by itself, to yield knowledge, that knowledge is analytic.
+
+Most knowledge is non-analytic. Consider the statement:
+
+(##) Donald Rumsfeld was born in the United States.
+
+An examination of that statement is not enough to know whether it is true or false. It doesn’t matter how much you dissect it and examine its components. In order to be justified in having a view, one way or the other, as to whether it is true, and in order therefore to know whether it is true, it is necessary to consider matters of fact of which no amount of conceptual analysis will apprise you. It is necessary to look at birth records or to ask informed people, or some such.
+
+Thus, if one knows that ## is true, that knowledge is non-conceptual. In other words, it is non-analytic or, as philosophers sometimes say, synthetic.
+
+4.1 More on the analytic-synthetic distinction
+
+Although some philosophers have held otherwise, I think it is fair to say that synthetic knowledge is identical with knowledge of spatiotemporal facts, whereas analytic knowledge is knowledge of properties.`
     },
     {
       id: "section-4",
       title: "Section 4",
-      content: `Innate cognitive structures are needed to have sense-perceptions and also to learn from them. Having a sense-perception means having a certain kind of mental representation of an object. Not all mental representations of objects are sense-perceptions. Mental images aren’t, even though they resemble them. Concepts aren’t, and they don’t resemble them. It’s a delicate matter exactly what kinds of representations are perceptual: a necessary condition, certainly, is that they be caused by their objects—your perception of Smith must be caused by Smith (by light bouncing off of him). It also seems necessary that (with certain qualifications) your perception “co-vary,” or be capable of co- varying, in real time with the thing perceived. If you’re looking at Smith, and he moves, you see him move (provided certain conditions are met; e.g., the movement isn’t infinitesimally small). It’s unclear whether there are other conditions that have to be met. (There probably are.)
+      content: `To know ##, for example, is to know something about the spatiotemporal world—the world of things that occupy space and time. By contrast, to know # is to know about unchanging, non-temporal (and therefore non-spatial) relations among properties.
 
-In any case, perceptions are mental representations. And they represent their objects in four dimensions, and as having various chromatic (color-related), kinematic (movement-related), dynamic (force-related, causal) properties. Unless we take the implausible view that no intelligence is involved in the processes mediating between the somatic disturbances that lead to sense- perceptions, on the one hand, and those sense-perceptions themselves, on the
-other, none of this would be possible unless your mind, at some level, had some kind of pre-perceptual understanding of what it is for two things to be spatially, dynamically, etc., interrelated. So, in all likelihood, sense-perception presupposes knowledge.
+In this chapter, we will operate on the reasonable, though debatable, assumption that all synthetic knowledge is knowledge of some fact or other about the spatiotemporal realm. So, in this context, the terms “spa-tiotemporal knowledge” and “synthetic knowledge” may be used interchangeably. In Chapter 18, it is shown that, in fact, synthetic knowledge is identical with spatiotemporal knowledge.
 
-4.1 Why non-empirical knowledge is a prerequisite for post-perceptual, inferential knowledge
+5.0 Knowledge of specific facts versus knowledge of dependence-relations among facts
 
-We couldn’t do very much with the information that sense-perception gave us unless we had non-empirical knowledge. First of all, your senses operate in the present. You are not seeing, touching, etc., whatever you’re not now seeing, touching, etc. At most, you are remembering it. In order to apply what you remember to a current situation, you must see how what you remember bears on your current situation. Let’s take an example that, because it concerns such a pedestrian inference, shows how great the scope of this point is. You remember seeing somebody turn the key in their car and then driving away. You are now in front of a car with a key in it, and you want to drive it. Obviously you can apply what you remember to this situation. Let us suppose that you do so. So you think: “on that occasion, turning the key started the car; so the same thing will happen on this occasion. So, given that I want to start the car, I’ll turn the key.” Sense-perception (plus memory) has shown you that on the first occasion a certain car started after the key in it was turned. And supposing that you turn the key in this car (the one in front of you), sense-perception will show you that another car started after the key in it was turned. But sense-perception did not show you, and could not possibly have shown you, that there was a relationship between these two situations; it could not show you that, because the car in the first situation started after the key was turned, the same would be true of the car in the second.
+There is an important division within the category of spatiotemporal, or synthetic, knowledge. There is knowledge of specific facts, and there is also knowledge of causal or nomic relations among facts.
 
-Your senses apprise you of situations; they thus give you intra situational information. They don’t give you inter situational information. You can’t see or otherwise sense-perceive relations between situations—between an event you saw a week ago and one you’re seeing right now. Thus, any knowledge that you have intersituational relations is partly (though obviously not entirely) non- empirical. Therefore any knowledge of dependence-relations holding between distinct situations is, at least in part, not strictly sense-based. Since it is only by virtue of knowing of such relations that one can know anything other than what one’s senses are currently telling one, one can know extremely little if all knowledge is sense-based, and what one can know, one can know only for a fleeting instant.
+The term “nomic” means “having to do with natural law.” Consider the fact that there is a combustion whenever a lit match is brought in contact with gasoline. Obviously that is not a coincidence. There is clearly some kind of principled relationship between, on the one hand, something’s being gasoline that is brought into contact with flame and, on the other hand, something’s combusting. Some kind of causal relationship is at work.
 
-4.1.2 Why non-empirical knowledge is a prerequisite for post-perceptual, inferential knowledge (continued)
+Technically speaking, not all nomic relations are causal. But the distinction between causal and nomic relationships is a rather subtle one, and in this chapter we will ignore it. (In Chapter 17, Sections 9.0–9.6, it is made clear why not all nomic dependencies are causal dependencies.)
 
-Hume said that there is no legitimate inference from “that car (the one I saw two days ago) started when the key was turned” to “this car (the one I’m looking at now) will start if the key is turned” and, in general, that there is no legitimate inference from a n y proposition concerning the past to any proposition concerning the present or future. Hume acknowledges, of course,
-that past experience makes people form certain beliefs.2 But his point is precisely that those beliefs, lacking as they do any legitimate basis, are not knowledge; they’re just compulsions (albeit ones that, as he grants, have thus far served us well for the most part).
+Causal relations are instances of natural laws. If x causes y, that is because there is some law of nature to the effect that things that, in some relevant respect, resemble x always bring about things that, in some relevant respect, are like y.
 
-Although I believe that knowledge of the past does warrant beliefs about the present and future, there is an important truth in what Hume is saying. Hume has made it clear that f i one permits oneself to use only such knowledge as one has acquired through the use of one’s senses, then one can’t infer anything about anything from anything. Inferences are about bearing relations. (More precisely, if one legitimately infers Q from P, then (i) P supports Q, (ii) one knows that P supports Q, and (iii) one’s acceptance of Q, given P, is driven by one’s knowledge that P supports Q.) If something about situation X is inferred from something about situation Y, that inference, if legitimate, must accord with some principle that is concerned with relations holding between distinct situations. And such relations, obviously, cannot, at least not as a rule, be sense-perceived. To sum up, all knowledge that isn’t strictly sense- based—and this means all knowledge that involves any element of inference and, therefore, all theoretical knowledge (all theoretical knowledge is inferential, but not vice versa)—one must have knowledge of intersituational dependencies; and since they can’t be sense-perceived, one’s knowledge of these dependences cannot be strictly sense-based.
+Causal relations typically involve sequences of events. But not all sequences of events are causal. When I bring my hands together quickly, a noise occurs—there is a clapping sound. That sequence of events is clearly causal in nature: the collision of my hands caused the sound to occur. But suppose that, just after I bring my hands together, one of you suddenly feels a tickle. That is not a causal sequence: it’s just a coincidence.
 
-The biggest problem with empiricism: not all thoughts are pictorial
+The natural law of which a given causal sequence is an instance is known as the covering law for that sequence.
 
-What does perception give you? Images. (Not just visual images, of course, but also acoustical images, tactile images, etc.) If empiricism is right, this means that any thought that is not itself an image, or that contains information that cannot be encoded into an image, is unwarranted. But most thoughts, if not all of them, contain just such information. In other words, most thoughts, if not all of them, contain non-iconic information. For example, there is no image such that, in virtue of experiencing that image, one is thinking:
+To know a natural law is to know a fact about the spatiotemporal world. Natural laws are not in the same category as #: such laws are not of a strictly logical, philosophical, or mathematical nature. It is not possible to know of natural laws merely on the basis of conceptual analysis. Such knowledge can be acquired only through investigation of the spatiotemporal world. It is only through such investigation that one can know that the speed of light is 186,000 mph/second, that objects gain mass as they accelerate, that the force with which two bodies attract each other is proportional to their masses.
 
-(S) if Smith had fallen off the fence, he would have broken his leg.
+Of course, some natural laws strike us as extremely obvious. We find it obvious that unsupported objects fall. But that is not because such knowledge is analytic; it is only because the relevant spatiotemporal knowledge constantly forces itself upon us.
 
-What sort of image would represent S? Obviously you could have an image of Smith falling from a fence, and you can have an image of Smith breaking his leg. But S is to the effect that Smith’s falling would involve his breaking his leg; it affirms the existence of a certain dependence relationship. And nothing could be an image of such a relationship. There can be images of rocks, trees, explosions, fallings, and waterfalls—but not of dependence relationships.
+Even though knowledge of natural law is spatiotemporal knowledge, such knowledge tends to have a highly general character and is thus, in that respect, comparable to many cases of analytic knowledge (e.g., one’s knowledge of #). Knowledge of the laws of physics is very general knowledge. To know such laws is to know this or that specific fact, and is instead to know a fact about how events in general are interrelated.
 
-No iconic representation of dependence relations`
+But most spatiotemporal knowledge is highly specific. You know where you live; you know what toothpaste tastes like; you know where you parked your car; you know that Barack Obama is now the president. Such knowledge concerns matters of specific fact and not dependence-relations holding among facts in general.
+
+It must be emphasized, however, that even though knowledge of natural law is general and is, from that viewpoint, similar to knowledge of logical or philosophical principles, knowledge of natural law is synthetic, whereas knowledge of logico-philosophical truths is analytic.
+
+6.0 Knowledge of the future, the past, and the merely possible
+
+Many future facts are not known and many future facts cannot possibly be known. But surely we are able to know at least some facts about the future.
+
+One can know about the future because (i) on the basis of sense-perception, one can know about the present and (ii) one can know general principles, or causal laws, that link the present with the future. Right now I know that there is water in the pitcher in front of me. I also know of the general fact that, under conditions relevantly like those that obtain in my kitchen, an open, overturned pitcher containing non-viscous liquid will release that liquid. Further, I know that I have an intention to tip the pitcher, so as to fill the glass of water in front of me. On the basis of these pieces of knowledge, I can obviously have a non-accidentally justified true belief to the effect that, in a moment, water will be flowing from the pitcher into the glass.
+
+Knowledge of the future always has two ingredients: first, knowledge of present conditions and, second, knowledge of causal laws that, given circumstances similar to those known to obtain, yield certain outcomes. In some cases, the causal laws in question are of a relatively non-theoretical character. This was the case in the example, given a moment ago, concerning the water in the pitcher. In other cases, knowledge of the future may have an extremely theoretical character. This would be the case when, on the basis of relativity theory, a physicist predicts that the mass of a certain body will increase by a certain amount, by a certain time. But, in all cases, knowledge of the future is constituted by knowledge of causal laws that link known current states of affairs to future states of affairs.
+
+6.1 Knowledge of the past
+
+We can obviously have knowledge of the past. There are two forms that such knowledge takes. In some cases, knowledge of the past is direct: one actually remembers the fact in question. I remember driving to work yesterday. My knowledge of this fact doesn’t involve inferences made on the basis of causal laws.
+
+But in other cases one’s knowledge of the past is indirect, and all such knowledge does involve some knowledge of some kind of causal law. We know facts about the political institutions of ancient Rome. We obviously don’t remember such facts, since we didn’t personally experience them. So how do we know them? We have knowledge of certain current facts (e.g., certain currently existing records and ruins); and we also have knowledge of causal principles on the basis of which, given our knowledge of those current facts, inferences concerning the past—specifically, concerning what went on in Rome thousands of years ago—can be made.`
     },
     {
       id: "section-5",
       title: "Section 5",
-      content: `5.0 The nature of knowledge and mental imagery
+      content: `Here’s a simple example of the principle in question. You know that if you press an ink-filled pen against paper, inky lines will be deposited on the paper. (You also know, so let us suppose, that such lines are not likely to be deposited on paper in any other way.) This is knowledge of a causal principle. On the basis of your knowledge of this principle, plus your knowledge of current conditions, you can acquire either knowledge of the future or knowledge of the past. If you see that Smith is about to press his pen against the paper in his notebook, you know a fact about the future—you know that inky lines will soon result. On the other hand, if you see inky lines that were clearly made by a person, you know a fact about the past—you know that somebody dragged a pen across a certain piece of paper. Our knowledge of past events that we don’t personally remember (e.g., facts about ancient Rome) falls into this second category.
 
-Of course, you could create a system of symbolism involving images that represented that supposed truth (e.g., you could stipulate it would be representing by putting an image of Smith falling off the fence on top of an image of Smith with a broken leg). But that wouldn’t be an image of its being the case that Smith would have broken his leg if he’d fallen off the fence. It would be an image of Smith falling off the fence on top of an image of Smith having a broken leg. Relative to some convention, the one image’s being on top of the other would represent that dependence relation. But it wouldn’t be an image of it. Relative to certain conventions, the expression “Socrates” represents Socrates, but it isn’t an image of him. It’s a non-iconic representation of him. And putting one image on top of another is no more a case of producing an image of a dependence relation than saying “Socrates” is producing an image of Socrates.
+When it is indirect, knowledge of the past has a structure that is similar to knowledge of the future. More specifically, past knowledge can be thought of as inverted future knowledge. We know the future when, using known causal laws, we project forward from known current conditions. We know the past when, using known causal laws, we project backwards from such conditions.
 
-But even if there could be some image of this dependence relation, there
-would still be no image that had S for its content. There is a difference between believing S, on the one hand, and:
+6.2 Counterfactual knowledge
 
-(S*) Smith broke his leg because he fell.
+We can have knowledge of what would have been. Even though Smith did not in fact fall off the ledge, I know that:
 
-S* presupposes that Smith fell off the fence and that he broke his leg. S presupposes neither. In fact, it presupposes that Smith did not fall off the fence. So an image of S* wouldn’t be an image of S, and an image of S would have to be an image to the effect that inter alia Smith did not fall off the fence. But there can’t be images of negative propositions. There is no image such that, by virtue of having it, you are thinking that Smith did not fall off the fence. You could produce an image with a big X on it of Smith falling off the fence. But that wouldn’t be an image of Smith not falling off the fence. It would be an image with a big X on it of Smith falling off the fence; or maybe it would be an image of Smith falling off a fence in the vicinity of a big X.
+(S) if Smith had fallen off the ledge, he would now be dead or severely injured.
 
-Disjunctive propositions are really conditional ones. Either P or Q is interchangeable with if not P, then Q. It follows that no disjunction can be imaged.
+Propositions like S are called counterfactuals . In general, a counterfactual statement is one of the form if P, then Q, where it is assumed that P is false.
 
-Iconic information too specific in some respects and also too unspecific in others
+Knowledge of counterfactuals is identical with knowledge of relations of either logical or causal dependence. To know S is to know of some causal law that, given a case of somebody’s falling from a great height, leads to that person’s breaking his or her leg. To know that “if x were a square, x would have four sides” is to know that “x has four sides” is a logical consequence of “x is a square.”
 
-First a terminological point: By a “general” thought, I mean one that concerns some unspecified thing (e.g., somebody or other cured cancer) or that concerns all things in a certain category without considering any one of them in particular (e.g., most people have at least some decency).
+Many contemporary philosophers take counterfactual statements to be statements about events in other universes. So they take:
 
-Suppose you believe that the cat is on the mat. Any image of a cat on the mat will include information not included in that thought (e.g., it will include information concerning the cat’s shape or color, or concerning the mat’s shape or size).
+(K) “If Kennedy hadn’t been assassinated on Nov. 22, 1963, he would have been reelected in 1964”
 
-By the same token, any thought will contain information not included in any image. An image of a cat on the mat is indistinguishable from an image of a perfect cat-impostor that is on a mat. So if the thought that the cat is on the mat were identical with an image, it would be identical with the thought that a perfect cat impostor is on the mat. But those propositions are distinct.[3]
+to mean that:
 
-Also, general thoughts couldn’t possibly be identical with images. Suppose you think that something or other is on the mat. An image can’t just be an image of something or other on the mat; it must be an image of some particular thing on the mat. So if the thought that something were on the mat were identical with an image, it would be identical with the thought that (say) Snoopy was on the mat. But those thoughts aren’t identical.
+(K#) There is some other universe where Kennedy was not assassinated on Nov. 22, 1963, but, up until that time, was as much like our world as that fact allows it to be. In that universe Kennedy was reelected in 1964.
 
-Similar arguments show that other general thoughts can’t be identical with images. Consider the thought that all birds have feathers. An image of all birds—an image that depicted every single bird in existence—would be indistinguishable from an image of (say) 84 billion birds. But the thought 84 billion birds have feathers is different from the thought that all birds have feathers. So neither thought is image. Obvious adaptations of this argument show that no image can be identical with the thought that most birds/many birds/all possible birds have feathers.
+And they argue that:
 
-So, really, no thought that can be expressed by a sentence is identical with an image. This shows that many thoughts aren’t images and, since sense- perceptions are images, therefore have contents very different from those of any sense-perception.
+(S) “If Smith, who is 6-feet tall, were half his current height, he’d been 3-feet tall”
 
-Berkeley’s unwitting anti-empiricism
+means that:
 
-Ironically, it was that greatest of empiricists, George Berkeley, who made it clear that no general thought cannot be identical with images, the reason being that any image is specific in ways that any one of those thoughts won’t be. (Berkeley didn’t make the correlative point that thoughts are specific in ways that images are not.) Berkeley saw that if all thoughts are images, then there are certain thoughts we can’t have. Berkeley also saw that, if empiricism is correct, thoughts must be images. Finally, Berkeley saw that, given these two points, empiricism is inconsistent with the presumption that we can have general thoughts. But instead of rejecting empiricism because it has this absurd consequence, Berkeley held that, indeed, we can’t have general thoughts. This position, in addition to being obviously wrong, is self-defeating, since the thought that there are no general thoughts is itself a general thought.
+(S#) There is some alternative universe where Smith is half his current height. In that universe, Smith is 3-feet tall.
 
-Berkeley qualified his position by saying that, although we couldn’t directly grasp general propositions, we could grasp non-general propositions that we took to stand for general ones. But one can’t take x to mean y unless one grasps
-y. So one can’t take a non-general proposition to stand for a general proposition unless one grasps the latter. (See Sections 8–21 of Berkeley’s “Principles of Human Knowledge.”)
+This is preposterous. Any knowledge that we have about other universes is parasitic on our knowledge of modal truths. First, we know the counterfactuals. Only then do we know what’s going on in other worlds. It’s only thanks to our knowledge that 6 divided by 2 is 3, along with out knowledge that Smith is six feet tall, that we know that Smith would be 3 feet tall in a world where he were half his actual height. It’s only thanks to our knowledge that Kennedy was an enormously popular first-term President, along with our knowledge that popular incumbent Presidents win re-election, that we know that Kennedy would have won in 1964 had his life not been cut short.
 
-Knowledge never wholly identical with mental imagery
+These pedestrian points show that other worlds are useless in the way of giving us modal knowledge. It also shows that modal truths don’t hold in virtue of what goes on in other worlds. S is obviously correct. Whatever it is that makes it correct, we don’t have to leave this world to have access to it. It follows that, given any true counterfactual statement S, it is in virtue of what happens in this world, and this world alone, that S is true.
 
-As we observed, if all knowledge is strictly sense-based, then any case of knowledge is a case of some sequence of images running through one’s mind. But even though any given image-sequence can be knowledge-bearing, no such sequence is inherently so, showing that, ultimately, it is never images per se that mediate genuinely cognitive, as opposed to iconic, ideation.
+The real meanings of S and K are:
 
-An image-sequence may serve as a partial basis for knowledge (e.g., if the image-sequence is a series of visual perceptions of a dog, then, partly on the basis of that sequence, you may know that there is a dog near you); and one can have knowledge about that sequence (e.g., you can know that only a visually gifted person could experience such high-resolution mental images). Nevertheless, knowing something always involves grasping at least one thing in some way other than through an image and, therefore, in some way that, because sense-perception gives one nothing but images, empiricism cannot account for.
+(S*) the statement that Smith is 6-feet tall entails that the statement, for all values of x, ‹x is half Smith’s height› entails ‹x is 3-feet tall.›
 
-There’s a difference between an image, on the one hand, and that image’s being represented as true, on the other. (Philosophers use the word “veridical” to describe accurate perceptions, and they sometimes use the word “falsidical” to describe inaccurate ones. But I’ll stick with “true” and “false.”) Consider some painting (e.g., a painting of a woman picking flowers). There is nothing in the image itself that says: this woman really exists, and she really is picking flowers. Images are not self-referential; so they don’t say “I am true” or “I am false.” Thus, the image itself leaves it open to how it is to be taken. It could be taken as something true, something false, or something that is not meant to be taken as true or as false.
+and
 
-A corollary is that there is no image such that, merely by virtue of experiencing it, one is grasping the concept of truth. To know something, one`
+(K*) “Kennedy’s assassination caused an otherwise unthreatened Kennedy not to be reelected.”
+
+For further discussion of the nature of counterfactual truth, see Chapter 17.
+
+7.0 Theoretical versus observational knowledge
+
+It seems that much of what we can know comes directly from sense-perception. I open my eyes in a well-lit room, and I can just see that there are chairs and people there.
+
+But much knowledge is theoretical. We don’t have direct knowledge of electrons or even of gravitational fields. We have direct knowledge of the effects of these things. (More accurately, we have relatively direct knowledge of such effects. We’ll see in a moment that our knowledge of these effects is itself indirect, even though it’s obviously less so than our knowledge of electrons, etc.) But in characterizing something directly perceived as the effect of “gravitation” or of the activity of “electrons,” we are going well beyond what we can literally see (or hear or touch, etc.), and we are assuming the existence of things whose existence can be justified only by theories of some kind or other. A theory is an explanation of what is directly experienced in terms of what is not directly experienced and whose existence is therefore not directly known.
+
+Freud and others have posited the existence of mental activity that we are not directly aware of and of which we are therefore “unconscious.” One obviously can’t be directly aware of unconscious mental activity. (Any mental activity that one is directly aware of is ipso facto conscious.) Thus, any knowledge that we have of the unconscious is inferential. In addition, such knowledge is also theoretical. But here we must take a moment to clarify the distinction between inferential and theoretical knowledge.
+
+A theory is an integrated set of statements that, if correct, describe some sector of reality that cannot be known strictly through sense-perception or introspection. All theoretical knowledge is inferential, but not all inferential knowledge is theoretical. If I see smoke, and I infer on that basis that there is fire, my inference isn’t theoretical. It doesn’t presuppose the truth of a theory. It assumes the truth of the statement “where there’s smoke, there’s fire,” which merely describes an observable concomitance, and therefore doesn’t qualify as a theory. But, supposing for argument’s sake that there is unconscious mental activity and that we can have knowledge of it, the inferences that yield such knowledge do presuppose theoretical knowledge. If I infer from the fact that you are accident-prone that you have hostility towards yourself, I am obviously making several assumptions as to the nature of the psyche. Further, those assumptions don’t merely register observable concomitances, and they aren’t independent of one another. Thus, those assumptions jointly constitute a theory. It follows that any knowledge that we have of the unconscious is of a theoretical character. In sections 7.0–7.1 we’ll say more about the distinction between theoretical and inferential knowledge.
+
+7.1 Is all knowledge theoretical?
+
+Some epistemologists and cognitive scientists maintain that even perceptual knowledge is theoretical. This position may seem strange at first, but there is at least one reason to think that it may be true.`
     },
     {
       id: "section-6",
       title: "Section 6",
-      content: `6.0 Berkeley and the collapse of empiricism into idealism
+      content: `Even though you don’t have to do any work to generate your own sense-perceptions, your mind and nervous system certainly have to do a great deal of work. Consider the disturbances of your sensory surfaces that lead to your sense-perceptions. If the surface of a rock or a piece of wood were similarly disturbed, no sense-perception would result. What is the difference between you and a rock? Your mind can, whereas a rock cannot, process the relevant disturbances in the right way. It’s quite extraordinary that your mind is able to do this; for all it is given are various disturbances that, in and of themselves, bear no resemblance, or only an extremely abstract resemblance, to the things off of which the relevant photons (or whatnot) are bouncing. Nonetheless, on the basis of this meager information, your mind is able to generate perceptual representations that accurately depict those objects. The gulf between input and output—between, on the one hand, the surface-stimulations on the basis of which your mind generates its perceptions and, on the other hand, those perceptions themselves—bears a striking resemblance to the gulf between, on the one hand, the data on the basis of which a theoretical physicist posits the existence of a swarm of a certain kind of sub-atomic particle and, on the other hand, that particle-swarm itself. In the case of the theoretical physicist, that gulf can be bridged only by a theory. This suggests that the same is true of the gulf between disturbances of your eyes and the perceptions in which those disturbances eventuate.
 
-must believe it to be true. Believing something to be true thus involves grasping the concept of truth and, given what we just said, therefore involves grasping something that cannot possibly be grasped by experiencing an image. Since the senses provide us only with images, it follows that the concept of truth is one that is not be grasped through the senses. And since a grasp of that concept is a prerequisite to knowing anything, it follows that, contrary to what empiricism says, not all knowledge is strictly sense-based. In fact, it follows that, although a great deal of knowledge is obviously largely sense-based, no knowledge is strictly sense-based.
+7.2 A priori versus a posteriori knowledge
 
-George Berkeley and the collapse of empiricism into idealism
+Thus, one must have knowledge in order to acquire perceptual knowledge. Given that even a newborn can have sense-perceptions, it follows that knowledge of some kind is coded into the innate structures of our minds.
 
-George Berkeley (1685–1753) argued that “to be is to be perceived” (esse percipi est). He held, in other words, that the things we believe to be revealed to us through sense-perception (e.g., rocks, trees) are sense-perceptions—or, more exactly, are collections of sense-perceptions.[4] So Berkeley held that book that you see before you is identical with the perceptions you (and others) have of it.
+Such knowledge is referred to as a priori knowledge. Thus, knowledge is a priori if it is coded into the very structures of our minds and therefore pre-exists any perceptions that we have.
 
-The view that physical objects a r e sense-perceptions is known as “idealism.” It is so named because it is the view that external objects are “ideas,” not because it embodies a spirit of optimism.
+If knowledge is not a priori, then it is referred to as a posteriori. Thus, a posteriori knowledge is acquired knowledge, and a priori knowledge that is within us, in some form, from the outset.
 
-Even though, if our intuitions are to be given any credence, idealism is an abomination, Berkeley had a very good reason for accepting it. Given an acceptance of empiricism, one must be an idealist if one is to avoid saying that we have no knowledge of the external world at all. Berkeley saw this; and, being an empiricist who wasn’t also a skeptic, he duly accepted idealism.
+It is a matter of considerable debate whether there is a priori knowledge and, if so, precisely what it is that known a priori. (My own strongly held view is that there is a priori knowledge.) Among those who believe that we have a priori knowledge are Plato, Leibniz, Kant, and Chomsky. Among those who deny it are Aristotle, Locke, and Quine.
 
-According to empiricism, if you don’t know it through sense-perception, you don’t know it. But what do know through sense-perception? “I know that I’m reading a book right now.” No you don’t. You know that, if what your senses are telling you is the truth, you’re reading a book.
+7.3 A second reason to think that perceptual knowledge is theoretical
 
-Your senses cannot themselves give you any good reason to believe that they’re truthful. Unless you already have some assurance that your senses are truthful, no attempt on their part to tell you this deserves any credence. So, supposing that you d o know that you’re reading a book right now, this knowledge, although largely based on sense-perception, isn’t entirely so.
+Suppose that X is some stop sign. If you look at X from a certain distance—from, say, a hundred feet away—it will appear a certain way to you. Given only how X appears to you from that distance, you cannot tell whether you are looking at an object that is around 8-feet tall and a hundred feet away or an object that is 1,000-feet tall and much further away or an object that is 6 inches tall and very nearby. Nonetheless, you know, when you are looking at X, that it is not 1,000-feet tall and far away or 6-inches tall and very close, and that it is around 8-feet tall and about a hundred feet away. Given that X’s appearance, by itself, does not reveal this to you, how do you know it? It is your background knowledge that, in conjunction with how X appears to you under the circumstances described, enables you to assign the right height to X. A continuation of our story may clarify this. Your friend Larry is right next to X. You can see the comparative heights of X and Larry; you can see that Larry is around three-fourths the height of X. So it is because of X’s appearance plus this background knowledge that you are able to determine X’s height.
 
-In general, even if our senses are generally telling us the truth, this fact cannot itself be known through sense-perception. This doesn’t mean that it cannot be known. (I believe it can be known that our senses are telling us the truth. See Skepticism and the Justification for Inductive Inference.) But it means that, if we are to come to know that our senses are telling us the truth, it cannot be entirely on the basis of what our senses themselves tell us.
+This must be understood correctly. You can just see how tall, approximately, X is. But, for the reasons just given, it seems that background knowledge of the kind just described seems to be involved in, and to some degree to constitute, your seeing this.
 
-An analogy may help. Uncorroborated testimony is close to worthless. Smith is a suspect in a crime. He gives you an alibi. (You’re the detective assigned to the case.) You want to know whether Smith’s alibi is correct. If you ask Smith “are you telling me the truth?”, he’ll obviously say yes. What you want is independent corroboration for Smith’s testimony. No person can self- corroborate; and neither can anything else, including sense-perception. If we are to have any assurance that our senses are telling us the truth, that assurance must come from some non-sensory source. But empiricism says that nothing coming from any non-sensory source deserves any credit.
+An argument similar to that just given in connection with seeing X’s size can be given in connection with seeing any object’s size. Indeed, similar arguments can be given in connection with seeing any fact about any object—in connection with seeing how fast an object is moving, what shape it has, how far it is from one, and so on. And extensions of those arguments suggest what is true of seeing facts about physical objects is true of any kind of perceptual awareness of any fact about them.
 
-Given this fact, there are only two ways for empiricists, such as Berkeley, person to go. (i) Deny that we know anything about the external world. (ii) Redefine the concept of an external object in such a way as to validate empiricism.
+7.4. Inferential vs. theoretical knowledge
 
-(i) is self-explanatory. It’s skepticism. Some philosophers accept skepticism.[5] But for Berkeley, skepticism is not alternative. He all but takes it for granted that it’s false. (We’ll say why in a moment.)
+There is a reason to hold that not all knowledge is theoretical, namely that many inferences are involved in knowing a theory and, consequently, inferential knowledge is a precondition for theoretical knowledge. Some background points are needed to make it clear why, at least arguably, this holds.
 
-This puts Berkeley between a rock and a hard place. Berkeley refuses to stop being an empiricist. And he also refuses to accept skepticism.
+First of all, not all inferences—not even all inferences that lead to correct conclusions—yield knowledge. If I infer that Bob has cancer on the grounds that he has red hair, my inference doesn’t yield knowledge, even if, by coincidence, Bob does have cancer. The reason my inference doesn’t yield knowledge is that the “inference rule” implicit in it—in other words, the principle that licenses it—isn’t a good one. That inference rule is: “if a person has red hair, he or she has cancer.” Since that rule obviously isn’t “truth-conducive”—since, in other words, that rule isn’t likely to yield correct conclusions, given correct premises—no inference made on the basis of it is legitimate. So for an inference that yields a correct conclusion to yield knowledge, one must make that inference on the basis of a legitimate inference rule.
 
-This leaves him with only one option. He must show that the presumption that our senses give us knowledge of the external world can be accommodated within the limits set by the belief that all knowledge is strictly observational.
+Theories are systems of statements standing in various dependence-relations with respect to one another. (The word “statement” here is not meant to have any linguistic overtones and should be taken as shorthand for “truth or falsehood.”) A dependence-relation holds between two statements if one of them supports the other—if, in other words, one of them provides some basis for inferring the other. Knowing that a dependence-relation holds between two statements involves either inferring the one from the other or, failing that, recognizing that such an inference could be legitimately made. For example, my recognizing that there is a dependence-relation between “there is fire at time t in place p” and “there is smoke at t* in p*,” where t* and p* are neighbors of t and p,” involves either my knowing one of them on the basis of the other or it involves my seeing that such inference would be legitimate. In either case, I have inferential knowledge. (Even if I happened to see the fire and the smoke, and thus didn’t have to infer “fire at t in p” from “smoke at t* in p*” or vice versa, my knowing that a dependence-relation holds between them involves my knowing that the one could be legitimately inferred from the other. And that knowledge, surely, deserves to be characterized as inferential.) Since, as we noted a moment ago, knowledge of dependence-relations precedes knowledge of theories, and since knowledge of such relations is inferential, it follows that inferential knowledge precedes theoretical knowledge.
 
-There is only one way to do this. One must reinterpret statements about the external objects as statements about one’s own perceptions. In other words, one must take the view that the statement “that rock weighs five lbs” has the same content as some statement about one’s own perceptions.
+Of course, those who deny that all knowledge is theoretical don’t have this in mind. Usually those who hold that there is “direct” knowledge mean that there is no inferential knowledge—they use the terms “inferential” and “theoretically” interchangeably and therefore, since they’re not interchangeable, loosely.
 
-The position that statements about external objects can be translated into
+7.4.1 Inferential vs. theoretical knowledge (continued)
 
-statements about perceptions is known as phenomenalism. Any attempt to translate a sentence about the external world into one about one’s perceptions is known as a phenomenal reduction.
-
-Phenomenalism entails idealism. If every truth about rocks, trees, etc., is a truth about perceptions, then rocks, trees, etc., are nothing if not perceptions.
-
-Phenomenalism is false. It simply isn’t possible to translate statements about rocks (etc.) into statements about one’s perceptions. We’ll see why in Section 8.0.
-
-But phenomenalism must be accepted by any true empiricist who isn’t also a skeptic.
-
-Berkeley’s argument that to be is to be perceived[6]
-
-Our senses give us knowledge of the external world (or so we will assume for argument’s sake). There is no non-sensory source of knowledge (same qualification).
-
-Our senses give us conflicting reports. I’m near the house; my eyes tell me that it’s big. I’m far away from it; my eyes tell me that it’s small. The first report conflicts with the second. I leave a sauna: the room feels cool. I then go outside (where it’s frigid, since it’s Northern Canada in the winter), and come back in: the same room feels hot (even though, as my housemates tell me, the room hasn’t changed temperature).
-
-In some cases where sensory-reports conflict with one another, we can throw one of them out. Somebody puts LSD in my drink. I hallucinate a nine- headed goblin. My goblin-(mis)perception can be thrown out; I know that it’s wrong. Why? Because the message it gives me doesn’t fit in with the other messages my senses give me. It is on this basis that we throw out dream- images on this basis. Dream-images don’t fit into the narrative.
-
-But I cannot throw out either of my house-perceptions. Neither is in the same category as my goblin-perception. Only a tiny fraction of the discrepancies within the reports given to us by our senses involve a (mis)perception that is in the same category as my goblin-perception. In most cases, all of the mutually discrepant perceptions must be accepted. When, while I’m in an airplane, my eyes tell me that people on the ground are the size of ants, I cannot reject the testimony of senses. (I’m not dreaming or hallucinating.) Nor can I reject it when my eyes tell me that they’re the same size as myself. During what follows, when we talk about “mutually discrepant perceptions,” we won’t be referring to discrepancies involving dream-images or hallucinations. This is a point that is likely to be forgotten and that, being crucial, will be repeated more than once.
-
-Given the fact that we have mutually discrepant sense-perceptions, there are, as a matter of logic, only two paths we can take.
-
-Path #1: We can say that some of those perceptions are veridical while others aren’t. (It must be kept firmly in mind that, in this context, we’re setting aside patently deviant perceptions, e.g., my goblin-perception.)
-
-Path #2: We can say that all our perceptions are correct. Let’s discuss these two paths.
-
-Path #1 evaluated: Supposing that we decide that some of our perceptions are wrong, it must be asked: on what basis are we making this determination?`
+To be made cogent, the foregoing discussion must be qualified in a couple of ways. These qualifications will bring out some principles whose importance extends far beyond the points just made.`
     },
     {
       id: "section-7",
       title: "Section 7",
-      content: `7.0 Berkeley's argument for idealism: the two paths problem
+      content: `I said that a dependence-relation holds between two statements just in case one of them can be legitimately inferred from the other. Some might object to this on grounds like the following:
 
-If we do it on the basis of some principle known to us in some non-sensory manner, we’re not empiricists any more. So, given that we’re empiricists, it cannot be on the basis of such a principle.
+Smith’s crashing the car might have resulted from his being drunk. So the statements “Smith was drunk at t” and “Smith crashed the car at t*.” But surely I cannot legitimately infer the second from the first. Given only that Smith is drunk, I can’t infer that he’ll crash his car. So, contrary to what you say, dependence-relations aren’t always backed by legitimate inference rules.
 
-So it must be on the basis of some principle known to us through observation—supposing that it’s made on the basis of any principle at all. But all of the perceptions we’re talking about are equally credible. Remember that we’re setting aside dream-images, hallucinations, etc. We’re focusing only on garden-variety perceptions—those that, unless our senses are constantly deceiving us, must be correct.
+First of all, it wasn’t merely Smith’s being drunk that led to his crash. It was his being drunk while being behind the wheel. (In fact, more than this is involved. He wouldn’t have crashed had the car in front of him not slowed down or if he hadn’t been talking on his cell phone when this happened. It was a confluence of factors—his drunkenness, the behavior of the driver in front of him, his own distractedness—that led to the crash. Total causes are always confluences of circumstances. Thus, the dependence-relation in question holds, not between the two statements cited by the objector, but between “at t, Smith crashed” and “at immediately preceding time t*, Smith was driving while drunk and talking on his cell phone, when the car in front of him suddenly slowed down.” The second statement does make it reasonable to infer that, at or around t, Smith crashed.
 
-This entails, tautologically, that there is no observational-basis for deciding that some of the perceptions in question are to be thrown out while others are to be kept on. In other words, there is no observation-based principle on the basis of which we can decide which perceptions to keep on. And, since we’re empiricists, this means that there is no principle at all on the basis of which we decide which perceptions to keep on.
+Admittedly, the second statement doesn’t make it certain that he crashed. This is because the presumption that, given the various factors at play (his drunkenness and distractedness, the sudden deceleration of the car in front of him, etc.) the imminent crash could still be headed off. Maybe the person in the passenger-seat of Smith’s car wrenched the steering wheel to the right, just in time to avoid the crash. Not likely, but possible. Maybe Smith is somebody whose driving is enhanced by drunkenness. Not likely, but possible. But even though, given the operative conditions, Smith’s crashing cannot be known with certainty to occur, it doesn’t follow that the inference from “Smith was drunk and chatting on his cell phone [etc.]” to “Smith crashed” isn’t legitimate or, therefore, isn’t licensed by a truth-conducive inference rule. What follows is that the inference rule in question is defeasible. An inference rule is defeasible if (i) it provides a reasonable presumption that, given certain premises, a certain conclusion holds, but (ii) that presumption may turn out to be false if other facts, not in evidence, happen to intercede.
 
-So, given that we’re following Path #1, we must arbitrarily choose to throw out certain perceptions while keeping others. This means that, even if we made the right choices, we wouldn’t know it, since those choices weren’t justified. Which in turn means that nothing we believed on the basis of sense-perception would be justified. Which, in its turn, means that we wouldn’t know anything on the basis of observation. (And, since, by assumption, we’re skeptics, we can’t say this.)[7]
+There is a big difference between an inference rule that is defeasible, on the one hand, and one that is simply bad (i.e., not truth-conducive), on the other. A bad inference rule provides no reason for inferring one thing from another. A defeasible inference rule (when good) does provide such a reason. It doesn’t provide as good a reason as a non-defeasible inference rule. But that doesn’t mean that it’s not good at all; goodness (truth-conduciveness) comes in degrees.
 
-Plus, that procedure, if adopted, would have the consequence that our senses tell us little, if anything, about the external world.[8] Since any given perception is discrepant with many others, many of our perceptions, perhaps all of them, would get the axe.
+7.4.2 Rules vs. principles
 
-Thus, Path #1 isn’t viable. So we must take Path #2. In other words, we must say that (setting aside patently deviate (mis)perceptions), our perceptions are correct.
+There’s also a big difference between a principle and a rule. Rules are about outcomes. Principles are about tendencies. Rules have the form: “if this, then that.” (If it’s a raven, then it’s black.) They’re categorical. (All members of the category raven are members of the category black.) A rule that admits exceptions is false. (A single non-black raven falsifies the rule that all ravens are black.) A correct rule can be obtained by replacing a counter-exampled rule with one that is duly hedged with exception clauses. (So, supposing that Smith is the one non-black raven, then “all ravens other than Smith are black” is indeed a correct rule.)
 
-Path 2 Evaluated: Assuming Path #2 the right one, we are stuck with a serious problem. When I look at it from one angle, the table appears square- shaped. (Let P1 be this perception.) When I look at it from another angle, the
+But a duly hedged rule is not a principle. Principles are not watered down rules. It is no accident that so many drunk drivers crashed; it’s not a statistical fluke. Nor is it parasitic on some other, more robust connection. In a society where the government forced blond people to live near nuclear waste, there would be a connection. Drunk driving is to crashing what being exposed to radiation (as opposed to being blonde in the society just described) is to getting cancer.
 
-table appears diamond-shaped. (Let P2 be this perception.) P1 and P2 cannot both
-be accurate i f they’re both taken to concern some trans-perceptual object. A given object cannot simultaneously be, and fail to be, equiangular. (Given any property F, nothing x can, at a given time, both have and not have x.) But even though, when taken to concern some transperceptual object, P1 and P2 are
-inconsistent with each other, P1 per se is perfectly capable of co-existing with P2 per se. They do co-exist. So they can co-exist. (Two conflicting statements can co-exist.) So instead of saying that P1 and P2 describe some trans-perceptual object, let’s say that they are the object that, so we wrongly thought, they describe. (Let’s say, in other words, that they’re constituents of that object.) Let’s say, in general, that our perceptions are their objects (i.e., that any given perception is a constituent of its object and that any given perception is wholly constituted by some multiplicity of perceptions).
+As we’ll see in Chapter 17, empiricists think of principles as being watered-down rules—as being expressed by categorical statements to which there are exceptions. This isn’t the right way to think about them. Principles are better thought of as registering the existence of defeasible forces. Being drunk can be thought as a car-crash-conducive force (or, more likely, confluence of forces) that, like most forces, can be overridden. Note that, whereas inference-rules are defeasible in a logical sense, forces are defeasible in a causal sense.
 
-By taking this position, we accommodate the fact that we acquire knowledge through sense-perception. We know our perceptions. (Even Cartesian skeptics concede this.) If we identify our perceptions with their objects, then we know those objects—and we know them by virtue of having sense-perceptions. So this solution accommodates the presumption that we learn about objects through sense-perception. And it also makes it unnecessary to posit surds, such as equiangular objects that aren’t equiangular.
+8.0 Knowledge of ourselves and others
 
-A systematic presentation of Berkeley’s argument [9]
+A person’s knowledge of himself is obviously much better than his knowledge of others. You obviously have a much more accurate understanding of your own mind than you do of the other people’s minds. Nonetheless, we can, within limits, have some knowledge of what others are thinking.
 
-Step 1: If our senses are to be trusted, properties are observer dependent. (If you’re an elephant, people appear small. If you’re an ant, they appear big. If you just came out of a sauna, room temp seems cold. If you just got out of an ice bath, it seems hot.)
+It is a matter of considerable dispute how we can acquire such knowledge. But here is a hypothesis that, I think, must surely be correct—at least for some, though perhaps not all, instances of knowledge of others.
 
-Step 2: The external world is totally unknowable unless we suppose that, typically, things are as they appear.
+We can, at least within limits, have direct knowledge of what is going on within our own minds. And we often know how we are likely to behave in response to an experience of a given kind. When others behave in a given way, I tend to ascribe to them the kind of mental state that accompanies instances of my behaving in that way. I know that when I am in pain, I tend to wince or clutch at the wounded part of my body (or some such). So when I see somebody else behaving in that way, I tend to assume that he or she is in pain. Comparable points hold with respect to our ascriptions of other kinds of mental states to others.
 
-Commentary on Step 2: This is a corollary of empiricism. Empiricism says: what we know, we know strictly on the basis of our senses. So if our senses tell us that x is big, then we’re entitled to believe x is big—period.
+8.1 Self-knowledge
 
-One cannot, in general, legitimately second-guess what one’s senses are telling one (at least not if one is an empiricist). One can throw out patently deviant perceptions (e.g., perceptions of suddenly appearing pink elephants). But this covers only an infinitesimal minority of our sensory experience.
+People know much about themselves. I know that, right now, I have the intention of producing a helpful essay on the theory of knowledge. I know that, right now, I’m in a pretty good mood. I know that I enjoy playing the piano. I know that I wish that I could play as well as Arthur Rubenstein; I also know that I’m sad that I cannot play as well he could. All of you have comparable knowledge about yourselves.
 
-Step 3: Things are knowable. It would be absurd to say that we don’t know anything about rocks, trees, etc.
+A striking feature of at least some of our self-knowledge is how direct it is. My knowledge that I’m in a pretty good mood is even more direct than knowledge that I am now typing on a computer. But how is this possible? Isn’t my knowledge that I’m now typing on a keyboard as direct as knowledge can be?
 
-Step 4: Things can’t have incompatible properties. A number can’t be both even and odd. A thing can’t be both big and small. A body of water can’t be both hot and cold.
+No. My knowledge that I’m typing on a keyboard is based on the sensory experiences I’m having. These experiences are both visual and tactile. (“Tactile” means “having to do with the sense of touch.”) But, given only the nature of those experiences, it is a possibility, if only a theoretical one, that I’m dreaming or hallucinating.
 
-Step 5: Suppose, if only for argument’s sake, that things exist independently of our perceptions of them. Suppose that, whether or not somebody perceives
-
-it, the vase exists (the same being true of the rock, the tree, etc.). In that case, things will have incompatible properties.
-
-Explanation of Step 5: Remember Step 3—we do know about external objects. They are not unknown. So they are as they appear. Well, they appear to have incompatible properties. One and the same thing appears both big and small, hot and cold, fast and slow, etc.
-
-Step 6 (this step is crucial to understanding Step 7, so bear with me): There’s nothing incoherent in the idea that one and the same thing should appear both big and small, hot and cold.
-
-Clarification: Suppose I say “Bill is in Virginia right now” and I then say “Bill is not in Virginia right now.” Obviously there cannot be some one thing of which both statements are correct representations. But there’s nothing incoherent in the idea that both statements should be made. While it is incoherent to hold there is some one thing which they both correctly describe, it’s obviously perfectly ok to hold that both statements (however badly they may fit together) were affirmed. Similarly, there is nothing incoherent in the idea that, at the same time, there should occur a perception to the effect that x has one temperature and also a perception to the effect that x has some other temperature. What is incoherent is the idea that there should be some thing of which both perceptions are correct representations.
-
-Step 7: If we say that our perceptions are representations of objects that lie on the other side of them, then (assuming, as we are, that our perceptions are accurate) things have incompatible properties. But if we say that our perceptions are not representations of such objects—if, instead, we say that perceptions are those objects—then things don’t have incompatible properties.
-
-Clarification: Remember Step 6. It isn’t possible for there to be two correct but incompatible representations of some one thing, even though it’s obviously possible for two such representations to exist. Our perceptions give us incompatible messages (they say that one and the same thing is both big and small, is moving both quickly and slowly, etc.). So it isn’t possible for
-
-our perceptions to be correct representations of things. But it is possible for our perceptions to exist. It is irrelevant that they are incoherent if taken to be representations of trans-perceptual entities.
-
-Step 8: It follows from Step 7 that our perceptions can’t be representations of anything.`
+My having accurate perceptions of, for example, the computer screen in front of me involves my body’s being stimulated in very specific ways by causal processes that originate with that computer screen. (Light waves must bounce off of that computer screen and disturb my retinas.) Further, those light waves mustn’t be distorted or altogether cut-off by intervening influences. If there were an uneven, thick piece of glass between me and the screen, those light waves would be distorted, and my perception of the screen would be inaccurate. If there were a piece of thick wood between me and the glass, those light-waves would be cut off, and I wouldn’t see the screen at all. So my having an accurate perception of the screen involves more than just my having a certain visual experience: that experience must be caused in a very specific way by very specific events in the external world (i.e., the world outside of my body).`
     },
     {
       id: "section-8",
       title: "Section 8",
-      content: `Step 9: But remember Step 2—we do know about things. We do know their sizes, temperatures, etc. The way to make this all work is to say: things are our perceptions of them. We know our perceptions obviously. (So if we say that rocks, trees, etc., are our perceptions, then we can explain how we can know them.) And we also know that perceptions can’t be representations of things. So we say that perceptions don’t represent reality: they are reality.
+      content: `A corollary is that an experience that is just like the one I’m having, but that is caused in the wrong way; it isn’t a perception of the screen. Suppose that, using precision instruments, an extremely skillful surgeon is creating disturbances of my retinas that are exactly like the disturbances that would ordinarily be created by
 
-Conclusion: For something to exist s i for it to be perceived. The perception doesn’t represent the thing. The perception constitutes the thing.
+light bouncing off of a nearby computer screen. In that case, I will have an experience just like that of seeing a computer screen, even though I’m not seeing a computer screen.
 
-The problem with Berkeley’s argument: its failure to take into account the relational nature of perceptual information
+There are typically many different ways of creating a given effect. If you want to hang a painting on the wall, there are a lot of different ways to do it. If you want to make it look as though Smith killed Jones, there are a lot of different ways to do that. One way, of course, would be to get Smith to kill Jones (by, for example, paying him to do so). Another would be to frame Smith. Thus, even if Smith is innocent, he can be made to look guilty. Similarly, even if there’s no computer screen nearby, my retinas and, consequently, my nervous system, can be made to undergo the kinds of disturbances that would ordinarily be caused by light-rays that had bounced off of a computer screen.
 
-Berkeley’s argument fails. But the reason why it does must be understood in terms of a rather subtle point about sense-perception—a point that will initially be hard to understand but that, after being stated abstractly, will be made clear with some examples.
+Of course, remarks similar to those just made about visual experiences hold with respect to all other kinds of sensory experience. (I’ll leave it to you to think of examples of this.)
 
-Our senses give us relational information. They tell us how things are in relation to one another and in relation to ourselves. They apprise us, not of absolute, but of relative heights, distances, velocities, temperatures, and masses; our eyes tell us, not that the car is going 35 mph, but that it is going faster than that other car; our muscles, when we exert ourselves, tell us not that the barbell weighs 215 pounds, but that it weighs more than the barbells we tried to move a moment ago. Our senses tell us, not that Smith is 7-feet tall, but that he is much taller than Jones. And our senses tell us where things are, not in relation to some absolute coordinate system, but in relation to us. So the information given to us by our senses is relational in two senses: objects are related to one another; and they are also related to an egocentric, as opposed to universal, coordinate system.
+Basically, sensory experiences, like forensic data, can be “forged”; they can be “fakes.”
 
-Once this is taken into account, it is clear why Berkeley’s argument crumbles. Consider a situation where X is walking at a rate of 1 mph, Y is sprinting at a rate of 30 mph, and Z is driving at a rate of 90 mph. (X, Y, and Z can see each other; they have good vision and normal cognitive capacities. So they know, at least approximately, what their relative velocities are.) According to Berkeley, X’s perception of Y is simply this: Y IS MOVING SLOWLY. And, according to Berkeley, Z’s perception of Y is simply: Y IS MOVING SLOWLY. And, on this basis, Berkeley concludes that Y’s state of motion (his velocity and, by similar arguments, his trajectory) exists only in the mind (or, more accurately, in the minds of X and Z and any other observers of Y). But Berkeley has misreported what the relevant individuals are being told by their own eyes. X’s eyes don’t tell him: Y IS MOVING FAST. They tell him: Y IS MOVING FASTER THAN I AM. And Z’s eyes don’t tell him: Y IS MOVING SLOWLY. They tell him: Y IS MOVING MORE SLOWLY THAN I AM.
+But such fakery seems impossible when it comes to at least certain kinds of self-knowledge. I can have an experience just like that of seeing a computer screen even if I’m not seeing a computer screen. But could I have an experience just like that of experiencing intense pain if I weren’t experiencing intense pain? Surely not. After all, an experience just like that of intense pain is an intense pain. Of course, what we just said about pain is true of many other psychological conditions.
 
-So when we consider what Y’s eyes are telling him, and put it together with what Z’s are telling him (Z), what we get is this:
+Thus, where some psychological occurrences are concerned, the appearance and the reality merge. By contrast, where knowledge of the external world is concerned, the appearance and the reality are always distinct and are often (in fact, usually) separated by a large tract of space. (Even where touch is concerned, the object touched is remote from the events in your central nervous system that mediate your experience of the object.) Thus, from an evidential, and in fact a spatial, point of view, knowledge of at least some facts about one’s psychological condition is considerably more direct than knowledge of facts about the external world—even when the externalities in question are literally being seen (or touched or heard, etc.).
 
-Z is moving fast then Y, and Y is moving faster than X.
+8.2 Some limits to self-knowledge
 
-But there is nothing incoherent about (i). It does indeed attribute two properties to Y (namely, the property of moving slower than Z and the property of moving faster than X). But there is no reason why a thing can’t simultaneously have both properties; for those properties are not incompatible—they aren’t like the properties “square” and “circle.” (i) describes a state of affairs that can, without any incoherence or self- contradiction, be attributed to the external world.
+Notwithstanding what was just said, there are reasons to believe that, in many cases, self-knowledge is as difficult to obtain as knowledge of the external world—that, in fact, knowledge of some facts about our own minds is as theoretical and indirect as our knowledge of sub-atomic events.
 
-This reasoning is easily extended to undermine Berkeley’s argument in its entirety, as another story will help make clear. X is a tiny person—he’s 1- inch tall (but otherwise like us: good vision, good reasoning skills, etc.) Y is 1-foot tall (same qualification). And Z is 6-feet tall (same qualification). They can all see one another. According to Berkeley, here’s what’s going on: Z’s eyes tell him: Y IS TINY. X’s eyes tell him (X): Y IS HUGE. Berkeley concludes Y is both tiny and huge and that, since nothing can be both tiny and huge, size must be in the mind of the observer and not in the thing
+Before we can discuss these reasons, we must define a term and we must also make a distinction. The term to be defined is “consciousness.” In everyday speech, that word is ambiguous. Sometimes, it simply means “knowledge” or “awareness.” For example, in the sentence, “Smith’s consciousness of the complexities involved in running a municipality is extremely limited,” the word “consciousness” seems to have more or less the same meaning as the term “knowledge” or “awareness.”
 
-observed. But Berkeley is wrong about what X and Z are told by their senses. X’s eyes tell him: Y IS MUCH LARGER THAN I AM. Z’s senses tell him (Z): Y is much smaller than I am. So when we put together what X and Z are told by their senses, what we get is:
+In philosophical contexts, the word “consciousness” has a different and narrower meaning. In such contexts, it refers to one’s immediate experience. (Henceforth, we will use the term “consciousness” only in its narrow, philosophical sense.)
 
-X is smaller than Y, and Y is smaller than Z.
+This must be understood aright. The term “consciousness” does not refer to the objects of your experience. Right now, let us suppose, you are feeling a cool breeze. The cool breeze is something that you are conscious of. In other words, it is an object of consciousness. But that cool breeze isn’t identical with your consciousness or with any part of your consciousness. What is a part of your consciousness is the sensation that the cool breeze causes you to have. What is also a part of your consciousness is your visual perception of the piece of paper that the cool breeze is blowing across your front lawn. But, to echo what we said a moment ago, the piece of paper itself is not identical with your consciousness or even with a part of it, even though it is something that you are conscious of (i.e., it is an object of your consciousness).
 
-And there is nothing incoherent about (ii). It doesn’t ascribe incompatible properties to Y, and it doesn’t therefore require that we abandon the view that size is in things themselves, as opposed to the minds of their observers.
+Here we must make a delicate point. Many constituents of our minds exist even when we are sleeping and even when, more generally, they are not occupying our consciousness in any way. You believe that 1 + 1 = 2. But it is only very rare occasions that this belief of yours is occupying your consciousness. Nonetheless, you obviously don’t lose that belief when it’s not occupying your consciousness. You still have that belief. This is
 
-Some additional illustrations of these principles may be in order. X is super-strong and moves barbell B easily. Y is not so strong and can barely get B to budge. According to Berkeley, X’s kinesthetic sensations (i.e., the feelings of resistance that he has when moving B) tell him: B IS LIGHT. And, according to Berkeley, Y’s kinesthetic sensations tell him: B IS HEAVY. But, contrary to what Berkeley holds, X’s sensations don’t give him a message of the form: B’s MASS IS SUCH AND SUCH. They give him relational message. They tell him what the relation is between (a) X’s making a certain degree of effort and (b) B’s moving by a certain amount. So X’s sensations tell him how B’s resistance to motion compares with his own ability to overcome such resistance. By similar reasoning, Y’s sensations tell him (Y) how B’s resistance to motion compares with his (B’s) ability to overcome such resistance. So when we put what X’s sensations are telling him together with what Y’s sensations are telling him, what we get is:
+made clear by the fact that it can readily make an appearance in your consciousness. For example, if I tell you that I’ll give you an A in the class if you answer the question “what is 1 + 1?”, you will without any difficulty be able to draw on your belief that 1 + 1 = 2, even though, in all likelihood, that belief was remote from your consciousness prior to my asking you that question.
 
-The ratio of X’s ability to move things to B’s resistance to being moved is higher than the ratio of Y’s ability to move things to B’s resistance to being moved.
+So that belief, existing as it does when it is outside of consciousness, is not a part of consciousness. It is not, as we will henceforth put it, a constituent of your consciousness.
 
-(iii) is a perfectly consistent message. In fact, it’s consistent with, and confirms, what we already knew. We knew that X was strong, and that Y was not so strong; and, given that information, it was to be expected that X would have an easier time moving B than Y and, also, that this would be borne out by the kinesthetic sensations experienced by these individuals. To sum up,
+Thus, there are instances of knowledge that are not consciousness. And there are instances of consciousness that are not knowledge. The euphoria induced by a drug is an instance of consciousness; it is a component of somebody’s immediate experience. But it isn’t an instance of knowledge. (This is consistent with the fact that somebody experiencing such a euphoria could, and probably would, have knowledge of that experience, just as you have knowledge of the piece of paper blowing across your lawn).
 
-once it is made clear that our sensations and perceptions give us relational information, it turns out that, although our senses are obviously wrong some of the time, they don’t, contrary to Berkeley argued, systematically give us contradictory reports.
+8.2.1 An important fact about consciousness
 
-Here is one example to drive these points home. X is a hand that has just been immersed in ice-cold water. Y is a hand that is been soaking in water that is very hot (but not so hot that it damages Y). B is a bucket of room- temperature water. Here is what Berkeley says (this is a paraphrase, not a quotation):
+One feature of consciousness (as philosophers use that term) is that, if something has consciousness, then there is “something it is like” to be that thing. If you are in pain, then there is “something it is like” to be you. So the presence of consciousness in something is sufficient for there to be “something it is like” to be that thing. Further, the presence of consciousness in something is necessary for there to be “something it is like” to be that thing.
 
-“When X is immersed in B, his hand says: THIS WATER IS HOT. And when Y is immersed in B, his hand says: THIS WATER IS COLD. So X and Y say opposed things about the water in B. Therefore, B’s temperature isn’t in B; it’s in the observer’s mind.”
+There is nothing it is like to be pinecone, since pinecones are not conscious. But if, by some miracle, a pinecone were to become conscious, then there would be something it was like to be that pinecone. The presence of consciousness in something is thus both necessary and sufficient for there to be something it is like to be that thing. In fact, consciousness may be identified with a thing’s having the property there being something it is like to be that thing.
 
-But Berkeley is wrong about what X and Y say. Remember that perceptual information is relational. When immersed in B, X doesn’t say: THIS WATER IS HOT. It says: THIS WATER IS MUCH HOTTER THAN
+8.2.2 An important fact about your belief that 1 + 1 = 2
 
-THE WATER I WAS JUST IN. And, when immersed in B, Y doesn’t say: THIS WATER IS COLD. It says: THIS WATER IS MUCH COLDER THAN THE WATER I WAS JUST IN.
-
-So when we put together the messages that X and Y present to their own, we get:
-
-The water in the bucket is warmer than the water that my left hand was in prior to being in the bucket, and the water in the bucket is colder than the water that my right hand was in prior to being in the bucket.
-
-There is nothing incoherent about (iv); it doesn’t attribute incompatible properties to anything; nor, therefore, does it require us to deny the mind- independence of any aspect of reality.
-
-How we actually learn what properties things have`
+These points help clarify our earlier point that your belief that 1 + 1 = 2 is not a constituent of your consciousness (even though it may occupy your consciousness, just as the spectacle of litter blowing across a street may occupy your consciousness without, of course, being a veritable ingredient of that consciousness). Although there is something it is like to have a pain or a tickle, or to experience a sense-perception, there isn’t anything it is like to believe that 1 + 1 = 2.`
     },
     {
       id: "section-9",
       title: "Section 9",
-      content: `As we’ve noted, our senses give us only relational information; they tell us, not that the object x weighs 80 pounds, but that it weighs more than object y; not that object x is moving at a rate of 50 mph, but that it is moving faster than y; not that x has a temperature of 78°, but that x is warmer than y; and so on. At the same time, we’re obviously capable of learning objects’ actual masses, temperatures, and such. But how is this possible if our senses give us only relational information?
+      content: `Of course, that belief may have effects on your consciousness—in other words, it may generate constituents of consciousness (without itself being such a constituent)—and there is something it is like to experience those constituents. For example, your having that belief may lead to your getting an A on a test, which in turn may fill you with joy.
 
-To answer this question, we must take a brief detour through the philosophy of science. Suppose you decide to measure time in terms of your own heart rate. You’ll find that, when you do vigorous exercise, everything in the universe (other than your heart rate itself) slows down. (Your heart rate does not itself slow down; for, being the standard of comparison, its rate is by definition constant.) And you’ll find that, when you are calm and relaxed, everything in the universe speeds up.
+8.2.3 A consequence of this important fact: the existence of the unconscious
 
-Here you can say one of two things. (i) Because of some strange law, your exercising causes the entire universe (except for your heart itself) to slow down (and your ceasing to exercise causes it to speed up). (ii) You shouldn’t measure rates of change with respect to your heart rate, since doing so creates otherwise absent causal anomalies and demands that relatively simple physical laws be replaced with exceedingly complicated ones.
+Thus, your belief that 1 + 1 = 2 is not a constituent of your consciousness. It is not like a pain or a tickle or a perception. But it is clearly “conscious” in some sense of the word. (It is not buried in your subconscious; it isn’t like the previously discussed processes by which your mind converts disturbances of your sensory surfaces into perceptions.) It is not a part of your consciousness. So in that sense it is unconscious. So to the extent that it is “conscious,” it is in the sense that you are conscious of it.
 
-Obviously (ii) is the right choice. You shouldn’t regard your heart rate as a periodic process. You should say that it’s your heart rate that’s changing, not the entire universe.[10]
+What we just said about that particular belief is true of many, if not all, beliefs and, indeed, of many desires, aspirations, regrets, intentions, and emotions. Consider your intention to receive a degree from an institution of higher learning. That intention obviously has effects on what you do. (You choose to show up to class, take 
 
-Comparable points hold with respect to all degree properties. (By a “degree property,” I mean one that can be had to varying degrees. So coldness is a degree property, since one thing can be colder than another. But the property of being divisible by two is not, since a number either has that property or it doesn’t.) Suppose a consequence of taking object L to have a constant length is that, when L is put in a freezer, everything in the universe (except for L itself) expands and that, when x is put in boiling water, everything in the universe shrinks. In that case, obviously, you shouldn’t take L to have an unchanging length; you shouldn’t take it as your standard of comparison. The principle implicit in all this is that, if one learns that there has been a change in the difference between x and y in respect of how much they have degree property phi, one should regard the extent to which x has phi as having changed less than the degree to which y has phi if and only if doing so is less costly, from an explanatory viewpoint, than it would be to regard y as having undergone less change (in that respect) than y or to regard x and y as having undergone equal amounts of change (same qualification). So if fewer causal anomalies are created by regarding y as having undergone less phi-change than x than are created by regarding x as having undergone more phi-change than y, then one should not regard x as approximating, to a higher degree than y, to a condition of phi-uniformity. And if fewer causal anomalies are created by regarding x and y as having undergone equal amounts of phi-change than are created by supposing one of them to have undergone more phi-change than the other, then one should regard neither x nor y as approximating a condition of phi-uniformity to a higher degree than the other. Otherwise one should regard x as approximating to a condition of phi-uniformity to a higher degree than x.
+exams, and so on.) And it therefore obviously has effects on what is occupying your consciousness. (Because of that intention, you are now reading a handout and are therefore having various perceptions and feelings that are constituents of your consciousness.) But that intention cannot be identified with any constituent of your consciousness. (That intention continues to exist even when you are asleep.) That intention is better thought of a structural fact about your mind that underlies and regulates the events that populate your consciousness, without itself being such an event. Similar remarks hold with respect to (for example) your affection for certain people, your dislike of other people, your confidence in your ability to (for example) play tennis, your doubts about your ability to (for example) play the harmonica, and so on.
 
-How this last point relates to sense-perception
+These points give us insight into an issue of great importance. You don’t have to be conscious of anything that you are in fact conscious of. You are now conscious of a piece of paper (or computer screen) in front of you. But you don’t have to be, and in a few minutes you won’t be. You may, at a certain moment, be conscious of the fact that you believe that 1 + 1 = 2. But you obviously don’t have to be conscious of the fact. In fact, most of the time, you are not thinking about that fact and therefore aren’t conscious of it (though you readily become so). So the truth is that we don’t have to be, and in fact are usually not, conscious of much of what is in our own minds. This shows that, contrary to what a number of authors have alleged, there is at least some reason to accept the thesis, which is urged by thinkers in the psychoanalytic tradition, that we are not conscious of much of what is in our own minds.
 
-Our senses constantly give us information about comparative rates of change. One’s eyes might tell one, for example, that the apparent size of the man is changing faster than the apparent size of the tree. The man’s apparent size, so one’s eyes tell one, is shrinking faster than the tree’s apparent size, even though the apparent size of each one is shrinking. Given this raw, pre- inferential, visual information, one holds any one of the following:
+Of course, thinkers in that tradition hold not only that we aren’t conscious of much of what occurs in our own minds, but also that emotional blocks may lead to our having very wrong and distorted and impoverished beliefs about our own minds. Whether that thesis is correct lies outside the scope of this book. But what seems reasonably clear is that there are good grounds for at least one contention of that school of thought—namely, that we are, at any given time, unaware of many of the events that constitute our very own mental lives. And, once this is granted, it becomes a garden-variety empirical question whether, unless we take special measures to learn about ourselves, we have more than a superficial understanding of our own minds.
 
-One’s distance from the man and the tree remains constant; but the man and the tree are both shrinking, and the man is shrinking faster than the tree.
+9.0 Knowledge by acquaintance versus knowledge by description
 
-One is moving away from both the man and the tree (and, therefore, one’s distance from the man and the tree is not constant), but the distance between the man and the tree remains constant; and, whereas the man is shrinking, the tree’s size remains constant.
+At the beginning of this chapter, we distinguished between two kinds of knowledge. The one consists of awareness of people (or, more generally, objects); the other consists of awareness of truths. There is reason to think that up to a point, but probably not entirely, the first kind of knowledge collapses into the second. The reason for this is that, with certain very specific exceptions, awareness of objects is identical with knowledge of truths of a certain kind—that, more specifically, it is identical with knowledge of truths to the effect that certain descriptions are in fact satisfied.
 
-One is moving away from both the man and the tree, but the distance between the man and the tree remains constant; and, even though both the man and the tree are shrinking, the man is doing so at a faster rate than the tree.
+A story will help clarify what it means to say that a description is “satisfied.” In order to collect insurance money, an unscrupulous store owner falsely claims that he is robbed. He gives a description of the (nonexistent) perpetrator of the (non-existent) crime. He goes to the police station and tells the police: “the person who robbed me was a tall male; he had a tattoo that said “I love mom” on his forehead; he had pointy gold teeth . . .” Here the store owner is really saying that there exists an object (a person) that has certain characteristics. To put it another way, he is saying that a certain description is satisfied, that description being “entity that is a human being who robbed me and has pointy gold teeth and is male and . . .” Any statement to the effect that a description is satisfied is known as an existence-claim. So the store owner is affirming the following existence-claim:
 
-The tree’s size remains constant, and so does the man’s; the man is moving away from the tree in one direction, and you are moving away from the tree in the opposite direction.
+(1) There exists an object that is a person, that robbed me, that is a male, that has pointy gold teeth, that has a tattoo that says “I love mom” on his forehead . . .
 
-Each of (i)–(iv) is consistent with the raw information contained in the previously described perception. But a world where any one of (i)–(iii) was correct would ceteris paribus be a world that was replete with causal anomalies absent from a world where (iv) was correct. This means that, if one were to countenance any one of (i)–(iii), one’s understanding of the world and the forces that govern it would undergo a weakening that it would not undergo were one instead to countenance (iv).
+That existence-claim is false, of course, the reason being that the relevant description (the underlined part of 2) is not satisfied.
 
-It is for this reason, then, that ceteris paribus one countenances (iv), and not any one of (i)–(iii). It is for this reason, that, after exercising vigorously, one believes that one’s heart rate sped up and not that the rest of the world slowed down; that, after lifting weights for a year, one became stronger and not that everything became lighter; that, on leaving a steam room, one’s body that has become warmer and not that the world that has become colder; and so on.
+But, of course, many existence-claims are true, the reason being that many descriptions are satisfied. For example, the following existence-claim is true:
 
-So even though it is obviously through sense-perception that we learn objects’ masses, speeds, temperatures, and so on, we don’t sense-perceive them, at least not directly. Although it is through sense-perception that one learns that the water is 78°, one doesn’t sense-perceive that the water has that temperature. What one sense-perceives is that the water is warmer than x and colder than y. Given this information, one is justified in believing that the water’s temperature is 78° just in case, in doing so, one is undermining the integrity of one’s understanding of physical reality less than one would be in not doing so. Basically, objects’ actual properties are inferred from sense- perceptions and not directly sense-perceived; and the relevant rule of inference is: “of the various ways of accommodating the raw, sensory data that you’ve been given (and there will always be several such ways), the right one is the one that is the least ad hoc (that posits the fewest causal anomalies, that has the most explanatory fertility, etc.).”
+(2) There exists a person who is currently (in Feb. 2008) the U.S. president.
 
-Primary vs. Secondary properties
+And the reason that 2 is true is, of course, that the relevant description (the underlined part of 2) is satisfied. (It is satisfied by George W. Bush.)
 
-Like John Locke, Berkeley distinguishes between primary properties and secondary properties.[11] Examples of primary properties are shape, size, density, liquidity, solidity, gaseousness, and state of motion. Examples of secondary properties are sweetness, smell, color, and timbre.[12]
+9.1 Theoretical knowledge as descriptive knowledge
 
-For a thing to have a given secondary property—e.g., for it to have the taste of Snicker’s bar—is for that thing to be prone to induce sensations of a certain kind in creatures of a given kind.
+Whenever knowledge is theoretical or otherwise indirect, it is descriptive (i.e., it consists of knowledge of the truth of an existence-claim). We are aware of the existence of electrons. But we don’t see them or otherwise sense-perceive them; and we certainly don’t have the kind of direct experience of them that we have of some of our own psychological states (e.g., our joys and sorrows). So in what sense are we are of electrons? The answer: we know the truth of various existence-claims that they satisfy, for example:
 
-For a thing to have a given primary property is for it to have an effect of a given kind on the conditions that objects must meet to occupy a certain region of space-time. By virtue of being round (or gaseous), a thing has certain effects on would-be occupants of its current location that, other things being equal, it wouldn’t have were it square-shaped (or solid) instead.
+(e) there exist various macroscopic, and therefore perceptible, phenomena that, given known physical laws, are most plausibly explained in terms of theories positing the existence of negatively charged particles orbiting around the nuclei of atoms . . .
 
-According to some, the essence of Berkeley’s argument for idealism is that primary properties are really secondary properties.[13] Thus interpreted, Berkeley’s argument is as follows:`
+We are aware of electrons in the sense that we know the truth of existence-claims that they satisfy. Since, as we discussed, an existence-claim is a statement to the effect that a description is satisfied, our awareness of electrons is entirely descriptive in nature.
+
+Remarks similar to those just made about our knowledge of electrons hold with respect to our knowledge of anything theoretical or, indeed, anything whose existence is inferred, as opposed to known directly.
+
+9.2 Perceptual knowledge as descriptive knowledge
+
+Our knowledge of directly perceived objects is strictly descriptive. Consider your current visual perception. What it tells you is that a certain existence-claim is true, that existence-claim being along the following lines:
+
+(sp) There exists a piece of paper that is in such and such a location with respect to me, that has such and such a shape and color, that has such and such discolorations on it . . .`
     },
     {
       id: "section-10",
       title: "Section 10",
-      content: `Berkeley’s argument (BA): For a thing to have a given secondary property is for it to taste, smell, feel, etc., a certain way. Some philosophers hold that, in this respect, shape, size, and other so-called primary properties are fundamentally different from secondary properties. But they’re wrong. Shape, size, etc., are quite as observer- dependent as taste, color, etc. When you’re near the house, it looks big (we’re assuming that your perception is accurate); and when you’re far from the house, it looks small (same qualification). Of course, we could say that the size an object seems to have is different from the size it actually has. But in that case, we’d be stuck saying that our senses tell us nothing, or next to nothing, about the external world, which is absurd. It follows (for the reasons given in 6.1) that the objects of sense-perception are identical with our perceptions of them.
+      content: `Perception is description. It is inconceivable that one should have a perception that didn’t describe the world in a certain way and that did not, therefore, say of the world that it contained an object of having certain characteristics. (Even if you are looking into empty space, your perception is to the effect that the description stretch of empty space is satisfied by at least one entity in the world.) Thus, a given perception tells you that some existence-claim is satisfied, and perceptual awareness is therefore descriptive in nature.
 
-The problem with BA is that, contrary to what it says, your first house- perception is consistent with your second house-perception. The first perception doesn’t say that the house is big. It tells you how its size compares with those of various objects. It tells you that it’s shorter than the telephone pole next to it, but taller than the cactus in front of it, etc. The comparative
+This shows that awareness of sense-perceived objects, and therefore of other people, is identical with knowledge of truths of a certain kind (existence-claims), vindicating our earlier suggestion that knowledge of objects at least sometimes collapses into knowledge of truths.
 
-information given to you by your second perception is consistent with it. The relative apparent sizes of the cactus, house, and telephone pole are the same.
+Are there any cases where knowledge is not descriptive? The answer seems to be “yes.” If you have an intense pain, it seems that your awareness of that pain is utterly direct and doesn’t involve your knowing that some existence-claim is satisfied. The pain is right there, so to speak, in the theatre of your consciousness, and it needn’t be represented to you through the intermediary of some description. So we have non-descriptive knowledge of at least some of our psychological states. But, for the most part, it seems that our knowledge is descriptive.
 
-In the second perception, the house appears the way that small things appear when looked at from up close. And that is the one and only sense in which the house “looks small.” But you’re not looking at the house from up close. You’re looking at it from far away. And your perception isn’t telling you that the house is close by and looks that way. It’s telling you that you’re far away from the house and it looks that way. So it isn’t telling you that the house is small. It’s actually telling you that it’s quite big.
+9.3 Procedural versus declarative knowledge
 
-When you’re near the house, your house-image hogs up your entire field of vision. It occupies more space on your visual map. When you’re far from the house, your field of vision has to include a great many objects other than the house. So it doesn’t eat up very much map-space. Thus, measured in terms of how much map-space they eat up, the first house-image is larger than the second house- image.
+We have found that, at least arguably, there are some cases of awareness that are not awareness of truths. At least arguably, we can be directly aware of some of our own psychological states and can therefore be aware of them without being aware of truths that describe or otherwise implicate them. Are there other kinds of awareness or of knowledge that are not awarenesses of truth?
 
-But that doesn’t mean that those perceptions make different statements concerning the size of the house. On a map the size of a postage stamp, the discoloration that represents Denmark will be miniscule. On a map the size of the side of a big house, the corresponding discoloration will be much bigger. But that doesn’t mean that Denmark is small according to the small map and big according to the big one. Each of those maps tells you that Denmark’s actual size corresponds to the relative, not the absolute, size of the picture of Denmark on that map. The bigger that discoloration is in relation to the other nation- representations on that map, the bigger the size thereby attributed to Denmark. Thus, the size attributed to Denmark by the small map might be twice that attributed to it by the big map.
+Some philosophers and psychologists say “yes,” the reasoning being as follows:
 
-The same thing mutatis mutandis is true of visual images. A big house no more “looks small” when looked at from far away is identical than Denmark “looks small” on the tiny map. When the house is looked at from far away, the corresponding house-image is small (i.e., it eats up a comparatively small amount of visual space). But that’s consistent with that very perception’s representing that very house as being huge.
+(KH) We must distinguish knowledge-that from knowledge-how. I know that Paris is the capital of France. This is knowledge of a truth. It is knowledge-that. I know how to ride a bike. This is knowledge, but it isn’t knowledge of a truth. It is knowledge-how, not knowledge-that.
 
-BA embodies a spurious understanding of what secondary properties are
+Any skill is a case of knowledge-how. It’s easily shown that knowledge-how and knowledge-that are fundamentally different things. No matter how much I know about the physics and geometry of bike-riding, I may not be able to ride a bike at all; and no matter how good I am at riding a bike, I may not be able to tell you the first thing about the geometry or physics involved.
 
-The health effects of eating a foul smelling cut of meat are very different from the health-effects of eating a wholesome smelling cut of meat that is otherwise observationally just like the first. The way a piece of meat smells is an indication of its ability to nourish. For this reason, otherwise hard to obtain causal knowledge is easily obtained and otherwise hard to make predictions are easily made.
+No amount of knowledge-that adds up to a skill, and no amount of skill adds up to knowledge-that. So knowledge-how is not knowledge-that, but it is, of course, knowledge of some kind or other.
 
-Differences secondary properties always correlate with causal differences. In many cases, day-to-day experience makes it clear what causal properties are associated with possession of a given secondary property. (Day-to-day experience makes it clear that things with certain tastes and smells are not fit to drink.) In other case, day-to-day experience doesn’t do this. (Day-to-day experience doesn’t make it clear how an object that is red differs in respect of its causal properties from one that is green but is otherwise identical.) But if a given object has a given secondary property, it ipso facto has some causal property that it wouldn’t otherwise have.
+But it’s a spurious argument for a false conclusion. Knowledge of a language is knowledge-how. To be able to speak English is to have a skill. But that skill involves having knowledge-that, for you must know various syntactic and semantic truths (e.g., the truth that “snow” picks out snow) to speak English. Knowledge of a language is operationalized semantic and syntactic knowledge. In general, procedural knowledge is operationalized declarative knowledge. (By “declarative knowledge,” I mean knowledge of truths.)
 
-For this reason, secondary properties are not in any relevant sense “subjective.” The term “subjective,” as John Searle (1992) points out, has two very different meanings. To say that such and such is “subjective” can mean that
-its existence presupposes that of some subject, or it can mean that it embodies prejudices or other subject-specific idiosyncrasies that tend to inhibit the acquisition of knowledge.
+Of course, not all procedural knowledge starts out as declarative knowledge. (Your ability to ride a bike didn’t start out as non-procedural knowledge. It was procedural all along.) Moreover, one has no conscious access to the declarative knowledge internal to one’s procedural knowledge. (One has conscious access only to analogues of that knowledge. A given piece of knowledge may be stored at many different cognitive levels. Knowledge is oftentimes “over-represented.” A baseball player who is also a physicist may have two distinct pieces of knowledge of some one fact.) Contrary to what Ludwig Wittgenstein (1889–1951) and John McDowell (1942– ) hold, the conclusion to be drawn from these facts is not that knowledge-that is no part of knowledge-how, and is instead that the mind is compartmentalized, and the right hand doesn’t always know what the left is doing.
 
-My belief that 2 + 2 = 4 is subjective in sense (i). That belief presupposes the existence of a subject. There can’t be disembodied beliefs floating about.
+10.0 Intuitive versus discursive knowledge
 
-[14] But that belief isn’t subjective in sense (ii). It is (so we will assume) based on rational consideration of the relevant information. By contrast, my intense fear of people who wear plaid shirts (which is based, not on rational consideration of the relevant data, but on childhood traumas that we needn’t discuss) is subjective in sense (ii). In other words, it is rooted in peculiarities of my own person that make it harder for me than it would otherwise be to see things as they are. My olfactory perception that the maggot-infested meat in front of me smells awful is subjective in sense (i) but not in sense (ii). It is subjective only in the trivial and irrelevant sense in which any mental entity, even a coolly made judgment, is subjective: it is subjective in the same way as my rational and informed belief that 2+2=4 is subjective. But it isn’t subjective in the same way as my prejudice-driven fear of people who wear plaid shirts.
+Whenever we know something without knowing how we know it, we have intuitive knowledge. Whenever we know something and we do know how we know, we have discursive knowledge. So to know something intuitively is to “just know it,” whereas to know something discursively is to know it while also knowing the grounds on the basis of which one knows it.
 
-Bearing this in mind, suppose that, all of a sudden, the way things smelled was no indication as to whether they were rotten or not. So, for example, a putrid-smelling cut of meat might or might not be good to eat—its smell would give you no information as to its fitness as a source of nourishment—the same being true of a wholesome-smelling cut of meat. In general, we wouldn’t know anything about an object’s causal properties from the way it smelled. But we often know a lot about a thing’s causal properties from the way it smells. Smells correlate extremely reliably with certain causal features of objects—sometimes much more reliably than other properties. Sometimes the way thing smells is the only indication (short of eating it or sending it to a toxicology lab) that it’s laced with poison or that it’s completely rotten.
+Some short stories will clarify these points.
 
-Smells track primary properties; they track facts about microstructure that would otherwise be hard to detect. If a police-detective suspects that X is pure cocaine, he can verify his hypothesis by (i) snorting X, which would have various adverse consequences, (ii) sending X to a forensics laboratory, which would be extremely slow, or (iii) tasting it, which would be quick and easy.
+Story #1. Timmy, who is 10 years old, is in a classroom and he is looking at a figure on the blackboard. The teacher points to the figure and asks Timmy “what shape does that have?” Timmy correctly says “it’s a circle.” The teacher asks: “how do you know? Why is it a circle as opposed to oval?” Timmy says: “I just know. It’s just obvious that it’s a circle.”
 
-A relevant fact about method (ii) is that many scientific techniques would have been impossible to develop had there not been reliable correlations between microstructure and odor. This is true of secondary properties generally.`
+Story #2. Jones, who is a math major, is in a classroom and he is looking at a figure on the blackboard. The professor points to the figure and asks Jones “what shape does that have?” Jones says “it’s a circle.” The professor asks: “how do you know? Why is it a circle as opposed to oval?” Jones says: “because, if x and y are any two arbitrarily short segments of that shape’s periphery, x’s degree of curvature equals y’s.”
+
+Commentary: Obviously both Jones and Timmy know that the figure on the board is a circle. But Jones knows something that Timmy does not know. But what, exactly? A possible answer is this: “Timmy doesn’t
+
+know why the figure is a circle, whereas Jones does have that knowledge.” But surely Timmy’s belief is based on the very fact about the figure’s shape that Jones has described. It seems to me that—in some way, at some level—Timmy is aware of the fact about that figure that Jones is describing. He doesn’t know it in the same way as Jones—but he still knows it. So it is wrong, or at least very misleading, to say that Timmy doesn’t know what it is about that figure that makes it a circle.
+
+10.1 How intuitive and discursive knowledge differ
+
+Here’s what I think. Jones does, whereas Timmy does not, know on what grounds he himself is judging the figure to be a circle. Timmy and Jones both believe that the drawing is a circle, and (so we may assume) each believes it for the right reasons. But Jones knows, whereas Timmy does not know, what the considerations are that are moving him to make that judgment. The difference between Timmy and Jones is that Jones has a kind of self-knowledge that Timmy lacks.
+
+10.2 How intuitive and discursive knowledge differ (continued)
+
+Here’s another hypothesis (which, I think, is compatible with the one just given). Even though both Jones and Timmy know that the drawing is a circle, Jones knows this in two distinct ways, whereas Timmy knows it in only one way. Timmy has a strictly visual (or, in any case, sensory) knowledge of this fact, whereas Jones has what might be described as propositional knowledge of this same fact. Let us now develop this point.
+
+First of all, a proposition is what is meant by a sentence—it is the information encoded in a sentence. The information provided by sentences has two striking features: first, it is very schematic; second, it is the kind of information that can be grasped only through an act of judgment, as opposed to perception. (These two facts are related.)
+
+Suppose you see a certain man, whom you know to be Smith, next to a certain telephone pole, and you report that fact by saying:
+
+(SP) “Smith is next to that telephone pole.”`
     },
     {
       id: "section-11",
       title: "Section 11",
-      content: `There are some apparent counterexamples to our contention that secondary properties track microstructure. For example, a thing’s color doesn’t correlate reliably with its microstructure. From far away, the ocean water looks black; from up close it’s transparent. Locke concluded from this that secondary properties are subjective.
+      content: `Compare what you actually see to SP. You don’t just see Smith. You see an individual with very specific characteristics (a specific shape, a specific posture or series of specific postures, wearing specific clothes, having hair of a specific color, and so on). And you don’t just see a telephone pole. You see an object having a specific shape, in a specific location, with a specific color (and with specific discolorations on it), with wires of a certain kind attached to certain parts of it, and so on. Thus, the sentence provides a very schematic and abstract representation of the information provided to you by your visual perception. So, from one viewpoint, the sentence under-represents the content of your visual perception.
 
-But this is not the only conclusion to draw. An object’s apparent color is a function both of that object’s microstructure and of the relevant observer’s physical relation to that object. But so does an object’s apparent shape, apparent size, smell, etc. So the variability of apparent color no more entails the subjectivity of color than does the variability of apparent shape. And so long as the conditions of observation are held constant, an object’s apparent color does reliably correlate with its microstructure, just like its apparent shape (though not, it must be admitted, to as high a degree).
+But, from another viewpoint, the sentence over-represents the content of your perception. Given only what you see—given only what your eyes are telling you—it could be that you are seeing somebody other than Smith; it could be that you are seeing somebody who looks just like him but isn’t him—or even that you aren’t seeing a person at all and are in fact seeing a robot. When you characterize that thing as “Smith,” you are making a judgment as to who and what that thing is; you are making a judgment as to the biological species and as to the specific identity of that individual. Though partially based on what your eyes are now telling you, that judgment incorporates information that is not derived from that specific perception—information that is derived from past meetings with various individuals and from inferences drawn therefrom.
 
-Our perceptions of primary properties are very different from our perceptions of secondary properties. When one sees a porcupine, one’s visual image has a structural similarity to that of the porcupine; given any two features of the porcupine that are distinguished b y image, there are corresponding differentiations in that image.[15] Perceptions of secondary properties are very
-different; they aren’t internally differentiated, at least not in a way that at all corresponds to the objective facts to which they are hewed.
+And given only what your eyes are telling you, you don’t know that you are seeing a telephone pole. A telephone pole is something that serves a specific function within a complicated network of social and physical relations. When you are staring at the telephone pole, you cannot literally see it performing these functions. Thus, implicit in your characterization of that thing as a “telephone” pole is a judgment as to its social function. And, though partially derived from your sense-perception, the grounds for that judgment have roots in
 
-This, presumably, is at least part of the reason why it’s widely held that an object’s secondary properties are really properties of the subject’s experiences of that object, and not of that object itself. (It’s also why it seems more natural to speak of “sensations” of taste, smell, etc. than of “perceptions” of them.) But, I will now argue, an object’s secondary properties belong to it no less than its primary properties. I must warn that the forthcoming argument is quite intricate and that, for the first few paragraphs, it will seem as though I’m arguing for the contention that an object’s secondary properties don’t really belong to it. I must ask for a certain amount of patience on the reader’s part.
+past experiences of yours and also in inferences drawn therefrom. So, from that viewpoint, SP over-represents what your eyes are telling you on this occasion.
 
-Let S be the smell that, in actuality, is had by extremely putrid meat; and let S* be the extremely pleasant fragrance that, in actuality, is given off by eucalyptus trees. There is no inherent reason why eucalyptus trees couldn’t have S and there is no inherent reason why rotten meat couldn’t have S*. In other words, if there occurred a smell-exchange between eucalyptus trees and rotten meat, we would not, at least not for that reason alone, forfeit the causal knowledge that we now have by virtue of knowing that a cut of meat has S or that a eucalyptus tree has S*.
+Similar points hold with respect to the differences between Timmy and Jones. Jones isn’t simply seeing a certain object’s shape; he isn’t simply uploading perceptual information. He is making a judgment about that information. (So Jones is generating “meta-information.”) By contrast, Timmy is just uploading the information.
 
-Of course, there would initially be a loss of knowledge. One would mistakenly think that the pleasant-smelling cut of meat one was about to eat was not rotten. But given some time to adjust to the new smell-situation, one would cease to make such mistakes.[16]
+A related point is that, although both Timmy and Jones know that the drawing is a shape, Jones knows this fact in more ways than Timmy. This can be understood in terms of our earlier point that knowledge is descriptive. Here the fact known is that the drawing is a circle. Timmy knows one description of that fact—he knows a visual or graphic description of that fact. But Jones knows both this graphic description and a conceptual or propositional representation of it.
 
-There is another reason why, even though it wouldn’t have any lasting affect in our ability to acquire knowledge through olfaction, that smell-exchange
+We thus seem to have two answers to the question “what does Jones know that Timmy doesn’t?” First, Jones has a certain kind of self-knowledge that Timmy lacks: Jones does, whereas Timmy does not, know what the considerations are that led him to believe (rightly) that the drawing is a circle. Second, Jones knows the fact in question under two different descriptions (one pictorial, the other conceptual), whereas Timmy knows it only under one description.
 
-would initially compromise our ability to do so. This fact initially suggests that olfaction doesn’t give us knowledge of the causal structure of the world. But, duly scrutinized, it turns out to entail that olfaction is, like vision and audition, does give us such knowledge.
+10.3 The paradox of analysis
 
-Much of the knowledge that we acquire through the sense of smell is based on the comparative properties of our olfactory sensations. Other things being equal, the more rotten a cut of meat is, the worse it smells. Other things being equal, the more pungent the fragrance of a eucalyptus tree is, the richer that tree is in the chemical responsible for that smell.
+These points may give us some insight into an old philosophical dispute. Consider the statement:
 
-Bearing this in mind, suppose that S is the exact smell had (under a given set of circumstances) by a cut of meet that was rotten to degree n, and that S* is the fragrance (same qualification) of a eucalyptus having amount m of the relevant chemical. Because the previously described exchange hasn’t occurred, given a cut of meat having S and some other, otherwise observationally identical cut of meat, with a much stronger (weaker) version of S, I know on that basis that ceteris paribus the latter cut of meat is more (less) rotten than the former. For this reason, if the exchanged in question occurred but that other, compensatory changes didn’t occur alongside t i , our ability to acquire comparative knowledge of this kind would be diminished.
+(CR) x is a circle if and only if x is a two-dimensional figure of uniform curvature.
 
-But there’s no reason why any given set of causal properties should be associated with any given type of olfactory sensation. What is necessary is that, once the assignments are made, their mutual relations parallel the mutual relations of their objects.
+Obviously CR is informative. It isn’t like the statement:
 
-(SA[17]) So you admit that its having this as opposed to that odor does not, in and of itself, diminish our ability to learn about the world through the sense of smell. You admit, in other words, that rotten meat doesn’t have to have the smell it does. But in admitting this, you’re admitting that it doesn’t really have that smell.
+(CC) x is a circle if, and only if x is a circle.
 
-There are two problems with SA.
+CR is an example of a conceptual analysis. A conceptual analysis is a statement that lays bare the structure of a concept.
 
-Problem #1: When we say that a given cut of meat has a bad smell, we’re talking about the cut of meat. If the word “smell” referred to sensations, then sentences like “that meat has an awful smell” wouldn’t be about the meat. By
-the same token, so far as that sentence i s about the meat, it isn’t about sensations. Thus, to the extent that it really is about the meat, whether or not that sentence makes a true statement has nothing to do with anyone’s sensations. And to the extent that it isn’t about our sensations, “that meat has an awful smell” is about the meat’s causal properties or, in any case, is about some other (probably related) mind-independent fact.
+According to G.E. Moore, it is paradoxical to suppose that conceptual analyses can be informative. There is, he says, a “paradox of analysis.” Moore’s reasoning seems to be this. The sentence “water is H2O” expresses an analysis of water. In that sentence, the words flanking the “is” refer to the same substance. If they didn’t, that sentence wouldn’t express a correct analysis. For the same reason, the expressions flanking the “iff” in a sentence express a conceptual analysis must refer to the same concept. But if they did, then CR would be trivial, like CC, and thus fail to be an analysis.
 
-Problem #2: SA establishes that smell is mind-dependent only to the extent that it establishes the obviously, or at least presumably, false conclusion that size and shape are mind-dependent.
+This is not good reasoning. True—“water is H2O” expresses a “chemical analysis”; and, in it, the two words flanking the “is” co-refer. True—CR expresses a “conceptual analysis.” But it doesn’t follow that, in it, the expressions flanking the “iff” must co-refer. Moore’s reasoning is comparable to that of somebody who thinks that, since so and so isn’t interested in having “legal” (law-related) discussions, so and so has no wish to have “legal” (law-permitted) discussions.
 
-Look at the book in front of you. Let V be the visual sensation you are having. Under otherwise unchanged circumstances, you could have a visual sensation that, although very different from V, gave you either the very same information or that gave you much more information. In human beings, the set of sight isn’t nearly as acute as it is where certain other species are concerned. Were they to look at the book in front of you, under conditions just like the ones that actually obtain, they’d have sensations very different from V that contained
-all the information contained in V, and then some.[18] You could have visual sensations very different from the ones you actually have without, for that reason, failing to know anything that you do know.
+In any case, Moore’s paradox is easily enough dissolved. The truth that one grasps in virtue of knowing that:
 
-But this doesn’t entail that the facts of which vision apprises us are mind- dependent. V gives you a lot of information about the book’s location, its shape, and its size. And V’s shape, size, etc., are quite definitely mind- independent.
+(i) x is a circle
 
-“But aren’t you begging the question against Berkeley in saying this?,” it will be asked. “Wasn’t Berkeley arguing that, since (as you just pointed out) secondary properties are relevantly similar primary properties, to be is to be perceived?”
+is different from the truth that one grasps in virtue of knowing that:
 
-Berkeley does indeed argue that. But he also takes it for granted that secondary properties are mind-dependent. In other words, his argument has the form: (i) secondary properties are mind-dependent; (ii) secondary properties are relevantly similar to primary properties; (iii) therefore, primary properties are mind-dependent; (iv) it follows from (iii) that objects are mind-dependent—are creatures of the mind.
+(ii) x is a two-dimensional figure of uniform curvature.
 
-But I argued that secondary properties aren’t mind-dependent. I reject step (i), and provided an independently plausible reason for doing so. Therefore,
+Both of those truths describe the same fact—the fact that a certain object has a certain shape. But a given fact can obviously be described in different, but equally correct ways. The fact that x is a triangle can be described by saying that x is the area bounded by three straight edges, any two of which intersect, but not all of three of which do so. And that same fact can be described by saying that x is a three-sided, straight-edged, closed, planar figure. And:
 
-what I’ve said doesn’t beg any questions against Berkeley.
+(iii) x is a triangle iff x is the area bounded by three straight edges, any two of which intersect, but not all of three of which do so iff x is a three-sided, straight-edged, closed, planar figure
 
-6.4.2 Is temperature a primary or a secondary property?`
+is just another way of saying that there are three different ways of describing x’s shape.
+
+11.0 Justification vs. discovery
+
+The question:
+
+(1) What events in Newton’s mind led to his coming up with his theory of gravitation?
+
+must be distinguished from the question:
+
+(2) What merit does that theory have?
+
+One can know the answer to the one question without knowing the answer to the other. To know why Newton had such and such beliefs, I don’t need to know whether those beliefs are correct or otherwise meritorious, and to know whether those beliefs are correct or otherwise meritorious, I don’t need to know why Newton had them.
+
+Given a belief, the question “is it correct?” is to be distinguished from the question “how was it arrived at?” and knowing the answer to the one question doesn’t necessarily involve knowing the answer to the other.
+
+“Justification isn’t discovery.” Philosophers of science often say this. In so doing, they’re affirming the points just made.
+
+11.1 The connection between justification and discovery
+
+Granting that an idea’s pedigree is to be distinguished from its merits, it’s misleading to say that justification isn’t discovery. To discover something is to come to know it. Knowing something involves having a justified belief in it. The justification for that belief will be encoded in the thoughts that led to that belief. No justification, no knowledge. No knowledge, no discovery. Thus, justification is discovery—or at least a good part of it.
+
+We must distinguish discovering something from merely coming to believe it. One cannot discover something without coming to believe it, but one can come to believe something without discovering it. Coming to believe something doesn’t necessarily involve being justified in believing it or, therefore, in knowing it or, therefore, in discovering it.`
     },
     {
       id: "section-12",
       title: "Section 12",
-      content: `Some properties that seem to be secondary turn out to be primary. A brief examination of one such property will clarify some of the points just made.
+      content: `But to the extent that a person’s thought-processes are expressions of intellectual ability, and not of prejudice or some other discovery-thwarting factor, that person’s beliefs are likely to be justified and, consequently, that person won’t come to believe something without being justified in doing so. Given that the conjectures that led to great scientific and intellectual advances are obviously reflections of intellectual ability, as opposed to blind luck, it follows that oftentimes the justification for such a conjecture is to be found in its psychological antecedents. It follows that justification is inherent, not just in scientific discovery, but also in scientific proto-discovery. In other words, it’s inherent not only in the processes that lead to advances, but in the processes that lead to the conjectures that lead to such advances.
 
-For an object to have a certain temperature is for the particles composing it to have a certain mean kinetic energy. (Basically, it’s for those particles to move around in a certain way. The faster the movements, the greater the temperature. [19]) But it’s initially tempting to categorize temperature with sweetness and, thus, to see it as secondary property.
+Great ideas often consist of many intricately interconnected subsidiary ideas. The odds of accidentally stumbling upon those ideas, as opposed to arriving at them on the basis of knowledge and insight, are exceedingly slim. Unless Newton and Keynes were just lucky, which is unlikely, the thoughts they had along the way to making their discoveries were driven by an understanding of how the evidence at their disposal ought to be interpreted. Those thoughts were therefore to the effect that, since such and such evidence justifies thus and such contentions, thus and such contentions ought to be accepted; therefore, thus and such contentions are true. So, setting aside cases where the discoverer was simply lucky, the psychology and the logic of discovery mirror each other.
 
-There are a couple of reasons for this. First, secondary properties are modality-specific. Sweetness can be tasted, but not heard, seen, touched.
+Pascal said “it is through intuition that we discover; it is through logic that we prove.” This is wrong. It is through logic that we discover and it is through logic that we prove. For there is no discovery without justification. An unjustified intuition isn’t a discovery at all. And if an unjustified intuitions happens to be right, it’s a matter of luck. While some non-trivial theoretical innovations may be made through luck, most of them are not. (I doubt that any of them are.) And a correct belief arrived at through intuition, as opposed to luck, is ipso facto justified. Proof is the identification of the logic embodied in discovery.
 
-By contrast, primary properties are transmodal. Squareness can be seen or touched. In fact, creatures with very good hearing (e.g. bats) can hear shapes, just as we can see them; bats can detect an object’s shape through sonar. And creatures with a very olfactory sense (e.g., moles) can smell shape.
+11.2 Discovery vs. prediscovery
 
-According to some, including Locke and Berkeley himself, temperature can be known only through touch. But this isn’t true, of course. Given what temperature is (namely, molecular motion), it is just as capable of being known through sight or audition as it is of being known through touch. But it’s obvious why someone would think otherwise.
+“For all we know,” many a philosopher of science says, “it was Newton’s being hit on the head by an apple that led him to posit the inverse-square law. So we can’t expect to find much of relevance to the justification of a conjecture in the processes that led to it. While it may be of interest to psychoanalysts, the psychological back story is no concern of those interested in the logical structure of science.”
 
-There’s another reason why temperature is often falsely regarded as a secondary property. There isn’t anything inherently pleasant or unpleasant about seeing a square-shaped object or a fast-moving object. Under certain circumstances, it may be very unpleasant to see something move with a certain speed. But the connection is circumstance-specific. There is, however, something inherently unpleasant about certain odors, tastes, and timbres. In general, primary properties are not inherently associated with aesthetic properties—any such association is circumstantial—whereas secondary properties are non-circumstantially associated with such properties. Very high and very low temperatures are non-circumstantially associated with unpleasant sensations, and moderate temperatures are non-circumstantially associated with pleasant ones.
+Not everybody who is hit on the head becomes an innovator in physics. So far as a blow to the head had anything to do with Newton’s discoveries, it was only by way of its triggering an intricate train of thought. We must distinguish the instigators of a thought process from the thought process itself. Being hit on the head was no part of Newton’s discovery process. It was, at most, a part of his discovery pre-process. The blow, supposing that it happened, merely activated the relevant processes and therefore wasn’t constitutive of them.
 
-Nonetheless, temperature is a primary property, since an instance of temperature is identical with various instances of motion.
+11.3 The roots of the problem
 
-A second Berkeleyan argument—“To be is to be conceived”
+The connection between discovery and justification is easy to overlook if one doesn’t bear in mind the following three points:
 
-At one point, Berkeley argues that to be is to be conceived (“esse concipi ist”). In other words, things are the awarenesses that we, or other thinking beings, have of them.
+(1) Having a justification for a belief doesn’t always involved knowing what that justification is.
 
-Here’s his argument. Try to conceive of something that exists but isn’t conceived. You can’t do it. Why not? Because you just conceived of it. If you try to conceive of some chicken that isn’t conceived of, then you just conceived of it, and it isn’t unconceived. Thus, nothing unconceived can be conceived to exist. Therefore, to exist is to be conceived.
+(2) Knowing that justification doesn’t always involve being able to say what it is. (One can’t always articulate what one knows.)
 
-The problem with this argument is that, contrary to what Berkeley assumes, propositions, not objects, are the objects of conception. When one “conceives of a 50-pound chicken,” what one is doing is considering a proposition, to wit: there exists a chicken that weighs 50 pounds, which is equivalent with the property of being a 50-pound chicken is instantiated. There isn’t some specific chicken x such that x weighs 50 pounds and one is thinking about x. When one conceives of an unconceived chicken, there isn’t some specific chicken x that one is thinking about but that, at the same time, no one is thinking about. What’s going is that one is considering the proposition: there exists some chicken or other that nobody is thinking of, which is equivalent with the proposition: the property of being a 50-pound chicken that nobody is thinking of is instantiated. And that proposition is clearly not an absurd one. So Berkeley’s argument fails.
+(3) Being able to articulate that justification is different from actually doing so and, therefore, from transmitting that justification to others.
 
-The phenomenal reduction
+11.3.1 (1) explained
 
-First some terminological points. An object-statement is one that concerns mind-independent entities, e.g., “that statue is over ten feet tall” is an object statement. A perception-statement is one that concerns one’s own perceptions (e.g. “I am having an experience that, if it were veridical, would be of a statue that is over ten feet tall”). Two statements are observationally equivalent if there is no observation that (dis)confirms the one either more or less than it (dis)confirms the other. (All analytically equivalent sentences are observationally equivalent—but not vice versa, as we’re about to see.) Finally, a property or relation is observationally inert if no instance of it could possibly affect what anyone observes.
+There is often a delay between having a justification for a belief and knowing what that justification is. My intuition tells me that so and so is ill-intentioned, even though, on the surface, he is behaving amicably; that a given sentence is grammatical, even though my grammar book classifies it as ungrammatical; that a given animal is about to attack, even though it isn’t giving off any of the obvious signs.
 
-The phenomenal reduction
+We trust our intuitions, and our confidence in them is usually vindicated. (Speaking personally, I always regret second-guessing my intuitions.) But when we have them, we don’t know why they are to be trusted. If we did, they wouldn’t be intuitions, since an intuition is, by definition, a belief whose justification, if it exists, is unknown to the person having the belief.
 
-For the reasons given earlier, strict empiricism leads to either skepticism or to idealism. Skepticism and idealism are both deeply at odds with commonsense. Berkeley agreed that skepticism was at odds with commonsense. But he denied that idealism had this defect. He held, in fact, that idealism is the commonsense view.
+Some have said that, for this very reason, intuitions are never knowledge. “If one has grounds for believing something,” it is said, “one knows what those grounds are.”
 
-In an effort to vindicate this obviously false claim, Berkeley argued that any object-statement that we could have any good reason to believe correct can be reinterpreted as a perception-statement.
+This reasoning couldn’t possibly be more off the mark. It is only to the extent that one hasn’t fully internalized the relevant principles that one’s thought fails to be intuitive. It is only pedants and neophytes who rely on discursive thought. Good pianists don’t have to think before they hit every note. Bad pianists do. Good pianists, unlike their bad counterparts, have internalized the relevant rules and, for that reason, don’t need crutch of conscious, discursive mentation. Relying no consciously executed operations to apply rules is like relying on an instruction manual.
 
-Here is a modernized presentation of Berkeley’s reasoning:
+Discursive thought is remedial thought, and thought is non-remedial only insofar as it’s intuitive. It doesn’t follow that all non-discursive is good. But it does follow that not all intuitive thought is bad. Given that knowledge is intuitive only in so far as its possessor doesn’t know the justification for it, it follows that one can be justified in having a certain belief without knowing what that justification is.
 
-(BR[20]) A statement about the external world is meaningful only to the extent that, were it true, we’d have observations that we wouldn’t otherwise have.
+Nonetheless, philosophers of science tend to hold that one has a justification only when one states, or at least can readily state, one’s justification. For this reason, they’re forced to say intuitions are never justified. Given that scientific breakthroughs result largely from intuitive thought and often themselves take the form of intuitions, philosophers of science have no choice but to see the generation of discoveries as having no connection, or only a fortuitous connection, to the eventual justification of them.
 
-This entails that such a statement is meaningful only to the extent that it concerns observations. When the possible observations run out, so does the meaning. Thus, “Smith has a car” is without meaning to the extent Smith’s having a car is observationally inert, the same thing mutatis mutandis obviously being true of “Brown has a car.” And
+11.3.2 (2) explained
 
-“Smith’s car weighs twice as much as Brown’s car”
+One can know one’s reason for having a given belief without being able to state them. A skillful interrogator may know why he believes that the suspect his lying but not able to say why he thinks this. His judgments are made on the basis of subtle cues that he might have a hard time articulating. Articulating one’s knowledge may involve translating it from one medium into another. This is the case with the interrogator. His judgments are responses to visual information. Articulating those judgments would involve translating that information into a non-visual medium.
 
-is meaningful only to the extent that, for any objects x and y, if x weighs twice as much as y, there would ipso facto occur observations that would not otherwise occur.
+Imagine the following. Max believes that metal usually expands when heated, and this belief of his is thoroughly justified. (He’s done numerous experiments, absorbed copious amounts of theory, and so on.) But for some reason Max refuses to state his reasons for having that belief. Max’s situation is very different from the interrogator’s. Unlike the interrogator, Max knows what the justification for his belief is. In any case, even though Max’s belief is thoroughly justified, it could be said that Max has “failed to justify” it. Thus, the expression “unjustified belief” is ambiguous. On the one hand, it can refer to beliefs that aren’t justified. On the other, it can refer to beliefs the justifications of for which, if they exist, haven’t been stated.
 
-If we replace all of the constants in (1) with variables, what results is
-
-the sentence-form:
-
-A bears R to B.
-
-A true sentence results if the variables in (2) are replaced with constants referring to classes of perceptions. Let K1 be the class of perceptions that
-
-one has in virtue of the fact that Smith’s car exists. (K1 might include a perception of Smith pulling out of his garage.) Let K2 be the class of perceptions that one has when, and only when, there are objects x and y such that x weighs twice as much as y. And let K3 be the class of perceptions that one has in virtue of the fact that Brown’s car exists.
-
-If a given observation O confirms (1) to a degree, it confirms
-
-K1 bears K2 to K3
-
-to that same degree. (In this context, “confirms” is to be taken to refer to positive or negative confirmation.) If a given observation O* (dis)confirms any one of these three claims, it is ipso facto (not) a member of one of K1–K3. So there can’t be an observation that (dis)confirms (1) more or less than it (dis)confirms (3).
-
-There is therefore no observation-based reason to prefer (1) to (3). So assuming, as we are, that empiricism is correct, and that all good reasons are observation-based, it follows that there is no reason at all.
-
-But the very fact that there is no such reason is itself a reason to prefer (3) to (1). (3) doesn’t posit anything for which there is no observational evidence. (We’ll henceforth use the word “trans- observational” to describe entities for whose existence there is no observational evidence.) But (1), at least as many philosophers interpret it, does posit trans-observational entities.[21] And to the extent that a sentence demands the existence of trans-observational entities, it is meaningless. Why? Because sentences are meaningful only to the extent that, if true, they make a difference; and, given the truth of empiricism, a sentence makes a difference only if it makes an observational difference.
-
-The viability and significance of the phenomenal reduction`
+11.3.3 (3) explained`
     },
     {
       id: "section-13",
       title: "Section 13",
-      content: `In this context, I’ll use the word “perception” to denote any mental state that, if veridical, is an accurate sensory observation but that needn’t be veridical. Thus, hallucinations are perceptions, as we’ll be using that word, and so are veridical perceptions.
+      content: `Even though a given scientist has cogent reasons for accepting a given hypothesis, and makes every effort to communicate them to others, it doesn’t follow that others know what those reasons are. Others may not understand what that scientist is saying—maybe his theories are too advanced for them. Maybe they do understand what he’s saying but haven’t yet a chance to authenticate his results. Until they have good reason to accept the scientist’s testimony, his justification for accepting the theory in question isn’t yet theirs.
 
-You have a perception of Smith driving a car. Let P be that perception. P is obviously evidence, albeit defeasible[22] evidence, that Smith is driving a car. Berkeley admits this. In other words, Berkeley admits—as he surely must—that, other things being equal, your having a perception of Smith driving a car gives some weight to the contention that Smith is driving a car.
+When epistemologists say that a belief is justified, they mean that the person who has it is justified in having it. When philosophers of science say that a belief is justified, they mean either what epistemologists mean or, what is more likely, they mean that people in general are justified in having it.
 
-But how is P evidence of Smith’s driving a car? It’s evidence of it because it says that Smith is driving a car. If your mother, who you trust, calls you up and says “Smith is driving a car (which he shouldn’t being doing, since he’s blind drunk),” you’re likely to believe that Smith is driving a car, even if you didn’t previously have any reason to believe it. The reason is that you regard your mother’s testimony as evidence to the effect. You also regard your visual perception of Smith driving as (extremely strong) evidence to that effect. You do this because your eyes are telling you—much as your mother might, but much more convincingly—that Smith (or, at any rate, somebody who looks a lot like him) is driving a car.
+There was a time when many people believed that smoking causes lung cancer, but when only a few researchers actually knew it, since those researchers alone knew the relevant clinical data. During that time, it would have been correct to describe “the widespread belief that smoking causes cancer” as unjustified.
 
-Part of what your eyes are telling you is that some spatially remote object (namely, Smith) bears a certain relation (namely, that of driving) with respect to some other spatially remote object (namely, the car Smith is driving). And in telling you that Smith and his car are spatially remote from you, your eyes are saying, or at least implying, that Smith isn’t a part of you or, therefore, of your mind.
+In general, there are many cases where the belief in such and such is unjustified and therefore isn’t knowledge, even though specific scientists had already discovered such and such and, therefore, knew it and, therefore, were justified in believing it. It thus happens that such and such is discovered before the belief in it is 
 
-It may be that P is wrong. It may be that you’re hallucinating and that, when you come down from your acid trip, it will turn out that Smith wasn’t driving at the time in question. But P still said that he was driving, and it still said that there exists some spatially remote object bearing a certain relation to some other such object.
-
-Any given perception is to the effect that objects that aren’t a part of you bear certain relations to one another and/or individually have certain properties. So to the extent that our sense-perceptions are evidence of anything, they are evidence of trans-perceptual objects.[23]
-
-And that is why statements about perceptions cannot possibly be equivalent with statements about perceptions.
-
-8.0 Two insights of Berkeley’s
-
-Berkeley’s argument for idealism does not go through, and neither does his attempt to reduce statements about objects to statements about perceptions. But, in the process of trying to establish idealism, Berkeley had two extremely profound and original insights, whose philosophical consequences are still being fathomed, to wit:
-
-many of the “statements” we make aren’t really statements at all, and are instead statement-forms,
-
-and
-
-a statement’s grammatical form may not coincide with its logical form— that, in other words, a statement must be reparsed if its meaning is to be made clear.[24]
-
-explained: “The number five is odd” is a statement. It attributes a definite property to a definite object. The expression ‘x is odd’ isn’t a statement. It would be a statement if the variable were replaced with a constant. A given statement form may be true ‘under some interpretations of it’ and false under others. This means that replacing the variables with constants may yield truths or falsehoods.
-
-An “interpretation” of a statement-form is simply an assignment of constants to the variables. To model a statement-form is to identify an interpretation of it that yields a true statement. Here is a trivial example:
-
-A bears relationship R to B.
-
-If x bears R to y, y bears R to x.
-
-Nothing bears R to itself. In other words, ‹x bears R to x› is false, for all objects x.
-
-Let R be the relationship that one bears to somebody else in virtue of being that person’s next-door neighbor. Since (setting aside the odd person who owns adjacent houses) nobody is one’s own next-door neighbor, (3) comes out true. So does (2), since x must be y’s next-door neighbor if y is x’s next-door neighbor. Thus, supposing for argument’s sake that Smith and Jones are next- door neighbors, (1) comes out true if “A” refers to Smith and “B” refers to Jones. We have thus modeled (1)–(3).
-
-In conjecturing that (so-called) statements such as ‘that rock weighs five lbs’ can be reinterpreted as statements about perceptions, Berkeley was in effect saying that such statements aren’t statements at all—they’re statement forms. Though he didn’t himself put it this way, he was saying (i) that the terms in them (e.g., ‘rock,’ ‘weighs five lbs’) are really variables, and (ii) that true statements would result if those variables were replaced with constants referring to perceptions.
-
-He was wrong about (ii), as we saw a few pages ago. But he was right about
-
-There is no one microstructure that Rover must have if my current perception of him is to be accurate. There is, as we will now see, no one way anything must be if any given perception is to be correct.
-
-We’ve seen that our knowledge of the world is strictly comparative.[25] We know how fast a given thing is traveling only to the extent that we know how much faste r it is traveling than some other thing. We know how heavy/hot/big/etc., a thing is only to the extent that we know how much heavier/hotter/bigger/etc., that thing is than some other thing. Spatiotemporal knowledge is comparative knowledge.
-
-That means that anything—no matter what it’s parts are ‘made of’—whose parts are appropriately interrelated is no more, and no less, consistent with what our sense-perceptions tell us than is any other thing whose parts are thus interrelated. This means that perception apprises us only of structure.
-
-Our perceptions (if correct) tell us the structure of the world, and our physical theories (if correct) apprise us of microstructure. Given any two things having the requisite structure, there cannot possibly be any observational basis for holding that it, and not the other thing, is what is really out there.
-
-This means that, if x and y both have the requisite structure but are qualitatively different in some non-structural respect, the supposition that x is what is really out there models the data exactly as well—no better, no worse— than the supposition that y is what is really out there.
-
-This doesn’t mean that there is no fact as to what is out there. There obviously is. Given any set of possible objects, each having the structure of the external world but each differing in some non-structural respect from the others, at most one of those objects can be the external world. But the supposition that any given one of them is what is actual does exactly as good a job of modeling the observational data as the supposition that any other given one of them is what is actual. And one of the claims embodied in Berkeley’s argument(s) for idealism is precisely that, to the extent that the probability of a hypothesis is a function of its congruence with observational data, anything that models the observational data ipso facto no less likely to be what’s really out there than anything else that does so. Berkeley was therefore the first model-theorist. explained: To my knowledge, Berkeley was the first to recognize the distinction grammatical structure (surface structure) and logical form (deep structure[26]). To avoid getting caught up in technicalities, let’s also suppose Smith is the only percipient being in existence. Berkeley’s idealism seems to entail that, if Smith closes his eyes (and is otherwise not in sensory contact with the world), the whole world disappears; and it also seems to entail that the whole world springs back into existence when Smith opens his eyes. This is deeply implausible.`
-    },
-    {
-      id: "section-14",
-      title: "Section 14",
-      content: `It also seems to undermine Berkeley’s claim that any object-statement that is presumed correct (e.g. ‘the world doesn’t’ disappear when I close my eyes’) is equivalent with a statement stating the observational evidence for that claim. When I close my eyes, the observational evidence seems to suggest that the world has vanished. And it’s only, so it is thought (or so I personally think), because one knows that one’s observations aren’t the one and only relevant yardstick that one knows that the world hasn’t disappeared.
-
-Berkeley’s response to this is brilliant. He says that the real meaning of
-
-“the world doesn’t go out of existence when Smith (who, for argument’s sake, we’ll assume to be the only sentient being in existence) closes his eyes”
-
-is perspicuously[27] represented by a sentence whose surface-structure bears no resemblance to (1)’s. That other sentence is one along the lines of:
-
-“if Smith closes his eyes for x minutes and then reopens them, the things he sees are where one would expect them to be, given that they are subject to the usual forces.”
-
-Berkeley’s own illustration of this principle is a bit more crisp than this one. The stars are moving, Berkeley points out. A more precise way of putting it, as Berkeley himself makes clear, is that we are moving relative to the stars, and the stars are therefore moving relative to us. But, Berkeley points out, we don’t see the stars move. The blips in the sky that we see on a given night aren’t in the same relative positions as the blips in the sky that we see on other nights.
-
-For this reason, we do a kind of “regression analysis” on the blips that we see over the years. We try to connect the blips seen on night 1 with those seen on night 2, and we try to connect the latter with those seen on night 3, and so on. So if N1...Nn are nights in question, and n is some high number (e.g., 500), we identify curves such that, if it is assumed that those curves are the trajectories of those blips, it follows that those blips obey well-defined, relative simple laws. So the logical form of:
-
-“the stars are moving even when nobody is looking at them”
-
-is perspicuously given by the grammatically very different sentence:
-
-“if it is assumed that, when we’re not looking at them, the stars obey certain laws and, therefore, have certain trajectories, we can make observationally accurate predictions that we couldn’t otherwise make, and arrive at observationally correct explanations that we couldn’t otherwise arrive at.
-
-Berkeley said, as clearly as it can be said, that what sentences really mean isn’t what, given their overt forms, they seem to mean. So setting aside some petty and insubstantial objections relating to the exact meanings of “grammatical” and “logical,” Berkeley was, to my knowledge, the first person to recognize the distinction between grammatical and logical form. [28]
-
-ENDNOTES
-
-[1]. In point of fact, the laws of physics do demand that the collective weight of two rocks, each weighing exactly 1 pound, is just slightly more than 2 pounds. If you mix a quart of water with a temperature of 70° with a quart of water with a temperature of 90°, the result is not a body of water with a temperature of 160°. So temperature is not an “additive” property. If the object formed by conjoining two 1-pound rocks weighed more than 2 pounds, then weight would not be an additive property. Since Relativity Theory shows that two conjoined 1-pound rocks weigh slightly more than 2 pounds, weight is not a strictly additive property.
-
-[2]. There are some trivial exceptions to this. For example, given that, at past time t, Eddy had two cars, one can infer that, in the future, any given object will be such that, at t, Eddy had two cars. The empiricist holds that, given any proposition P concerning the past, there is no proposition that isn’t analytically entailed by P such that Q concerns the future and such that, supposing P to be true, an acceptance of Q is ipso facto justified.
-
-[3]. Berkeley makes this point in his (1734) book The Principle s of Human Knowledge.
-
-Wittgenstein (1958) makes some remarks that could be interpreted as attempts to make this point.
-
-[4]. His arguments for this are put forth in his book Three Dialogues between Hylas and Philonous.
-
-Some of those arguments are elucidated in his book the Principles of Human Knowledge.
-
-[5]. For example, Anthony Brueckner, a contemporary philosopher, believes that skepticism is irrefutable, and he has spent much of his career trying to undermine attempts to refute it. He does this on a case by case basis. In other words, he considers individual attempts to refute skepticism, and tries to undermine them. To my knowledge (which, in this domain, is limited), he has not provided a general argument as to why skepticism is irrefutable. My personal feeling is that we would learn more from such an argument—even a failed one—than we would from the alleged failure of specific attempts to refute skepticism.
-
-[6]. The works of Berkeley’s relevant to this section are his Principles of Human Knowledge and his Dialogues between Hylas and Philonous.
-
-[7]. The argument just given is reconstructive. Berkeley himself doesn’t give it. But it provides the justification for assumptions that Berkeley makes without fully justifying.
-
-[8]. Here’s an argument for this thesis. (It isn’t an argument Berkeley gives.) Consider my two house-perceptions. (Let PB and PS, respectively, be the perception that tells me that the house is big and the perception that tells me that the house is small.) According to the procedure just described, I’d have to throw out one of those two perceptions. And, given any pair of conflicting perceptions, I’d have to do the same thing. In no case would there be any principled way of doing this. Which means that, even if I happened to be right in my choice—i.e., even if I happened to select the perception that was in fact wrong—I’d be doing so haphazardly, and therefore wouldn’t know that I was making the right choice. Which means that we wouldn’t know that our perceptions (or the ones we chose, rather) were correct, even if they were. Which means that those perceptions wouldn’t give us knowledge.
-
-[9]. This is the argument Berkeley puts forth, though not as speedily, in his Dialogues between Hylas and Philonous.
-
-[10]. Technically, this is an inaccurate way of putting it because it suggests, falsely, that there are
-
-absolute rates of change. But the substance of this point is correct.
-
-[11]. He was not the first to do this. Galileo (1564–1642) did it before him, and so did Lucretius (99 B.C.–55 B.C.).
-
-[12]. Strictly speaking, shape per se isn’t a primary property. What is a primary property is some specific shape. Similarly, taste per se isn’t a secondary property. What is a secondary property is some specific taste—e.g., the taste of a Snicker’s bar. The same thing mutatis mutandis holds for the other items on these two lists.
-
-[13]. Judging by certain passages in his work, Berkeley himself seems to make this claim.
-
-[14]. Actually, Hume would say otherwise; and I’m not entirely sure that he’s wrong. But we can set this aside here.
-
-[15]. In his Essay Concerning Human Understanding, Locke made essentially this point.
-
-[16]. If rotten meat had had S*, instead of S, people wouldn’t have minded keeping it in their caves (or whatnot), and would have been more willing to eat it. Food often smells rotten before it tastes rotten. But this (alleged) fact is irrelevant in this context, since we’re talking about the epistemological, not the emotional, virtues of odors.
-
-[17]. SA
-
-[18]. Since you’re much smarter than those animals, you can do a lot more with the relative of paucity of information given to you by your low-res perception than those animals could do with their high-res perceptions. But that has nothing to do with what those perceptions themselves are saying.`
-    },
-    {
-      id: "section-15",
-      title: "Section 15",
-      content: `[19]. Because the particles composing very hot things move so fast, those particles do a lot of damage: they damage nerve-endings and other organic tissues. Hence the unpleasantness associated with touching such things.
-
-[20]. “BR” is short for “Berkeley’s reasoning.”
-
-[21]. Actually, Berkeley claims—totally implausibly—that people agree with his contention that there are no trans-perceptual objects.
-
-[22]. “Defeasible” means “capable of being overridden.” Defeasible evidence is evidence that is inconclusive but is to be given credence until outweighed by contrary evidence. Most evidence is defeasible. The only possible cases of non-defeasible evidence are things that are evidence of themselves, e.g., headaches, tickles.
-
-But, since the idea of a thing’s being evidence of itself is of doubtful coherence, it’s likely that all evidence is defeasible.
-
-[23]. Rudolf Carnap (1890–1971) spent years trying to translate perception-statements into object-statements. His efforts culminated in his (1928) book The Logical Structure of the World. At no point in that book, or in any other work of his, does Carnap acknowledge the fact that one’s perceptions are evidence of the existence of things outside of one’s own mind only because those perceptions tell one that there exist such things. Carnap made many attempts to vindicate phenomenalism (the view that statements about physical objects could be translated, without loss of meaning, into statements about one’s own perceptions and sensations). Every attempt he made
-
-was subject to obvious counterexamples. When these were pointed out to him, he chose not to jettison phenomenalism, but to tinker with the technical details of his particular attempts to establish the truth of it.
-
-Carnap was a hardcore empiricism—hence his tenacious advocacy of phenomenalism. He felt that empiricism was the “scientific” view to take—that not being an empiricist meant being “metaphysical.” (He took it for granted that being “metaphysical” is bad. “Why is it bad?”, one might ask. “Because,” says Carnap “it’s unempirical to be metaphysical.” This vicious circularity is the most Carnap does in the way of clarifying his view that “metaphysics” is bad and of defending of his view that empiricism is good.) At a conference in Mexico in 1968, Carnap declared that, contrary to what he had been assuming for his entire career, there is no such thing as science. He advocated the post-modern view that science is whatever works for one, given one’s personal objectives.
-
-Carnap is often praised for his willingness to change his mind in the face of new information that didn’t bear out his theories; and his bold (1968) rejection of science is seen as epitomizing his (alleged) openness of thought. But it seems to me that, in doing this (pseudo-)180°, Carnap is not changing his mind. He’s doing the exact opposite. He’s saying that, since science doesn’t fit his rather idiosyncratic theory as to what science is, science doesn’t exist. It should be pointed out that John Stuart Mill (1806–1873) had advocated the very conception of science advocated by Carnap (minus the distinctively 20th century forays into formal logic) and, in addition, that William Whewell (1794–1866) had put forth cogent arguments against Mill’s view.
-
-[24]. To my knowledge (which is limited, given that I’m not a Berkeley-scholar), Berkeley is never given credit for making these discoveries. I am, so far as I know, the first author to do so. But there is no doubt that he made them. See his work The Principles of Human Knowledge.
-
-[25]. This is a point that Berkeley himself makes very clearly on several occasions. See his
-
-Dialogues Between Hylas and Philonous.
-
-[26]. In this context, I’m not using the expression ‘deep structure’ in the Chomskyan sense.
-
-[27]. A sentence is ‘perspicuous’ if it is clear n i the sense that its inferential structure (what it entails and what entails it) can be read off of its grammatical structure. See the entry for ‘perspicuous’ in the second appendix.
-
-[28]. Another deeply insightful and prophetic point that Berkeley makes (in the Principles of Human Knowledge), and for which he provides reasonably cogent argumentation, is that there is no empirical basis for the claim that position in either space or in time is absolute. He says, rightly, the spatiotemporal position must be understood in comparative terms. (One event e is later than event e*; one object x is further from y than is z.) But to his discredit, Berkeley doesn’t address Newton’s famous argument to the contrary. For argument’s sake, suppose that motion (and therefore position) is relative. In that case, there is no difference between your standing still while some nearby bucket spins around and the bucket’s spinning around while you stand still. But, says Newton, there is a difference. If you stand still and the bucket spins around, the surface of the water in the bucket becomes concave. But it doesn’t become concave if the bucket remains still while you run around it.
-
-What does this show? First of all, we must distinguish between kinematic and dynamic relativity. (“Kinematic” means “having to do with how things are moving.” “Dynamic” means “having to do with the nature and intensity of the forces that are at work.”) Kinematically, your relationship to the bucket (when it’s stationary and you run around it) is just like the bucket’s relationship to you (when it is spinning and you are stationary). But dynamically the two situations
-
-are not symmetrical. And, Newton very reasonably inferred, the fact that these two situations are dynamically non-comparable shows that, when the water in the bucket becomes concave, the bucket really is moving. In other words, it is moving relative to the coordinate system with respect to which given any event, that event would be assigned a position in time and space even if it were the only event that ever occurred.
-
-In general, the effects of accelerated motion (direction-variable or speed-variable motion) tell us what is really moving and what is moving in, at most, a relative sense.
-
-To take another example: Smith is standing by the side of the road. Jones is driving on that road, and he is accelerating very quickly. Kinematically, Smith’s relationship to Jones is just like Jones’ relationship to Smith. But dynamically the one person’s situation is very different from the other’s. Jones will feel the g-forces. Smith will not. This difference, Newton would say, shows us that Jones really is moving.
-
-Newton’s reasoning is extremely formidable. Berkeley didn’t address Newton’s argument. (His responses are so curt that he either seems not to have understood what Newton was saying or he deliberately turned a blind eye to it, since he knew he couldn’t parry Newton. In any case, Berkeley was vindicated—after a fashion—when, working two hundred years after Newton, Einstein showed that motion is not only kinematically, but also dynamically, relative.`
+justified. It’s obvious why this might lead one to hold that discovering might precede justification and thus have nothing to do with it, and this is exactly what philosophers of science were led to hold. But it’s the wrong conclusion to draw. No one person can discover something without knowing it or, therefore, be justified in believing it. The scientists who discovered that smoking causes cancer were justified in believing it. Their non-scientific contemporaries were not justified in believing it—but they didn’t know it either. And when in due course they did know it, it was only because they were justified in believing it. Nowhere in all this do justification and discovery pull apart.`
     }
   ]
 };
