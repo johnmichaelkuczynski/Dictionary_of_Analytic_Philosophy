@@ -1,3 +1,5 @@
+import { BookContent } from "./schema";
+
 export const bookContent: BookContent = {
   title: "Dictionary of Analytic Philosophy",
   author: "J.-M. Kuczynski",

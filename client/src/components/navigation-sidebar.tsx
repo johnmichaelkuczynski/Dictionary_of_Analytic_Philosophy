@@ -1,224 +1,74 @@
 import { ScrollArea } from "@/components/ui/scroll-area";
 import { bookContent as paperContent } from "@shared/book-content";
 
-// Create a table of contents based on the complete Epistemology content (all 11 chapters)
+// Create a table of contents based on the Dictionary of Analytic Philosophy entries
 const createTableOfContents = () => {
   const tableOfContents: Array<{ id: string; title: string; level: number }> = [
-    {
-      id: "section-1-0",
-      title: "1.0 The ambiguity of the word \"know\"",
-      level: 0
-    },
-    {
-      id: "section-1-1", 
-      title: "1.1 The philosophical meaning of the word \"know\"",
-      level: 1
-    },
-    {
-      id: "section-2-0",
-      title: "2.0 Knowledge as justified true belief",
-      level: 0
-    },
-    {
-      id: "section-2-1",
-      title: "2.1 What constitutes justification?",
-      level: 1
-    },
-    {
-      id: "section-2-2",
-      title: "2.2 Can testimony constitute a source of justification?",
-      level: 1
-    },
-    {
-      id: "section-2-2-1",
-      title: "2.2.1 A point concerning testimonial knowledge",
-      level: 2
-    },
-    {
-      id: "section-3-0",
-      title: "3.0 Knowledge as hyper-justified true belief",
-      level: 0
-    },
-    {
-      id: "section-3-1",
-      title: "3.1 Knowledge as non-accidentally justified true belief",
-      level: 1
-    },
-    {
-      id: "section-3-2",
-      title: "3.2 This position refined",
-      level: 1
-    },
-    {
-      id: "section-4-0",
-      title: "4.0 Conceptual (analytic) versus empirical (synthetic) knowledge",
-      level: 0
-    },
-    {
-      id: "section-4-1",
-      title: "4.1 More on the analytic-synthetic distinction",
-      level: 1
-    },
-    {
-      id: "section-5-0",
-      title: "5.0 Knowledge of specific facts versus knowledge of dependence-relations among facts",
-      level: 0
-    },
-    {
-      id: "section-6-0",
-      title: "6.0 Knowledge of the future, the past, and the merely possible",
-      level: 0
-    },
-    {
-      id: "section-6-1",
-      title: "6.1 Knowledge of the past",
-      level: 1
-    },
-    {
-      id: "section-6-2",
-      title: "6.2 Counterfactual knowledge",
-      level: 1
-    },
-    {
-      id: "section-7-0",
-      title: "7.0 Theoretical versus observational knowledge",
-      level: 0
-    },
-    {
-      id: "section-7-1",
-      title: "7.1 Is all knowledge theoretical?",
-      level: 1
-    },
-    {
-      id: "section-7-2",
-      title: "7.2 A priori versus a posteriori knowledge",
-      level: 1
-    },
-    {
-      id: "section-7-3",
-      title: "7.3 A second reason to think that perceptual knowledge is theoretical",
-      level: 1
-    },
-    {
-      id: "section-7-4",
-      title: "7.4 Inferential vs. theoretical knowledge",
-      level: 1
-    },
-    {
-      id: "section-7-4-1",
-      title: "7.4.1 Inferential vs. theoretical knowledge (continued)",
-      level: 2
-    },
-    {
-      id: "section-7-4-2",
-      title: "7.4.2 Rules vs. principles",
-      level: 2
-    },
-    {
-      id: "section-8-0",
-      title: "8.0 Knowledge of ourselves and others",
-      level: 0
-    },
-    {
-      id: "section-8-1",
-      title: "8.1 Self-knowledge",
-      level: 1
-    },
-    {
-      id: "section-8-2",
-      title: "8.2 Some limits to self-knowledge",
-      level: 1
-    },
-    {
-      id: "section-8-2-1",
-      title: "8.2.1 An important fact about consciousness",
-      level: 2
-    },
-    {
-      id: "section-8-2-2",
-      title: "8.2.2 An important fact about your belief that 1 + 1 = 2",
-      level: 2
-    },
-    {
-      id: "section-8-2-3",
-      title: "8.2.3 A consequence of this important fact: the existence of the unconscious",
-      level: 2
-    },
-    {
-      id: "section-9-0",
-      title: "9.0 Knowledge by acquaintance versus knowledge by description",
-      level: 0
-    },
-    {
-      id: "section-9-1",
-      title: "9.1 Theoretical knowledge as descriptive knowledge",
-      level: 1
-    },
-    {
-      id: "section-9-2",
-      title: "9.2 Perceptual knowledge as descriptive knowledge",
-      level: 1
-    },
-    {
-      id: "section-9-3",
-      title: "9.3 Procedural versus declarative knowledge",
-      level: 1
-    },
-    {
-      id: "section-10-0",
-      title: "10.0 Intuitive versus discursive knowledge",
-      level: 0
-    },
-    {
-      id: "section-10-1",
-      title: "10.1 How intuitive and discursive knowledge differ",
-      level: 1
-    },
-    {
-      id: "section-10-2",
-      title: "10.2 How intuitive and discursive knowledge differ (continued)",
-      level: 1
-    },
-    {
-      id: "section-10-3",
-      title: "10.3 The paradox of analysis",
-      level: 1
-    },
-    {
-      id: "section-11-0",
-      title: "11.0 Justification vs. discovery",
-      level: 0
-    },
-    {
-      id: "section-11-1",
-      title: "11.1 The connection between justification and discovery",
-      level: 1
-    },
-    {
-      id: "section-11-2",
-      title: "11.2 Discovery vs. prediscovery",
-      level: 1
-    },
-    {
-      id: "section-11-3",
-      title: "11.3 The roots of the problem",
-      level: 1
-    },
-    {
-      id: "section-11-3-1",
-      title: "11.3.1 (1) explained",
-      level: 2
-    },
-    {
-      id: "section-11-3-2",
-      title: "11.3.2 (2) explained",
-      level: 2
-    },
-    {
-      id: "section-11-3-3",
-      title: "11.3.3 (3) explained",
-      level: 2
-    }
+    // Major philosophical terms in alphabetical order
+    { id: "analytic-truth", title: "Analytic truth", level: 0 },
+    { id: "antecedent-consequent", title: "Antecedent and consequent", level: 0 },
+    { id: "a-posteriori", title: "A posteriori", level: 0 },
+    { id: "a-priori", title: "A priori", level: 0 },
+    { id: "atomic-proposition", title: "Atomic proposition", level: 0 },
+    { id: "axiom", title: "Axiom", level: 0 },
+    { id: "axiom-comprehension", title: "Axiom of comprehension", level: 1 },
+    { id: "axiom-extensionality", title: "Axiom of extensionality", level: 1 },
+    { id: "axiomatic-system", title: "Axiomatic system", level: 0 },
+    { id: "axiomatization", title: "Axiomatization", level: 0 },
+    { id: "backtracking-counterfactual", title: "Backtracking counterfactual", level: 0 },
+    { id: "bound-variable", title: "Bound variable", level: 0 },
+    { id: "causal-inference", title: "Causal inference", level: 0 },
+    { id: "causal-law", title: "Causal law", level: 0 },
+    { id: "causal-series", title: "Causal series", level: 0 },
+    { id: "class", title: "Class", level: 0 },
+    { id: "coherence-incoherence", title: "Coherence and incoherence", level: 0 },
+    { id: "compatibilism", title: "Compatibilism", level: 0 },
+    { id: "compatible", title: "Compatible", level: 0 },
+    { id: "compositionality", title: "Compositionality", level: 0 },
+    { id: "compound-sentence", title: "Compound sentence", level: 0 },
+    { id: "conceptual-role-semantics", title: "Conceptual role semantics (CRS)", level: 0 },
+    { id: "conditional", title: "Conditional", level: 0 },
+    { id: "confirm", title: "Confirm", level: 0 },
+    { id: "confirmation", title: "Confirmation", level: 0 },
+    { id: "conjunct", title: "Conjunct", level: 0 },
+    { id: "conjunction", title: "Conjunction", level: 0 },
+    { id: "connective", title: "Connective", level: 0 },
+    { id: "consequentialism", title: "Consequentialism", level: 0 },
+    { id: "consistent-inconsistent", title: "Consistent/inconsistent", level: 0 },
+    { id: "content", title: "Content", level: 0 },
+    { id: "content-externalism", title: "Content-externalism", level: 0 },
+    { id: "contextual-definition", title: "Contextual definition", level: 0 },
+    { id: "contingent", title: "Contingent", level: 0 },
+    { id: "counterfactual", title: "Counterfactual", level: 0 },
+    { id: "counterfactual-analysis", title: "Counterfactual analysis of causality", level: 1 },
+    { id: "defeasible", title: "Defeasible", level: 0 },
+    { id: "definite-description", title: "Definite description", level: 0 },
+    { id: "definition-abstraction", title: "Definition by abstraction", level: 0 },
+    { id: "demonstrative", title: "Demonstrative", level: 0 },
+    { id: "denote", title: "Denote", level: 0 },
+    { id: "deontology", title: "Deontology", level: 0 },
+    { id: "descriptive-proposition", title: "Descriptive proposition", level: 0 },
+    { id: "determinism", title: "Determinism", level: 0 },
+    { id: "disjunct", title: "Disjunct", level: 0 },
+    { id: "disjunction", title: "Disjunction", level: 0 },
+    { id: "empirical-knowledge", title: "Empirical knowledge, analytic knowledge, synthetic, a priori, a posteriori", level: 0 },
+    { id: "empirical-truth", title: "Empirical truth", level: 0 },
+    { id: "empiricism", title: "Empiricism", level: 0 },
+    { id: "encode", title: "Encode", level: 0 },
+    { id: "entailment", title: "Entailment/entails", level: 0 },
+    { id: "epistemically-possible", title: "Epistemically possible", level: 0 },
+    { id: "epistemic-operator", title: "Epistemic operator", level: 0 },
+    { id: "equivalence", title: "Equivalence", level: 0 },
+    { id: "equivalent", title: "Equivalent", level: 0 },
+    { id: "existential-generalization", title: "Existential generalization", level: 0 },
+    { id: "formal-entailment", title: "Formal entailment", level: 0 },
+    { id: "formalization", title: "Formalization", level: 0 },
+    { id: "formal-truth", title: "Formal truth", level: 0 },
+    { id: "function", title: "Function", level: 0 },
+    { id: "functionalism", title: "Functionalism", level: 0 },
+    { id: "hedonism", title: "Hedonism", level: 0 },
+    { id: "higher-order-property", title: "Higher-order property", level: 0 },
+    { id: "identity-indiscernibles", title: "Identity of Indiscernibles", level: 0 }
   ];
   
   return tableOfContents;

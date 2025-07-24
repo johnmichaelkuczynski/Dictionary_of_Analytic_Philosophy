@@ -36,26 +36,24 @@ function getModelDisplayName(model: AIModel): string {
 function getPaperContext(): string {
   const fullContent = getFullDocumentContent();
   
-  return `You are an AI assistant for an academic learning platform focused on "Epistemology" by J.-M. Kuczynski.
+  return `You are an AI assistant for an academic learning platform focused on the "Dictionary of Analytic Philosophy" by J.-M. Kuczynski.
 
-This document is a foundational work on epistemology that examines the nature of knowledge itself. The text systematically explores what it means to "know" something, analyzing the conditions required for true knowledge and distinguishing between different types of knowledge.
+This document is a comprehensive philosophical dictionary that provides precise definitions and explanations of key concepts in analytic philosophy. The text covers fundamental philosophical terms, logical concepts, and analytical distinctions essential for understanding modern philosophical discourse.
 
 CURRENT DOCUMENT CONTENT:
 ${fullContent}
 
 You should help users understand:
-- The ambiguity of the word "know" and different types of knowledge (knowing people vs. knowing truths)
-- The distinction between procedural knowledge and discursive knowledge
-- The classical definition of knowledge as justified true belief
-- Different sources of justification: perceptual evidence, introspective evidence, and rational inference
-- The role of testimony as a source of knowledge and its limitations
-- Gettier problems and why justified true belief isn't always sufficient for knowledge
-- The concept of hyper-justified true belief and non-accidental connections
-- The distinction between analytic (conceptual) and synthetic (empirical) knowledge
-- The difference between knowledge of specific facts and knowledge of causal/nomic relations
-- The philosophical analysis of what constitutes genuine knowledge versus mere belief
+- Logical concepts: entailment, validity, soundness, propositions, predicates
+- Semantic concepts: meaning, reference, truth conditions, ambiguity vs. vagueness
+- Epistemological concepts: knowledge types, justification, a priori vs. a posteriori
+- Metaphysical concepts: causality, determinism, possibility, necessity
+- Language philosophy: indexicals, definite descriptions, compositional semantics
+- Set theory and formal logic: axioms, proof systems, quantification
+- Philosophical methodology: analysis, definition, conceptual clarification
+- Key philosophical distinctions and their implications for philosophical arguments
 
-Answer questions about this epistemological work, provide clear explanations of the concepts, and help users understand the arguments about the nature, sources, and conditions of knowledge. Focus on the logical structure of the arguments and their implications for understanding how we acquire and validate knowledge.`;
+Answer questions about these philosophical concepts, provide clear explanations of the definitions, and help users understand how these concepts relate to broader philosophical arguments and debates. Focus on conceptual precision and logical analysis as presented in this analytic philosophy dictionary.`;
 }
 
 // Helper function to clean markdown while preserving LaTeX notation
@@ -390,30 +388,39 @@ async function generateAnthropicResponse(prompt: string, systemPrompt: string): 
 }
 
 async function generatePerplexityResponse(prompt: string, systemPrompt: string): Promise<string> {
-  const response = await fetch("https://api.perplexity.ai/chat/completions", {
-    method: "POST",
-    headers: {
-      "Authorization": `Bearer ${process.env.PERPLEXITY_API_KEY || process.env.PERPLEXITY_API_KEY_ENV_VAR || ""}`,
-      "Content-Type": "application/json",
-    },
-    body: JSON.stringify({
-      model: "llama-3.1-sonar-small-128k-online",
-      messages: [
-        { role: "system", content: systemPrompt },
-        { role: "user", content: prompt }
-      ],
-      max_tokens: 500, // Reduced for ultra-fast responses  
-      temperature: 0.1, // Minimal temperature for fastest generation
-      stream: false,
-    }),
-  });
+  try {
+    const response = await fetch("https://api.perplexity.ai/chat/completions", {
+      method: "POST",
+      headers: {
+        "Authorization": `Bearer ${process.env.PERPLEXITY_API_KEY}`,
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({
+        model: "llama-3.1-sonar-small-128k-online",
+        messages: [
+          { role: "system", content: systemPrompt },
+          { role: "user", content: prompt }
+        ],
+        max_tokens: 500,
+        temperature: 0.7,
+        stream: false,
+        return_images: false,
+        return_related_questions: false,
+      }),
+    });
 
-  if (!response.ok) {
-    throw new Error(`AI4 API error: ${response.status} ${response.statusText}`);
+    if (!response.ok) {
+      const errorText = await response.text();
+      console.error(`Perplexity API error: ${response.status} ${response.statusText}`, errorText);
+      throw new Error(`Perplexity API error: ${response.status} ${response.statusText}: ${errorText}`);
+    }
+
+    const data = await response.json();
+    return data.choices[0].message.content || "I apologize, but I couldn't generate a response.";
+  } catch (error) {
+    console.error('Perplexity API error:', error);
+    throw error;
   }
-
-  const data = await response.json();
-  return data.choices[0].message.content || "I apologize, but I couldn't generate a response.";
 }
 
 export async function generateQuiz(model: AIModel, sourceText: string, instructions: string, includeAnswerKey: boolean = false): Promise<{ testContent: string; answerKey?: string }> {
@@ -733,13 +740,13 @@ This answer key is MANDATORY for proper grading functionality.`;
 
 async function generateDeepSeekResponse(prompt: string, systemPrompt: string): Promise<string> {
   const controller = new AbortController();
-  const timeoutId = setTimeout(() => controller.abort(), 10000); // Reduced to 10 second timeout for faster response
+  const timeoutId = setTimeout(() => controller.abort(), 30000); // Increased timeout for DeepSeek
   
   try {
     const response = await fetch("https://api.deepseek.com/v1/chat/completions", {
       method: "POST",
       headers: {
-        "Authorization": `Bearer ${process.env.DEEPSEEK_API_KEY || process.env.DEEPSEEK_API_KEY_ENV_VAR || ""}`,
+        "Authorization": `Bearer ${process.env.DEEPSEEK_API_KEY}`,
         "Content-Type": "application/json",
       },
       body: JSON.stringify({
@@ -748,8 +755,8 @@ async function generateDeepSeekResponse(prompt: string, systemPrompt: string): P
           { role: "system", content: systemPrompt },
           { role: "user", content: prompt }
         ],
-        max_tokens: 500, // Reduced for ultra-fast generation
-        temperature: 0.1, // Minimal temperature for fastest responses
+        max_tokens: 500,
+        temperature: 0.7,
         stream: false,
       }),
       signal: controller.signal
@@ -758,7 +765,9 @@ async function generateDeepSeekResponse(prompt: string, systemPrompt: string): P
     clearTimeout(timeoutId);
 
     if (!response.ok) {
-      throw new Error(`AI1 API error: ${response.status} ${response.statusText}`);
+      const errorText = await response.text();
+      console.error(`DeepSeek API error: ${response.status} ${response.statusText}`, errorText);
+      throw new Error(`DeepSeek API error: ${response.status} ${response.statusText}: ${errorText}`);
     }
 
     const data = await response.json();
@@ -766,8 +775,9 @@ async function generateDeepSeekResponse(prompt: string, systemPrompt: string): P
   } catch (error) {
     clearTimeout(timeoutId);
     if (error instanceof Error && error.name === 'AbortError') {
-      throw new Error('Request timed out. Please try again.');
+      throw new Error('DeepSeek request timed out. Please try again.');
     }
+    console.error('DeepSeek API error:', error);
     throw error;
   }
 }

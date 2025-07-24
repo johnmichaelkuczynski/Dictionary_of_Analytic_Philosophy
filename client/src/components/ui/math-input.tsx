@@ -151,6 +151,10 @@ export default function MathInput({
   // Create a hybrid display that shows both text and rendered math
   const createHybridDisplay = () => {
     if (!showPreview || !value) return null;
+    
+    // Only show preview if there's actual math content ($ delimiters)
+    const hasMathContent = value.includes('$') && /\$[^$]+\$/.test(value);
+    if (!hasMathContent) return null;
 
     // Split the content by $ delimiters to separate text and math
     const parts = value.split(/(\$[^$]+\$)/g);

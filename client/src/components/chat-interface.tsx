@@ -324,7 +324,7 @@ export default function ChatInterface({ selectedModel, mathMode = true, selected
                       <div className="flex-1">
                         <div 
                           className="text-base text-foreground"
-                          dangerouslySetInnerHTML={{ __html: renderMessageContent(chat.message) }}
+                          dangerouslySetInnerHTML={renderMessageContent(chat.message)}
                         />
                       </div>
                     </div>
