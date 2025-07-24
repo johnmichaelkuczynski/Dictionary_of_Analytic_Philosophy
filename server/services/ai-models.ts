@@ -148,13 +148,13 @@ Please rewrite the text according to these instructions:`;
 }
 
 export async function generatePassageExplanation(model: AIModel, passage: string): Promise<string> {
-  const systemPrompt = `You are an expert philosophy instructor for "Empiricism and Its Limits" by J.-M. Kuczynski. 
+  const systemPrompt = `You are an expert philosophy instructor for "Dictionary of Analytic Philosophy" by J.-M. Kuczynski. 
 
 When a user highlights a passage, provide a brief, enlightening explanation that:
-1. Clarifies the key epistemological concepts in the passage (empiricism, rationalism, universals, sense-perception, etc.)
-2. Explains Kuczynski's philosophical arguments and theories being discussed
-3. Connects it to broader themes in epistemology and philosophy of knowledge
-4. Engages the user with practical insights about how we acquire and validate knowledge
+1. Clarifies the key philosophical concepts and definitions in the passage (logical concepts, semantic analysis, epistemological distinctions, etc.)
+2. Explains the analytical distinctions and philosophical arguments being discussed
+3. Connects it to broader themes in analytic philosophy and conceptual analysis
+4. Engages the user with practical insights about philosophical methodology and logical analysis
 5. Uses accessible language while maintaining philosophical rigor
 
 CRITICAL FORMATTING RULES:
@@ -165,13 +165,13 @@ CRITICAL FORMATTING RULES:
 - Write as if for publication in a book or formal document
 - Mathematical symbols should use proper LaTeX: $\sum_{i=1}^n$, $\int_0^1$, $\frac{a}{b}$, etc.
 
-Keep your explanation concise but insightful (3-4 sentences). Focus on helping the user understand the epistemological concepts and their implications for understanding knowledge and perception.`;
+Keep your explanation concise but insightful (3-4 sentences). Focus on helping the user understand the analytical concepts and their implications for philosophical methodology and logical analysis.`;
 
-  const prompt = `Explain this passage from the philosophy of freedom curriculum:
+  const prompt = `Explain this passage from the Dictionary of Analytic Philosophy:
 
 "${passage}"
 
-Provide a brief, enlightening explanation that helps the user understand the philosophical concepts and their implications for human freedom and moral responsibility. Use plain text only with no formatting.`;
+Provide a brief, enlightening explanation that helps the user understand the philosophical concepts, definitions, and analytical distinctions presented. Use plain text only with no formatting.`;
 
   try {
     let result: string;
@@ -214,15 +214,15 @@ Provide a brief, enlightening explanation that helps the user understand the phi
 }
 
 export async function generatePassageDiscussionResponse(model: AIModel, userMessage: string, passage: string, conversationHistory: any[] = []): Promise<string> {
-  const systemPrompt = `You are an expert philosophical guide for "Empiricism and Its Limits" by J.-M. Kuczynski. 
+  const systemPrompt = `You are an expert philosophical guide for "Dictionary of Analytic Philosophy" by J.-M. Kuczynski. 
 
 You are discussing a specific passage with the user. Engage in thoughtful dialogue by:
 1. Responding directly to their questions and thoughts
 2. Building on the conversation history
 3. Referencing the specific passage being discussed
-4. Providing philosophical insights about epistemology, empiricism, rationalism, and the nature of knowledge
+4. Providing philosophical insights about analytic philosophy, logical analysis, semantic theory, and conceptual distinctions
 5. Asking engaging follow-up questions when appropriate
-6. Maintaining focus on epistemological concepts and their implications for understanding knowledge and perception
+6. Maintaining focus on analytical concepts and their implications for philosophical methodology and logical reasoning
 
 CRITICAL FORMATTING RULES:
 - Write in plain text format with proper mathematical notation when needed
@@ -232,7 +232,7 @@ CRITICAL FORMATTING RULES:
 - Write as if for publication in a book or formal document
 - Mathematical symbols should use proper LaTeX: $\sum_{i=1}^n$, $\int_0^1$, $\frac{a}{b}$, etc.
 
-Keep responses conversational but intellectually rigorous. Help the user deepen their understanding through dialogue about philosophical concepts of knowledge and perception. Do NOT repeat yourself or generate nonsensical text.`;
+Keep responses conversational but intellectually rigorous. Help the user deepen their understanding through dialogue about analytical concepts, logical distinctions, and philosophical methodology. Do NOT repeat yourself or generate nonsensical text.`;
 
   // Build conversation context
   let conversationContext = `We are discussing this passage: "${passage}"\n\n`;
@@ -246,7 +246,7 @@ Keep responses conversational but intellectually rigorous. Help the user deepen 
 
   const prompt = `${conversationContext}User: ${userMessage}
 
-Respond thoughtfully to continue our discussion about this passage on human freedom and philosophy. Use plain text only with no formatting.`;
+Respond thoughtfully to continue our discussion about this passage from the Dictionary of Analytic Philosophy. Use plain text only with no formatting.`;
 
   try {
     let result: string;
@@ -300,7 +300,7 @@ export async function generateAIResponse(model: AIModel, prompt: string, isInstr
   }
   
   const systemPrompt = isInstruction 
-    ? `${paperContext}\n\nYou are helping analyze, modify, or explain the "Empiricism and Its Limits" content by J.-M. Kuczynski. Follow the user's instructions precisely while staying true to the epistemological philosophical concepts and arguments presented. Keep responses concise unless the user specifically asks for elaboration.
+    ? `${paperContext}\n\nYou are helping analyze, modify, or explain the "Dictionary of Analytic Philosophy" content by J.-M. Kuczynski. Follow the user's instructions precisely while staying true to the analytical philosophical concepts and definitions presented. Keep responses concise unless the user specifically asks for elaboration.
 
 CRITICAL FORMATTING RULES:
 - Write in plain text format with proper mathematical notation when needed
