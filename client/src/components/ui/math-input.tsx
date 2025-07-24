@@ -12,6 +12,7 @@ interface MathInputProps {
   placeholder?: string;
   className?: string;
   showPreview?: boolean;
+  onKeyDown?: (e: React.KeyboardEvent) => void;
 }
 
 export default function MathInput({ 
@@ -19,7 +20,8 @@ export default function MathInput({
   onChange, 
   placeholder = "Type your message or click the calculator icon for math notation...",
   className = "",
-  showPreview = true
+  showPreview = true,
+  onKeyDown
 }: MathInputProps) {
   const [showPalette, setShowPalette] = useState(false);
   const [palettePosition, setPalettePosition] = useState({ x: 100, y: 100 });
@@ -218,9 +220,9 @@ export default function MathInput({
           value={value}
           onChange={(e) => onChange(e.target.value)}
           onKeyDown={(e) => {
-            // Prevent form submission on Enter key
-            if (e.key === 'Enter' && !e.shiftKey) {
-              e.stopPropagation();
+            // Handle custom onKeyDown first
+            if (onKeyDown) {
+              onKeyDown(e);
             }
           }}
           placeholder={placeholder}

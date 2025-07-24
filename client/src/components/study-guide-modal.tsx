@@ -250,9 +250,17 @@ export default function StudyGuideModal({ isOpen, onClose, sourceText, chunkInde
                   <MathInput
                     value={instructions}
                     onChange={setInstructions}
-                    placeholder="Specify how you want the study guide structured and what it should include... Click the calculator icon for math notation"
+                    placeholder="Specify how you want the study guide structured... Press Enter to generate, Shift+Enter for new line"
                     className="min-h-[120px] mt-2"
                     showPreview={mathMode}
+                    onKeyDown={(e) => {
+                      if (e.key === 'Enter' && !e.shiftKey) {
+                        e.preventDefault();
+                        if (instructions.trim() && !generateStudyGuideMutation.isPending && !currentStudyGuide) {
+                          handleGenerate();
+                        }
+                      }
+                    }}
                   />
                 </div>
                 

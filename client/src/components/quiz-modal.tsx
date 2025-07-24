@@ -258,9 +258,17 @@ export default function QuizModal({ isOpen, onClose, sourceText, chunkIndex, sel
                 <MathInput
                   value={instructions}
                   onChange={setInstructions}
-                  placeholder="Describe what kind of test you want to create... Click the calculator icon for math notation"
+                  placeholder="Describe what kind of test you want to create... Press Enter to generate, Shift+Enter for new line"
                   className="min-h-[120px]"
                   showPreview={mathMode}
+                  onKeyDown={(e) => {
+                    if (e.key === 'Enter' && !e.shiftKey) {
+                      e.preventDefault();
+                      if (instructions.trim() && !generateQuizMutation.isPending && !currentQuiz) {
+                        handleGenerate();
+                      }
+                    }
+                  }}
                 />
               </div>
 

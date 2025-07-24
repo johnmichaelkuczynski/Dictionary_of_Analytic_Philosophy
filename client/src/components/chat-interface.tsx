@@ -407,21 +407,21 @@ export default function ChatInterface({ selectedModel, mathMode = true, selected
             </div>
           )}
           
-          <form onSubmit={handleSubmit} onKeyDown={(e) => {
-            // Only submit on Shift+Enter, not just Enter
-            if (e.key === 'Enter' && !e.shiftKey) {
-              e.preventDefault();
-            } else if (e.key === 'Enter' && e.shiftKey) {
-              e.preventDefault();
-              handleSubmit(e as any);
-            }
-          }} className="space-y-3">
+          <form onSubmit={handleSubmit} className="space-y-3">
             <MathInput
               value={message}
               onChange={setMessage}
-              placeholder={selectedText ? "Ask about the selected text... Click the calculator icon for math notation" : "Ask a question about the document... Click the calculator icon for math notation"}
+              placeholder={selectedText ? "Ask about the selected text... Press Enter to send, Shift+Enter for new line" : "Ask a question about the document... Press Enter to send, Shift+Enter for new line"}
               className="min-h-[80px]"
               showPreview={mathMode}
+              onKeyDown={(e) => {
+                if (e.key === 'Enter' && !e.shiftKey) {
+                  e.preventDefault();
+                  if (message.trim() && !chatMutation.isPending) {
+                    handleSubmit(e as any);
+                  }
+                }
+              }}
             />
             <div className="flex justify-end">
               <Button 

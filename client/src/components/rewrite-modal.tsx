@@ -303,9 +303,19 @@ export default function RewriteModal({
                 <MathInput
                   value={instructions}
                   onChange={setInstructions}
-                  placeholder="Describe how you want the text to be rewritten (e.g., 'Make it more formal', 'Simplify the language', 'Add more examples'). Click the calculator icon for math notation."
+                  placeholder="Describe how you want the text to be rewritten... Press Enter to rewrite, Shift+Enter for new line"
                   className="mt-1 min-h-[80px]"
                   showPreview={true}
+                  onKeyDown={(e) => {
+                    if (e.key === 'Enter' && !e.shiftKey) {
+                      e.preventDefault();
+                      if (instructions.trim() && !rewriteMutation.isPending && 
+                          ((mode === "selection" && selectedText) || 
+                           (mode === "chunks" && selectedChunks.length > 0))) {
+                        handleRewrite();
+                      }
+                    }
+                  }}
                 />
               </div>
 
