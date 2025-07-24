@@ -807,3 +807,9 @@ Preferred communication style: Simple, everyday language.
   - Middle text display column now significantly wider for enhanced document readability
   - Optimal balance achieved between navigation, content, and chat interface areas
   - Layout provides maximum reading space while maintaining full functionality
+- July 24, 2025: CRITICAL TOKEN LIMIT FIX - AI essay responses no longer getting cut off
+  - FIXED critical issue where AI essay responses were truncated mid-sentence due to 500 token limit
+  - Increased max_tokens from 500 to 2000 across ALL AI models (OpenAI, Anthropic, Perplexity, DeepSeek)
+  - Updated system prompts to explicitly instruct models to provide complete, full-length essay responses
+  - Enhanced prompt guidance for academic writing with proper introduction, body paragraphs, and conclusion
+  - Users can now receive complete essays and long-form content without truncation issues

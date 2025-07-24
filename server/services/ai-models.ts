@@ -309,7 +309,7 @@ CRITICAL FORMATTING RULES:
 - Use natural paragraph breaks to separate ideas (double line breaks)
 - Write as if for publication in a book or formal document
 - Mathematical symbols should use proper LaTeX: $\sum_{i=1}^n$, $\int_0^1$, $\frac{a}{b}$, etc.`
-    : `${paperContext}${conversationContext}\n\nIMPORTANT: This is a conversation about "Empiricism and Its Limits" by J.-M. Kuczynski. Reference our previous discussion when relevant. Provide informative, helpful responses that fully answer questions about epistemology, empiricism, rationalism, and the nature of knowledge presented in this work. Be clear and thorough while staying focused on the document content.
+    : `${paperContext}${conversationContext}\n\nIMPORTANT: This is a conversation about "Dictionary of Analytic Philosophy" by J.-M. Kuczynski. Reference our previous discussion when relevant. When users request essays, provide complete, full-length responses that thoroughly address their requirements. For academic writing requests, provide comprehensive content with proper introduction, body paragraphs, and conclusion. Be clear and thorough while staying focused on the document content.
 
 CRITICAL FORMATTING RULES:
 - Write in plain text format with proper mathematical notation when needed
@@ -367,7 +367,7 @@ async function generateOpenAIResponse(prompt: string, systemPrompt: string): Pro
       { role: "system", content: systemPrompt },
       { role: "user", content: prompt }
     ],
-    max_tokens: 500, // Drastically reduced for ultra-fast test generation
+    max_tokens: 2000, // Increased for longer essays and detailed responses
     temperature: 0.1, // Minimal temperature for fastest, most focused responses
   });
 
@@ -380,7 +380,7 @@ async function generateAnthropicResponse(prompt: string, systemPrompt: string): 
     model: DEFAULT_ANTHROPIC_MODEL,
     system: systemPrompt,
     messages: [{ role: "user", content: prompt }],
-    max_tokens: 500, // Reduced for ultra-fast generation
+    max_tokens: 2000, // Increased for longer essays and detailed responses
   });
 
   const textContent = response.content[0];
@@ -401,7 +401,7 @@ async function generatePerplexityResponse(prompt: string, systemPrompt: string):
           { role: "system", content: systemPrompt },
           { role: "user", content: prompt }
         ],
-        max_tokens: 500,
+        max_tokens: 2000,
         temperature: 0.7,
         stream: false,
         return_images: false,
@@ -755,7 +755,7 @@ async function generateDeepSeekResponse(prompt: string, systemPrompt: string): P
           { role: "system", content: systemPrompt },
           { role: "user", content: prompt }
         ],
-        max_tokens: 500,
+        max_tokens: 2000,
         temperature: 0.7,
         stream: false,
       }),
