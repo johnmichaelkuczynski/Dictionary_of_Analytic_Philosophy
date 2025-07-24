@@ -1,673 +1,996 @@
-import type { BookContent } from "./schema";
-
 export const bookContent: BookContent = {
-  title: "Epistemology",
+  title: "Dictionary of Analytic Philosophy",
   author: "J.-M. Kuczynski",
   sections: [
     {
       id: "section-1",
       title: "Section 1",
-      content: `1.0 The ambiguity of the word “know”
+      content: `Algorithm: A fixed procedure for carrying out a task The rules that we learn in grade school to multiply, add, etc., multi-digit numbers are algorithms. By formalizing inferences, logicians create algorithms for determining whether, given two statements, one of them follows from the other.
 
-The term “know” is ambiguous. Sometimes it refers to awareness of objects, as in “I know Smith.” But oftentimes it refers to awareness of truths, as in “I know that snow is white.”
+A problem with algorithms is that what one has to know in order to know whether a given algorithm is applicable to a given task is often much heftier than what one would have to know to carry out that task in an ad hoc manner. In this fact lies the doom of attempts to algorithmize—or, to use the more popular term—“mechanize” thought.
 
-Other languages use different verbs to mark this difference. For example, in Spanish, when one speaks of knowing people, one uses the verb “conocer,” and when one speaks of knowing truths, one uses the verb “saber.” German also uses different words to mark this distinction (“kennen,” for knowing people, and “wissen” for knowing truths). Russian does not. It is like English, and uses one verb—“znat”—for awareness of both people and truths.
+Ambiguity vs. indexicality: An ambiguous expression is one that is assigned meaning by two or more different rules. So “dumb” is ambiguous, since there are two rules that assign meaning to utterances of it. One of those rules is: given an utterance of “x is dumb,” that utterance is true just in case x cannot speak. The other is: given an utterance of “x is dumb,” that utterance is true just in case x is not intelligent.
 
-This last fact is suggestive. If English were the only language that had just one word for both kinds of awareness, its doing so would be a mere idiosyncrasy—a random fact about one language that didn’t reveal anything inherent in human thought. But the fact that other languages do the same thing suggests that there is a general tendency not to distinguish these two very different kinds of knowledge. We will find that, in fact, this tendency of ours has a solid epistemological basis and is therefore not a logical faux pas. However counterintuitive it may seem, knowledge of people is, we will find, knowledge of truths.
+An “indexical” is a context-sensitive expression. For an expression to be context-sensitive is for there to be some one semantic rule that assigns different meanings (or referents) to it, depending on the context. An example of such expression would be the pronoun “I.” That expression isn’t ambiguous. Some one semantic rule assigns meaning to any two tokens of it. (That rule is: given any token t of “I,” t refers to the person who produced t.) But, that rule being what it is, different tokens of “I” refer to different people.
 
-1.1 The philosophical meaning of the word “know”
+Ambiguity vs. vagueness: Whereas an expression is ambiguous if it’s assigned meaning by more than one semantic rule, an expression is “vague” if, supposing it unambiguous, it is assigned meaning by no well-defined semantic rule, and if, supposing it ambiguous, one of its disambiguations is assigned meaning by no well-defined semantic rule. Someone with zero hairs is definitely “bald,” and someone with a million hairs (provided that they’re suitably located and have the requisite thickness) definitely is “not bald.” But there are many people with an intermediate number of hairs with respect to whom neither “bald” nor “not bald” is clearly applicable. Since, therefore, the semantics of “bald” is given by a rule that is undefined for these intermediate cases, “bald” is vague.
 
-In philosophy, when we talk about “knowledge,” we are primarily, but not exclusively, concerned with knowledge of truths. Nonetheless, we will find that the distinction between knowledge of truths, on the one hand, and knowledge of individuals, on the other, is of great importance.
+Like many other expressions, the word “dumb” is both vague and ambiguous, since it is assigned meaning by two distinct semantic rules, neither one of which is entirely determinate.
 
-We will find later that the word “know” is actually ambiguous in additional ways. For example, psychologists and philosophers often talk about “procedural” knowledge. Any case of anyone’s being able to do anything is a case of procedural knowledge. My ability to play the piano is a case of procedural knowledge; so is my ability to speak English; and so is my ability to tie my shoes.
+Commentary: There is a raging debate as to what vagueness is. Some hold that it is a property only of words, thoughts, and the like. Those who hold this are said to have an epistemic view of vagueness, and are sometimes known as “epistemicists.” (“Epistemic” means “having to do with knowledge.”) This is because they see vagueness as a property, not of the thing known, but of our knowledge of it.
 
-Many deny that procedural knowledge is bona fide knowledge. This is the exact opposite of the truth. What the virtuoso knows procedurally, the incompetent neophyte knows only discursively. As it deepens, knowledge becomes increasingly proceduralized. Non-procedural knowledge is poorly integrated knowledge; it is knowledge that hasn’t yet established the links to other pieces of knowledge that are needed to mobilize it. Procedural knowledge is knowledge that is sufficiently well-integrated to have established these links. It is therefore indefensible to hold that procedural knowledge is non-knowledge. We’ll say more about this in Section 9.3.
+Others hold that vagueness is a property of the thing known, and not, at least not merely, of our knowledge of it. Those who hold this are said to believe in “objective” vagueness, the reason being that they believe vagueness to be a property of objects, as opposed to our methods of representing them. According to this view, there may be no fact as to whether Pat is a male or not or as to whether Pat is kind or not, etc. If this is right, then the law of excluded middle (any given proposition P is either 100% true or 100% false) is false.
 
-We’ll find that the word “know” has meanings additional to those already discussed. But for the time being, when the word “know” is used, assume that it is referring to knowledge of truths, unless there is an explicit indication to the contrary.
+Here is my view. There is no objective vagueness. “What’s out there is out there,” as my former colleague Chris Buford once put it. Talk of vagueness in the world is projective. We’re projecting deficiencies in our representations of the world onto the world itself. Vagueness is a property of beliefs, symbols, and other representations.
 
-It should be pointed out that, even though, for the reasons given, the word “know” seems to have many meanings, some philosophers maintain that ultimately all knowledge is identical with knowledge of truths—in other words, that awareness of objects and also procedural knowledge, along with the other kinds of knowledge that we will talk about, are ultimately just different ways of knowing truths. But this is extremely controversial.
+Here’s why I say to this. To say of a predicate P that it’s vague is to say that there is, or at least could be, some object x such that ‹Px› isn’t true and ‹not-Px› isn’t true. There’s nothing mystifying about this sort of vagueness. Symbols have the meanings we give them. If we decide that Px is true if x is 1, 2, or 3, and false if x is 4, 5, or 6 then ‹P7› isn’t true and neither is ‹not-P7.› But this isn’t because there is some proposition that is neither true nor false. It’s because, given how P has been defined, ‹P7› doesn’t encode a proposition and neither does ‹not-P7.› For a representation or symbol to be “vague” is simply for it to be under-defined.
 
-2.0 Knowledge as justified true belief
+But what would it be for a symbol-meaning to be vague? But what would it be, for example, for a sentence-meaning (a proposition) to be vague?
 
-One cannot know something false. Of course, people often firmly believe that they know things that are in fact false. People can believe that the Earth is flat with as much conviction as they can believe that the Earth is round. The distinction between a true belief and a false one is not always marked by internal psychological or emotional differences. For example, one cannot tell whether a belief that one has is true or false merely on the basis of the intensity of that belief. In any case, it is a simple fact that only truths can be known.
+Propositions are individuated by their entailment-relations. In other words, a proposition’s identity is a function of what it entails and also of what entails it. If proposition P1 entails P2, but P3 does not, or P2 entails P1 but not P3, then P1 and P3 are ipso facto different propositions. Thus, the very idea of a proposition whose entailment-relations are indeterminate is a non-starter. This means that propositions always have determinate truth-conditions. After all, for proposition to have such and such truth-conditions is for such and such propositions to entail it. Thus, a proposition’s truth-conditions are either fulfilled or they aren’t. There is no other possibility. Thus, there are no indeterminate propositions, and the law of excluded middle (every proposition is either 100% true or 100% false) is correct. See “entailment,” “propositions.”
 
-All cases of knowledge are cases of belief. If you know something, you believe it. If you know that Paris is the Capital of France, you believe it. If, speaking non-ironically, somebody said “I know that Paris is the capital of France, but I don’t believe it,” that person would be uttering nonsense.
+Antecedent and consequent: In if P, then Q, P is the antecedent and Q is the consequent. So in if snow is cold, then snow is not hot, the statement snow is cold is the antecedent, and snow is not hot is the consequent. See “conditional.”
 
-But not all instances of belief are instances of knowledge. We’ve already seen one reason for this. False beliefs are not knowledge. But there is another reason why not all belief is knowledge. A belief must be justified if it is to be knowledge.
+Analytic truth: “Squares have four sides” is analytic, since it makes no sense to suppose that squares might fail to have four sides. “Anything that is literate is animate” is analytic since it makes no sense to suppose that anything inanimate should be literate. In general, a statement is analytically true if its negation is incoherent.
 
-A lucky guess is not knowledge. Suppose that you’re taking a multiple-choice test and you come across the following question:
+See “coherent,” “empirical truth,” “entailment,” and “meaning vs. entailment-relations.”
 
-With what digit does Professor Kuczynski’s phone number end?
+Atomic proposition: A proposition that isn’t molecular (e.g., John snores). An atomic sentence is a sentence that expresses such a proposition (e.g., “John snores”). See “molecular proposition.”
 
-(a) 9
+A priori: Knowledge is a priori if one has it, not in virtue of any observations that one has made, but in virtue of one’s innate cognitive structure of one’s mind. See “empirical knowledge.”
 
-(b) 3
+A posteriori: Knowledge is a posteriori if it isn’t a priori. See “A priori.”
 
-(c) 2
+Axiom: A statement that, in some context, is assumed to be true and therefore isn’t argued for.
 
-(d) 0
+Axiom (second definition): A statement-form that, in some context, is assumed to have a true interpretation. See “interpretation.”
 
-(e) none of the above
+The axiom of comprehension: This is the principle that, given any property, there is a set containing all and only those objects that have that property. There is a set containing all and only those things that are people (i.e., that have the property of being a person). There’s a set containing all and only those things that are acorns (i.e., that have the property of being an acorn). And so on.
 
-A lucky guess will be enough for credit on the test, but it won’t be enough for knowledge. You have must have some good reason for your choice. Your opinion as to what the right answer is must be justified for it to qualify as knowledge.
-
-There are a lot of ways that you can have such a justification. Maybe I’ve told you my number. Maybe you saw it on one of my class handouts. Maybe you hired a private detective to find it out. All of these would be good sources of justification. But without some such source, you don’t have knowledge.
-
-Also, spurious reasons that happen to lead to the right answer are not enough for knowledge. Suppose that you believe, wrongly, that all people with red hair have cancer; and also suppose that, for that reason, you believe that your red-haired friend Bob has cancer. It may be that Bob does have cancer. But your reason for believing this is spurious; so you don’t know it.
-
-It is a general principle of logic that false premises can lead to true conclusion; misinformation can lead to correct beliefs. Of course, accurate information is much more reliable than misinformation. A person whose methods are sound and whose premises are correct is considerably more likely than he would otherwise be to find out the truth. But false premises and unsound methodologies can lead to truth. When it happens, it’s a kind of accident, as our previous example shows. But accidents do happen.
-
-So for something to be knowledge it must have the following three characteristics:
-
-(1) it must be true;
-
-(2) it must be a belief; and
-
-(3) it must be justified.
-
-Thus, all cases of knowledge are cases of justified true belief.
-
-2.1 What constitutes justification?
-
-We must define a few more terms before we can answer this question. The term “perceptual” means having to do with sense-perception—that is, with sight, hearing, sound, taste, smell, bodily sensations (e.g., stomach aches), and also sensations of motion and resistance. I know that there is a computer in front of me because I can see it. (In any case, this is part of the story: there’s more to it, as we’ll see later.) I know that the stove is hot because I touched it. I know that one cup is heavier than another because I feel a greater degree of resistance when I try to move the one than when I try to move the other. (Notice that this last kind of perception isn’t identical with one’s sense of touch, even though it involves the use of touch.)
-
-The term “introspective” refers to the direct awareness that one often has of one’s own mental contents. Right now I am aware of the fact that I am having thoughts—that, more specifically, I am having thoughts about the theory of knowledge (I’m writing about it), about this chapter (I hope that I’ve finished writing it by tomorrow), and about tonight’s dinner (it’ll be chicken). My knowledge of this is not based on the use of my senses: I don’t see or touch those thoughts. At the same time, that knowledge seems not to involve my making inferences: I seem to be directly, non-inferentially aware that I am having them.`
+The axiom of comprehension seems self-evident. But Bertrand Russell discovered that it has self-contradictory consequences and is therefore false. The set of people is not a member of itself, since no person is a set. But some sets do seem to be members of themselves. The set of sets would seem to be such a set.`
     },
     {
       id: "section-2",
       title: "Section 2",
-      content: `Bearing all of this in mind, let us consider the question: under what circumstances is one justified in having a belief? Many different kinds of facts can be known; and, as we’ll see, the way in which a belief must be justified for it to be knowledge depends on the category into which the fact in question falls. But there are ultimately only three sources of justification: (a) perceptual evidence, (b) introspective evidence and (c) rational inference. Some cases of knowledge involve only (c); some cases of knowledge are a combination of (a) and (b); the majority of cases involve a combination of both (a) and (c). Some philosophers have argued that whenever (a) is involved, so is (b).
+      content: `In light of these points, consider the property of being a set that contains all and only those sets that are not members of themselves. Let S be the set that contains all and only those things that have property. Does S itself have that property? In other words, is S itself a self-member? If it is, then it isn’t, since it contains only sets that aren’t self-members. But it if isn’t, then it is, since it contains every set that is a self-member. Thus:
 
-2.2 Can testimony constitute a source of justification?
+(i) S has the property of being a self-member
 
-There is much that a given person knows that he hasn’t personally verified—much that he knows because he is told it. Such telling can take various forms: it can consist of written or spoken speech, photographs, and drawings. (This list is not complete.)
+entails its own negation, and so does
 
-I haven’t personally looked at the Earth from outer space. But I still know that it is approximately spherical. How do I know this? Because I’ve been told it. Using speech, writing, photographs, drawings, and possibly other media, various people have told me various things that justify me in believing that the Earth is spherical. For similar reasons, I have at least some knowledge about what kinds of activities are likely to bring about lung cancer and about the political situation in distant parts of the Earth, even though I have not personally done cancer research or personally visited those parts of the Earth.
+(ii) S doesn’t have that property.
 
-But, of course, not all beliefs that are based on testimony qualify as knowledge. First of all, much of what we are told is false. But even true beliefs that are based on testimony are not always knowledge. To qualify as knowledge, testimony-based belief must (a) come from a reliable source and (b) the person being given the testimony must have independent evidence of the reliability of that source.
+Given the axiom of comprehension, one of those two statements must be true. Since the axiom of comprehension therefore entails a contradiction, it is false. How exactly it must be modified is a matter of debate. See “axiom,” “property,” and “set.”
 
-A story may clarify this. I belong to a cult. My cult leader wants me to drink a certain beverage. He has told me that it is extremely nutritious. As it happens, it is nutritious—the cult leader has told me the truth. Further, I believe that the beverage is nutritious. But the reason for this is not that I have any actual evidence that the cult leader is well-informed or truthful; the reason is that, for purely emotional reasons, I believe everything the cult leader tells me.
+Axiom of extensionality: Sets are identical if and only if they have exactly the same members.
 
-Here I have a true belief—I believe, correctly, that the beverage is nutritious. But do I know this fact? No. And the reason is that I don’t have good reason to believe that the cult leader is in fact telling the truth—even though, in this case, he is telling the truth. The data that I have concerning the cult leader—more specifically, concerning the likelihood of his stating truths as opposed to falsehoods—does not warrant my accepting what he is saying.
+Axiomatic system: The set of statements consisting of certain axioms along with the statements that follow from them. See “axiom.”
 
-Here’s another story. A world-renowned physician has told me that I have arthritis. His opinion is based on his expertise and also on the results of various tests that he has performed on me. He is right—I do in fact
+Axiomatization: To axiomatize a discipline is to identify a small number of propositions and a small number of inference-rules such that all of the results of that discipline follow from those propositions by means of those inference rules. An axiomatization of a discipline is what results when it is successfully axiomatized. See “inference rule.”
 
-have a mild case of arthritis. Further, I am aware of the fact that he is an arthritis expert and that he has conducted various tests.
+Backtracking counterfactual: See “counterfactual.”
 
-In this case, I obviously do have reason to believe the testimony I am being given. My belief is therefore justified and it is, or at least could be, a case of knowledge. (I say “or at least could be” because, for reasons that we’ll discuss later, even beliefs that are true and justified aren’t always knowledge.)
+Bound variable: See “open-sentences.”
 
-So a testimony-based, true belief can be knowledge. But it is necessary that the person who has that belief have some reason to believe that the source of the testimony is accurate.
+Causal law: A law to the effect that, if one thing occurs (e.g., fire), some other thing must occur (e.g., smoke).
 
-Notice that testimony-based belief involves a combination of perceptual knowledge and also of rational inference. You must perceive the words that are being told to you. (You hear them or see them, depending on whether they are written or spoken.) You must also have perceived some kind of evidence of the truthfulness of the source of testimony. Finally, from those two sources of perceptual information, you must infer that the source of testimony is reliable. So testimony-based knowledge involves a combination of (a) and (c).
+Causal inference: An inference based on knowledge of a causal law (e.g., I see smoke; I know that there is smoke only if there is fire; so I infer that there is, or was, a fire).
 
-2.2.1 A point concerning testimonial knowledge
+Causal series: A series of events such that, given any two of them, one is the (in)direct cause of the other; in other words, a single series of events any one of which is (in)directly caused by some one state of affairs.
 
-When we’re growing up, we’re told many true things by parents, teachers, and other figures of authority. During our earlier years, we obviously don’t have independent corroboration for the testimony of these people. And yet we’re inclined to say that we know the things they told us.
+Like all series, causal series don’t branch. This is a tautology. A ‘series’ is defined to be a non-branching structure.
 
-What I believe to be going on is that, at first, we didn’t know these things. We just believed them. But then we either came to have evidence of the reliableness of the people who told them to us or we discovered them for ourselves.
+Of course, just a river can fork, so a causal series can branch out. In fact, the forking of a river is a special cause of the branching out of a causal series. But for a river to fork is for it to become two rivers (supposing that the two tributaries don’t later merge). It isn’t for a river to become two independent streams of water. Similarly, for a causal series to branch is for it to become multiple series. It is not for a series to comprise independent tributaries.
 
-3.0 Knowledge as hyper-justified true belief
+Class: Synonymous (in this work, though not in others) with “set.” See “set.”
 
-Not all cases of justified true belief are cases of knowledge. It is only when one has a belief that is true and that is justified in a rather specific way that one has knowledge. More specifically, one has knowledge only when one has a belief that is true and justified and, moreover, one’s being justified in holding that belief is non-accidentally related to that belief’s being true.
+Coherence and incoherence: An “incoherent” statement is one that undermines itself. Consider the statement:
 
-A story will help clarify this. You work at some company. Smith is a fellow employee of yours. He is an excellent worker; the boss likes him; he’s overdue for a promotion; and the boss, who is honest and rewards good work, has just announced that he’s going to give a promotion to somebody (but he hasn’t said who). Further, you know all of these facts. You also know that Smith drives a Ford. On the basis of this information, you form the belief that:
+(BC) “Bill has four cars, but he doesn’t have more than one car.”
 
-(*) somebody who drives a Ford is about to be given a promotion.
+BC is self-defeating. Its own meaning prevents it from being true. Therefore it is “incoherent.”
 
-Obviously this belief is justified, since your reasons for holding it are solid.
+It’s clear that any statement to the effect that someone had four cars while having no more than one car would be incoherent. So the concept of such a person is one that couldn’t be actualized; and any statement to the effect that it was actualized would be incoherent. Such concepts are described as “incoherent.” (In this context, the term “concept” is synonymous with the term “condition,” and the expression “to actualize a concept” is synonymous with the expression “to fulfill a condition.”)
 
-And that belief turns out to be true—but not for the reason that you have in mind. Smith does not get the promotion. The boss gives the promotion to Jones. Jones is a terrible employee, as you know. But what you don’t know, and had no way of knowing is that the boss owes a huge favor to Jones’ dad, who is a local and exceptionally vindictive Mafia boss. So, acting with an uncharacteristic disregard for merit, the boss gives the promotion to Jones. By sheer coincidence, Jones drives a Ford.
+Concepts are conditions. To actualize a concept is to fulfill a condition.
 
-In light of this, let’s look at your belief in *. First of all, that belief is true—a Ford driver (namely, Jones) was given a promotion. Second, it’s justified. We’ve already seen why. You were justified in believing that Smith, whom you knew to be a Ford driver, was going to be a given a promotion. That belief turned out to be wrong—but it was still justified.
+“Ceteris paribus”: Synonymous with “other things being equal” and “holding all other factors constant.” Ceteris paribus, a person with money is more likely to be happy than a person with no money. In other words, given two otherwise comparable people, one of whom has money, the other of whom does not, the former is more likely to be happy than the latter. But if the former has a painful chronic illness and his dreams have been all been shattered (etc.) whereas the former is in the pink of health and he feels himself to be on the cusp of success, the latter will probably be happier than the former.
 
-So your belief in * is true and justified. It is thus a justified true belief.
+Coherently conceivable circumstance (or scenario): A circumstance is coherently conceivable just in case one is not guilty of self-contradiction in virtue of believing it to hold. So even though Kerry is not the U.S. President in 2007, the proposition Kerry is U.S. President in 2007 is not self-undermining—it isn’t like x is knowledge but not belief or 1 + 1 = 3. So while all beliefs requiring the existence of circumstances that are not coherently conceivable are false, not all false beliefs require the existence of such circumstances. See “coherence and incoherence.”
 
-But is it knowledge? No. It’s pure coincidence that Jones, who you had no way of knowing would get the promotion, drives a Ford. You’re right a Ford driver would get the promotion, and your belief is justified. But you still believe it for the wrong reasons. (A justified belief can thus be had for the wrong reasons.) And that’s 
+Compatibilism: The doctrine that there can be personal freedom in a deterministic world. “Incompatibilism” is the doctrine that compatibilism is false. See “determinism” and “incompatibilism.”
 
-why it isn’t knowledge.
+Compatible: P and Q are compatible statements if they can both be true. Thus, P and Q are compatible if, supposing that the one is true, it doesn’t follow that the other is false. “So JM is a philosophy professor” is compatible with “JM is more grouchy than Steve Carey,” since they can both be true. See “entailment” and “incompatible.”
 
-This shows that there can be justified true beliefs that are not knowledge. It shows that, for something to be knowledge, it is not sufficient that it satisfy conditions (1)–(3), even though, for the reasons discussed earlier, it is necessary.
+Complex expressions vs. simple expressions: Some expressions are simple (e.g., “Smith”), while others are complex (e.g., “the man that the dog bit”). All sentences are complex—that is, they consist of multiple expressions.
 
-The argument just stated was given by Edmund Gettier (1963). Bertrand Russell (1912) gave a similar argument. You look at a clock that is in fact broken but that you believe, and have every reason to believe, is in good working order. According to the clock, the time is 4:00 P.M. In fact, that is the actual time. But the clock is broken, and it is therefore a fluke that it gave you the right time. Your belief that it is 4:00 P.M. is thus true and justified, but it isn’t knowledge.`
+At first, it appears as though there are exceptions to this. Consider the sentence “leave!” This seems simple. But it isn’t; that is because there is a hidden (or “phonetically unrealized,” meaning that there is no overt, acoustical, or visual representation of them in that word) occurrence of “you”—that sentence means: you—leave. Also, the verb leave has various semantic properties (e.g., tense, mood) that, although they are not phonetically marked, are nonetheless present, and make it a complex expression.
+
+Genuinely simple expressions are known as “morphemes.”
+
+Compositionality: According to the principle of compositionality, the meaning of a complex expression is a function of the meanings of its constituents; and the referent of a complex expression is a function of the referents of its constituents.
+
+The meaning of:
+
+(TY) “the author of War and Peace was friendly to the author of Crime and Punishment”
+
+is different from that of
+
+(DO) “the author of War and Peace was mean to the author of Crime and Punishment.”
+
+Why do TY and DO have different meanings? Because “friendly” and “mean” don’t mean the same thing. Replacing “friendly” with “mean,” or vice versa, turns a sentence having one meaning into a sentence having a very different meaning. This shows that what TY means depends on what “friendly” means. Semanticists express this by saying that TY’s meaning is “a function of ” what “friendly” means. What DO means is a clearly function of what “mean” means. In general, what expressions mean is a function of what the expressions composing them mean. See “special compositionality,” “function,” and “functor.”
+
+Compound sentence: Same as a molecular sentence. Thus, a compound sentence is one that consists of other sentences (e.g., “snow is white and grass is green”). See “molecular sentence.”
+
+Conceptual role semantics (CRS): the view that meaning is use, i.e., for two expressions to mean the same thing is for them to be used in the same way and, therefore, that for a given expression to have this, as opposed to that, meaning is for it to be used in this, as opposed to that, way.`
     },
     {
       id: "section-3",
       title: "Section 3",
-      content: `3.1 Knowledge as non-accidentally justified true belief
+      content: `In his (1963) paper “Some reflections on language games,” Wilfrid Sellars clearly puts forth a version of CRS. But it’s quite definitely present in Wittgenstein’s book The Philosophical Investigations, which was completed in the late 40’s. In his (1994) book Making it explicit, Robert Brandom advocates CRS. Nowhere in that 900 page book, or in any writings of advocates of CRS, is the existence of any of the following reasonable positions so much as acknowledged, let alone addressed:
 
-We’ve seen that for something to be knowledge, it isn’t enough that it be a justified, true belief, and that it must therefore satisfy some fourth condition. There is considerable debate as to the precise nature of that fourth condition, but it is seems clear that, when stated very approximately, it must be this:
+(i) A knowledge of a word’s meaning is at least part of what guides a person to use it in the way she does. When the waiter asks you what you would like to eat, you say “I’d like a bowl of clam chowder,” and not “I’d like a bowl of rotten entrails.” Why do you say “clam chowder” instead of “rotten entrails”? Because you know that, given what it is that you want, “rotten entrails” has the wrong meaning and “clam chowder” has the right meaning. Of course, how an expression is used is likely to change its meaning. If enough people use the word “restive” to mean tired, it may well come to have that meaning. But until that time comes, those people are misusing that expression; and their usage of it, being discrepant from its actual meaning, can’t possibly be constitutive of it.
 
-(4) if a given belief is to be knowledge, there must be a non-accidental connection between one’s reason for having that belief, on the one hand, and the fact in virtue of which that belief is true, on the other: justification and truth must be non-accidentally connected.
+(ii) Mere noises aren’t linguistic expressions. It is only noises coupled with meanings that are such expressions. In a world where there are no semantic conventions, a noise just like the noise you make when you say “snow is white” would mean nothing. If, in such a world, the gases leaving a volcano happened to make that noise, they would mean nothing. (In fact, they’d mean nothing in our world, except at most in some derivative sense.) Since, therefore, noises must be coupled with meanings in order to qualify as linguistic expressions, it makes no sense to say that what an expression means is a function of how it is used. After all, there is no expression to be used until the noises (and ink-marks and so forth) have been coupled with meanings. Therefore, CRS is false.
 
-So for something to be knowledge is for it to satisfy the following four conditions:
+Of course, there are different views as to what meanings are, and there are different views as to what it is for noises to be coupled with them. But relative to any such view, CRS is false.
 
-(1) it must be true;
+The contention that is closest to CRS that isn’t obviously false is the trivial contention that what noises (and ink-marks and the like) mean is a (partial) causal consequence of what people do with them. (This suggests that CRS is based on a failure to distinguish the concept of a logical consequence from that of a causal consequence.)
 
-(2) it must be a belief;
+(iii) Expressions that haven’t ever been used have determinate meanings. There are infinitely many sentences of English that haven’t been used but that have determinate meanings. If this weren’t the case, then nobody could ever utter a new sentence of English, at least not without making some ad hoc extension to the English language. But previously unuttered sentences are uttered all the time; and no sooner are they uttered than they have determinate meanings.
 
-(3) it must be justified; and
+According to CRS, what an expression means is determined by how it is used. So if CRS is right, an expression that hasn’t been used ipso facto has no meaning.
 
-(4) there must be a non-accidental connection between the justification for the belief and the fact which makes the belief true.
+To parry this, advocates of CRS would have to say the following. “Where some expressions are concerned, meaning is fixed by use. But where other expressions are concerned, use doesn’t fix meaning, at least not single-handedly. Some other factor is at work.”
 
-Thus:
+In making this concession, the advocate of CRS is admitting that CRS is false. Setting this aside, let us ask: what is this other factor?
 
-(K) knowledge is a non-accidentally justified true belief.
+The answer: syntax. The meaning of “Bob kicked the can” is a function of (i) what each of its components means (in other words, it’s a function of what is meant by each of “Bob,” “kick,” and so on); and it’s also a function of (ii) the syntactic rules of English (in other words, it’s a function of the rules that assign meanings to complex expressions on the basis of the meanings of their constituents).
 
-There must, in other words, be some kind of principled, as opposed to a strictly fortuitous, relationship between the justification of the belief, on the one hand, and its being true, on the other.
+Thus, the meaning of a complex expression is not determined by its use, and is determined by existing semantic and syntactic conventions. So CRS is false, if taken as an analysis of complex expressions. Earlier, we saw why it’s false if taken as an analysis of simple expressions.
 
-But K is much too vague to be considered a solution to the problem at hand. What does the word “non-accidentally” mean in this context? Until we know the answer to that, we don’t know what knowledge is. We’ll now try to supply that answer.
+(iv) If the meaning of a sentence S were determined by its “conceptual role”—that is, by what people inferred from S, when they thought it correct—any inference that people made from S would ipso facto be constitutive of S’s meaning. If enough people thought that “Stalin the dictator of the Soviet Union from 1923–1953” entailed “somebody who was over 6 ft tall was the dictator of the Soviet Union from 1923–1953,” the former would entail the latter. But even if the latter were correct (which it isn’t since Stalin was barely over 5 ft tall), it wouldn’t follow from the first sentence.
 
-3.2 This position refined
+In their (2001) book The Compositionality Papers, Jerry Fodor and Ernie Lepore put forth several blistering criticisms of CRS. In that work, any gaps in the criticisms of CRS just put forth are very much filled in.
 
-Let’s consider Russell’s clock story. You were right to believe that it’s 4:00 P.M., and you are also justified in having that belief. Your immediate justification consists in your belief that:
+Conditional: A conditional statement is one that has the form if P, then Q. Conditional statements play a vital role in logic, since logic is the discipline that attempts to determine what follows from what, and any statement to the effect that one statement follows from another is expressed by a conditional.
 
-(RT) The clock is now telling me that it’s 4:00 P.M.
+Confirm: For P to confirm Q is for P to provide support for Q. (P: ‘Smith’s fingerprints are found in the murder-weapon used to kill Jones.’ Q: “Smith killed Jones.” P supports Q.) Confirmation is defeasible, meaning that, even if P confirms Q, some other statement might provide more support for not-Q than P provides for Q. (R: “There is a video-tape of Brown killing Smith, then pressing the hand of Smith, who is at the crime-scene but unconscious, around the murder-weapon, and then leaving it at the scene.”) Entailment is not defeasible. A consequence is that P cannot, if true, entail Q without Q’s being true. See “confirmation.”
 
-But by itself a belief in RT wouldn’t be enough to justify you in believing that it’s 4:00 P.M. If you had no grounds for accepting RT, or only bad grounds, your acceptance of it would not provide you with any justification for believing the time to be 4:00 P.M. But you are justified in accepting RT; and here is that justification:
+Confirmation: P confirms Q if, supposing that P is true, it’s possible that Q is false but it’s more likely than not that Q is true. “Smith is a Harvard professor” confirms “Smith is not a complete moron,” but it doesn’t entail it. See “confirm” and “entailment.”
 
-(OB) In my extensive past experience, the clock has always been right. I also know that the building superintendent, who is in charge of making sure all the clocks are working, is very capable and diligent. These facts ensured that, if the clock says that it’s a certain time of day, that’s because it really is that time of day. That’s why the clock is now telling me that t it’s 4:00 P.M.
+Conjunct: In P and Q, each of P and Q is a “conjunct.” So snow is white is one of the conjuncts of snow is white and grass is green. See “conjunction.”
 
-Of course, the italicized part of OB is identical with rt.
+Conjunction: A conjunction is any sentence composed of two sentences that are joined by an “and” or a “but” or an “although”—or any other connective whose purpose is to indicate that both of the sentences thereby joined are true.
 
-Notice that OB is an explanation of a fact—of the fact that the clock is now telling you that it’s 4:00 P.M. It is on the basis of your acceptance of RT that you believe the time to be 4:00 P.M. But OB is the wrong explanation of RT. The right explanation is that the clock is broken and, for that reason, always reads 4:00 P.M.
+Connective: A “connective” expression is one that, given one or more sentences, enables a new sentence to be formed. So, “if ” is a connective since, given the sentences “grass is green” and “snow is white,” it yields the sentence “if grass is green, then snow is white.” All conjunctions (“and,” “or,” “but”) are connectives. So is “not.” This is because “snow is not white” says the same thing as “it is not the case that snow is white,” which is what results when the expression “it is not the case” is coupled with “snow is white.”
 
-A story will help us move forward. You believe that Larry is in Texas, and your belief is justified. Earlier today, you saw Larry get on a plane. By all indications, the plane was Texas-bound. (It’s flight 71 and, according to the overhead monitor, that flight is bound for Texas.) When Larry got to Texas, he called you on his cell phone/video phone. He was standing next to a well-known Texas landmark (or, at the very least, a perfect duplicate therefore). On that basis, you believe that, indeed, Larry is in Texas. And, in fact, he is in Texas.
+“It is possible” (or “possibly”) is a connective, since it yields “it is possible that John is home” when given the sentence “John is home.”
 
-Moreover, no off-the-wall, Gettier-type event infiltrated this sequence. In other words, what happened is nothing like the following:
+“Sally believes” is a connective since it yields “Sally believes that John is home” when given the sentence “John is home.”
 
-Alternative Scenario (AS): Larry got on the plane. But Martians re-routed the plane to Barbados. For some reason, they then transported Larry to Texas. In Texas, somebody other than Larry, who looks and sounds just like him, calls you and tells you that “he” (which you take to mean “Larry”) safely arrived in Texas. On that basis, you believe that Larry is in Texas. Which he is, and which you’re justified in believing, but which, clearly, you don’t know to be the case.
+“And,” “if,” and “or” are two-place connectives, meaning that they form sentences out of pairs of sentences. “Not,” “it is possible that,” and “John believes that” are one-place connectives, since they form sentences out of single sentences.
 
-No—neither AS nor anything at all like it occurred. What happened is exactly what you thought happened. And you therefore know that Larry is in Texas. (Let’s say that this story—the one where you know that Larry is in Texas—takes place in the “real world,” even though, of course, it’s no less a hypothetical than AS.) 
-
-Why do you know it in the real world, but not in the world described by AS? Let’s look at the data on which, in the real world, your belief is based. Although you see Larry get on the plane, you don’t see him deplane in Texas. You do see various images (on your cell phone/video phone) that are consistent with his being in Texas; and you encounter a lot of other things that, were Larry not to be in Texas, would be very hard to explain. Your belief that Larry is in Texas (after sitting on a certain plane, etc.) is not only justified: it also constitutes a correct explanation of the data that justifies your belief that he is in Texas. Your belief that, after sitting on a certain plane (etc.), Larry is in Texas correctly explains why your cell phone is giving rise to these various images and noises.
-
-Thus, your belief is not only justified, but hyper-justified. A belief is hyper-justified if it’s justified and, moreover, embodies a correct explanation of the data that is doing the justifying.
-
-In AS, your belief is justified, but not hyper-justified. Your belief is based on the same images and, in general, the same data that it’s based on in the real world. But, in AS, your beliefs as to what caused those images and noises to occur are wrong. (You explained their occurrence by wrongly supposing that Larry produced them after being transported by non-Martians to Texas.) So, in AS, your justified belief isn’t knowledge because it isn’t hyper-justified. I propose, then, that:
-
-(KN) Knowledge is hyper-justified true belief.
-
-4.0 Conceptual (analytic) versus empirical (synthetic) knowledge
-
-Some knowledge is purely conceptual; and some knowledge has a non-conceptual component. Knowledge that is purely conceptual is described as “analytic.” Knowledge that has a non-conceptual component is described as “synthetic.”
-
-Consider the statement:
-
-(#) Circles are figures of uniform curvature.
-
-# is true. And you know that it's true. You thus have knowledge of #. How does one become justified in believing #? Answer: by examining the statement itself. More specifically, by examining the components of that statement—the concepts circle, curvature, uniform, and so on. So your knowledge of # is purely conceptual. In other words, it is “analytic.”
-
-Analytic knowledge is so-called because it is acquired by analyzing the object of belief. Whenever statement-analysis is sufficient, by itself, to yield knowledge, that knowledge is analytic.
-
-Most knowledge is non-analytic. Consider the statement:
-
-(##) Donald Rumsfeld was born in the United States.
-
-An examination of that statement is not enough to know whether it is true or false. It doesn’t matter how much you dissect it and examine its components. In order to be justified in having a view, one way or the other, as to whether it is true, and in order therefore to know whether it is true, it is necessary to consider matters of fact of which no amount of conceptual analysis will apprise you. It is necessary to look at birth records or to ask informed people, or some such.
-
-Thus, if one knows that ## is true, that knowledge is non-conceptual. In other words, it is non-analytic or, as philosophers sometimes say, synthetic.
-
-4.1 More on the analytic-synthetic distinction
-
-Although some philosophers have held otherwise, I think it is fair to say that synthetic knowledge is identical with knowledge of spatiotemporal facts, whereas analytic knowledge is knowledge of properties.`
+Commentary: A connective can be thought of as a sentence-level adjective. That is, it can be thought of as an expression C such that, given a sentence S, C yields a new sentence C(S) (read: “C of S”) such that C(S)`
     },
     {
       id: "section-4",
       title: "Section 4",
-      content: `To know ##, for example, is to know something about the spatiotemporal world—the world of things that occupy space and time. By contrast, to know # is to know about unchanging, non-temporal (and therefore non-spatial) relations among properties.
+      content: `attributes some characteristic to the proposition (or open proposition) expressed by S. For example, “Fred knows that” is a connective. And if you say “Fred knows that snow is white,” you are attributing a property to the proposition that snow is white; you are saying of that proposition that it has the property that Fred knows it to be true. “Because” is a connective, and if you say “snow is white because grass is green,” you are seeing of the propositions that snow is white and grass is green that the former is a causal consequence of the latter. One last example: “for all x” is a connective, and if you say “for all x, x is a mammal if x is a whale,” you are attributing a characteristic (that of being correct) to each of infinitely many propositions. (That is why, even though “for all x” and other quantifiers don’t operate on sentences, they nonetheless qualify as connectives.
 
-In this chapter, we will operate on the reasonable, though debatable, assumption that all synthetic knowledge is knowledge of some fact or other about the spatiotemporal realm. So, in this context, the terms “spa-tiotemporal knowledge” and “synthetic knowledge” may be used interchangeably. In Chapter 18, it is shown that, in fact, synthetic knowledge is identical with spatiotemporal knowledge.
+Connectives attribute properties to propositions. This is what quantifiers do. In fact, quantifiers do it on an even larger scale than other connectives. Consider the quantifier “for all x.” When coupled with the open sentence “x is tall,” this yields a sentence (“for all x, x is tall”) that says of an infinitely large class of propositions (viz. those having the form x is tall) that each of its members is true. (By contrast, “Fred believes that,” when coupled with “Jim is tall,” yields a sentence (“Fred believes that Jim is tall”) that attributes a property (that of being believed by Fred) to only one proposition.) That is why, even though quantifiers operate on open sentences, whereas other connectives operate on actual sentences, quantifiers are generally treated as connectives.
 
-5.0 Knowledge of specific facts versus knowledge of dependence-relations among facts
+A sentence can have more than one connective. An example of such a sentence would be:
 
-There is an important division within the category of spatiotemporal, or synthetic, knowledge. There is knowledge of specific facts, and there is also knowledge of causal or nomic relations among facts.
+(*) “either Jim is in Idaho and Larry is in Idaho with Jim, or Larry is in Delaware and Fred is with Larry in Delaware.”
 
-The term “nomic” means “having to do with natural law.” Consider the fact that there is a combustion whenever a lit match is brought in contact with gasoline. Obviously that is not a coincidence. There is clearly some kind of principled relationship between, on the one hand, something’s being gasoline that is brought into contact with flame and, on the other hand, something’s combusting. Some kind of causal relationship is at work.
+The main connective of (*) is “or.” Why is it the main connective? (*) attributes a property to the set containing the propositions either Jim is in Idaho and Larry is in Idaho with Jim and Larry is in Delaware and Fred is with Larry in Delaware. The property that it attributes to that set is the property of containing at least one true member. The other connectives occurring in (*) don’t attribute properties to that pair of propositions; they attribute properties to propositions composing the propositions composing (*). That is why none of those connectives is the main connective. I leave it to the reader as an exercise to produce an explicit definition of the term “main connective” on the basis of these remarks.
 
-Technically speaking, not all nomic relations are causal. But the distinction between causal and nomic relationships is a rather subtle one, and in this chapter we will ignore it. (In Chapter 17, Sections 9.0–9.6, it is made clear why not all nomic dependencies are causal dependencies.)
+Consequentialism: The doctrine that it is entirely in virtue of what its effects are that an act is morally right or wrong. See “deontology” and “utilitarianism.”
 
-Causal relations are instances of natural laws. If x causes y, that is because there is some law of nature to the effect that things that, in some relevant respect, resemble x always bring about things that, in some relevant respect, are like y.
+Consistent/inconsistent: If two statements are compatible, they are “consistent” with each other; otherwise they are inconsistent with each other. “Consistent” and “compatible” mean the same thing. See “compatible.”
 
-Causal relations typically involve sequences of events. But not all sequences of events are causal. When I bring my hands together quickly, a noise occurs—there is a clapping sound. That sequence of events is clearly causal in nature: the collision of my hands caused the sound to occur. But suppose that, just after I bring my hands together, one of you suddenly feels a tickle. That is not a causal sequence: it’s just a coincidence.
+Consistent/inconsistent (in connection with axiomatic systems): When an axiomatic system is described as “consistent” what is meant is that, given any two statements composing it, they are consistent with each other. An axiomatic system is “inconsistent” if it doesn’t satisfy this condition. See “axiom” and “axiomatic system.”
 
-The natural law of which a given causal sequence is an instance is known as the covering law for that sequence.
+Content: The content of a statement or a belief is what must hold for it to be correct.
 
-To know a natural law is to know a fact about the spatiotemporal world. Natural laws are not in the same category as #: such laws are not of a strictly logical, philosophical, or mathematical nature. It is not possible to know of natural laws merely on the basis of conceptual analysis. Such knowledge can be acquired only through investigation of the spatiotemporal world. It is only through such investigation that one can know that the speed of light is 186,000 mph/second, that objects gain mass as they accelerate, that the force with which two bodies attract each other is proportional to their masses.
+Content-externalism: Let X and Y be two creatures that are qualitatively identical except for the fact that the causes of X’s current condition aren’t qualitatively identical with those of Y’s current condition. According to content-externalism, the content of X’s thoughts and perceptions may, in virtue of that fact, be different from the contents of Y’s corresponding thoughts and perceptions. See “semantic externalism.”
 
-Of course, some natural laws strike us as extremely obvious. We find it obvious that unsupported objects fall. But that is not because such knowledge is analytic; it is only because the relevant spatiotemporal knowledge constantly forces itself upon us.
+Contingent: A proposition is contingent if there are coherently conceivable circumstances where it is a true and also conceivable circumstance where it is false (e.g., Mary owns a BMW).
 
-Even though knowledge of natural law is spatiotemporal knowledge, such knowledge tends to have a highly general character and is thus, in that respect, comparable to many cases of analytic knowledge (e.g., one’s knowledge of #). Knowledge of the laws of physics is very general knowledge. To know such laws is to know this or that specific fact, and is instead to know a fact about how events in general are interrelated.
+Counterfactual: a statement of the form: if P were the case, then Q would also be the case (e.g., if Kennedy hadn’t been assassinated, he would have been reelected in 1964).
 
-But most spatiotemporal knowledge is highly specific. You know where you live; you know what toothpaste tastes like; you know where you parked your car; you know that Barack Obama is now the president. Such knowledge concerns matters of specific fact and not dependence-relations holding among facts in general.
+A backtracking counterfactual is one of the form: “if P were the case at time t, then Q would have been the case at time t*, “where t* is earlier than t.” For example, “if Jim now had alcohol on his breath, then it would have been the case that he had been drinking earlier today.”
 
-It must be emphasized, however, that even though knowledge of natural law is general and is, from that viewpoint, similar to knowledge of logical or philosophical principles, knowledge of natural law is synthetic, whereas knowledge of logico-philosophical truths is analytic.
+Counterfactual analysis of causality: The position that x caused y to occur just in case, if x hadn’t happened, y wouldn’t have happened. According to this view, for the button’s being pushed to cause the elevator to come is for it to be the case that the elevator wouldn’t have come if the button hadn’t been pushed. In Chapter 17, it is shown why this view is false.
 
-6.0 Knowledge of the future, the past, and the merely possible
+Contextual definition: See “denotative vs. ostensive vs. descriptive vs. contextual definition.”
 
-Many future facts are not known and many future facts cannot possibly be known. But surely we are able to know at least some facts about the future.
+Defeasible: A tendency or principle is “defeasible” if it can be overridden.
 
-One can know about the future because (i) on the basis of sense-perception, one can know about the present and (ii) one can know general principles, or causal laws, that link the present with the future. Right now I know that there is water in the pitcher in front of me. I also know of the general fact that, under conditions relevantly like those that obtain in my kitchen, an open, overturned pitcher containing non-viscous liquid will release that liquid. Further, I know that I have an intention to tip the pitcher, so as to fill the glass of water in front of me. On the basis of these pieces of knowledge, I can obviously have a non-accidentally justified true belief to the effect that, in a moment, water will be flowing from the pitcher into the glass.
+Definite description: Expressions of the form ‹the phi›, where phi is in the singular, are known as “definite descriptions.” So “the inventor of Velcro,” is a definite description, as is “the inventor of bifocals.” See “quantifier.”
 
-Knowledge of the future always has two ingredients: first, knowledge of present conditions and, second, knowledge of causal laws that, given circumstances similar to those known to obtain, yield certain outcomes. In some cases, the causal laws in question are of a relatively non-theoretical character. This was the case in the example, given a moment ago, concerning the water in the pitcher. In other cases, knowledge of the future may have an extremely theoretical character. This would be the case when, on the basis of relativity theory, a physicist predicts that the mass of a certain body will increase by a certain amount, by a certain time. But, in all cases, knowledge of the future is constituted by knowledge of causal laws that link known current states of affairs to future states of affairs.
+Define/definition: To define an expression is to say what it means. Expressions are defined, not objects. “Bill Clinton” is defined, not Bill Clinton.
 
-6.1 Knowledge of the past
+Definition by abstraction: In some cases, it can be said what it is for two things, x and y, to share some property P without using any expression that refers to P. In such cases, it is possible to translate statements in which expressions referring to that property occur into statements in which such expressions don’t occur; and when this is done, the property in question is thereby defined in abstraction.
 
-We can obviously have knowledge of the past. There are two forms that such knowledge takes. In some cases, knowledge of the past is direct: one actually remembers the fact in question. I remember driving to work yesterday. My knowledge of this fact doesn’t involve inferences made on the basis of causal laws.
+For example, two lines have the same direction (i.e., share the property of pointing in a given direction) if they don’t intersect. Thus, the direction D of a given line L may be defined as the class of all lines L* that don’t intersect with L, and “y has direction D” may be seen as saying the same thing as “y doesn’t intersect with L.”
 
-But in other cases one’s knowledge of the past is indirect, and all such knowledge does involve some knowledge of some kind of causal law. We know facts about the political institutions of ancient Rome. We obviously don’t remember such facts, since we didn’t personally experience them. So how do we know them? We have knowledge of certain current facts (e.g., certain currently existing records and ruins); and we also have knowledge of causal principles on the basis of which, given our knowledge of those current facts, inferences concerning the past—specifically, concerning what went on in Rome thousands of years ago—can be made.`
+Demonstrative: Some indexicals must be accompanied by an act of demonstration—an act of pointing, or some equivalent—if they are to succeed in picking out their target. If, while in the presence of 10 people, I say to you “that person is a bore,” what I’ve said is ambiguous. But if, under the same circumstances, I utter the same sentence while pointing to Charlie, then my utterance of “that person” picks out Charlie, and my utterance is not ambiguous. An utterance of “that person” refers to the person who is salient in the context of utterance. There is thus a rule that assigns referents to tokens of “that person,” that rule being if “that person” is uttered in a context in which x is a uniquely salient person, then that utterance picks out x. What that refers to is therefore systematically context-sensitive, that being why it’s an indexical. And sometimes an act of pointing is needed to make somebody be uniquely contextually salient, that being why it’s a demonstrative, as opposed to a mere indexical. Other examples of demonstratives are “this pain,” “these little creatures,” and “that aardvark.” See “indexical.”
+
+Denotative vs. ostensive vs. descriptive vs. contextual definition: For an expression to be defined ostensively is for it to be defined by means of an act of pointing. If, having been asked who “Ludwig” refers to, I say “that guy,” while pointing to Ludwig, I’ve defined “Ludwig” ostensively.`
     },
     {
       id: "section-5",
       title: "Section 5",
-      content: `Here’s a simple example of the principle in question. You know that if you press an ink-filled pen against paper, inky lines will be deposited on the paper. (You also know, so let us suppose, that such lines are not likely to be deposited on paper in any other way.) This is knowledge of a causal principle. On the basis of your knowledge of this principle, plus your knowledge of current conditions, you can acquire either knowledge of the future or knowledge of the past. If you see that Smith is about to press his pen against the paper in his notebook, you know a fact about the future—you know that inky lines will soon result. On the other hand, if you see inky lines that were clearly made by a person, you know a fact about the past—you know that somebody dragged a pen across a certain piece of paper. Our knowledge of past events that we don’t personally remember (e.g., facts about ancient Rome) falls into this second category.
+      content: `Ostensive definitions are always cases of denotative definitions, but not vice versa. For an expression to be defined denotatively is for it to be defined by identifying some entity that it picks out. This is how proper names are defined. “Socrates” is defined denotatively—you learn what “Socrates” means by being told who it refers to. But since he’s no longer around, it isn’t defined ostensively.
 
-When it is indirect, knowledge of the past has a structure that is similar to knowledge of the future. More specifically, past knowledge can be thought of as inverted future knowledge. We know the future when, using known causal laws, we project forward from known current conditions. We know the past when, using known causal laws, we project backwards from such conditions.
+Not all expressions can be defined denotatively, and such expressions must be defined contextually. “Something” doesn’t pick anything out. Therefore, it can’t be defined denotatively. Its meaning is given by the rule that, for any phi, ‹something has phi› is true exactly if phi is instantiated. Other examples: The meaning of
 
-6.2 Counterfactual knowledge
+“every person” is given by the rule that, for any phi, ‹every person has phi› means that the property of being a human non-phi isn’t instantiated. The meaning of “not” is given by the rule that, for any sentence S, not-S is true just in case S is false. The meaning of “no aardvark” is given by the rule that, for any phi, ‹no aardvark has phi› is true exactly if the property of not being both an aardvark and a phi is universally instantiated. See “define/definition.”
 
-We can have knowledge of what would have been. Even though Smith did not in fact fall off the ledge, I know that:
+Commentary—A principle concerning contextual definition: Whenever an expression is defined contextually, as opposed to denotatively, whole sentences containing it must be reparsed if their meanings are to be made clear. We just saw this with “something.” Its meaning is given by the rule that, for any property psi:
 
-(S) if Smith had fallen off the ledge, he would now be dead or severely injured.
+(SP) ‹something has psi›
 
-Propositions like S are called counterfactuals . In general, a counterfactual statement is one of the form if P, then Q, where it is assumed that P is false.
+means
 
-Knowledge of counterfactuals is identical with knowledge of relations of either logical or causal dependence. To know S is to know of some causal law that, given a case of somebody’s falling from a great height, leads to that person’s breaking his or her leg. To know that “if x were a square, x would have four sides” is to know that “x has four sides” is a logical consequence of “x is a square.”
+(PS) the property of being a psi is instantiated.
 
-Many contemporary philosophers take counterfactual statements to be statements about events in other universes. So they take:
+PS doesn’t have the same form as SP. PS is a wholesale reparsing of SP; and the reason is obviously that “someone” is defined contextually. The same is true of all expressions that are defined contextually.
 
-(K) “If Kennedy hadn’t been assassinated on Nov. 22, 1963, he would have been reelected in 1964”
+For any psi, ‹something has psi› attributes a property to another property, and not to an individual. (In analytic philosophy, the term “individual” refers, not only to people, but to anything that isn’t itself a property—to rocks, trees, galaxies, etc.) “Someone is tall” attributes the property of being instated to the property of tallness.
 
-to mean that:
+Additional commentary: All denotative definitions are contextual definitions, but not vice versa. To say that, for some object x, “Smith” refers to x is to say that, for any phi, ‹Smith has phi› is to the effect that x has phi. So in defining “Smith” by identifying its referent, one is giving its meaning by saying what is meant by whole sentences of the form ‹...Smith...› This principle is defended in Chapter 7.
 
-(K#) There is some other universe where Kennedy was not assassinated on Nov. 22, 1963, but, up until that time, was as much like our world as that fact allows it to be. In that universe Kennedy was reelected in 1964.
+Denote: As we’ll use them, the terms “denote” and “refer to” are synonymous, the same therefore being true of “denotation” and “referent” are synonymous. See “refer.”
 
-And they argue that:
+Deontology: The doctrine that it is in virtue, not of what its effects are, but of whether it embodies due
 
-(S) “If Smith, who is 6-feet tall, were half his current height, he’d been 3-feet tall”
+regard for one’s ethical duties and for other people’s rights that an act is morally right or wrong. See “consequentialism.”
 
-means that:
+Determinism: The doctrine that nothing is uncaused. Everything that happens/has happened/will happen has to happen and, moreover, has to happen in the exact way in which it happens.
 
-(S#) There is some alternative universe where Smith is half his current height. In that universe, Smith is 3-feet tall.
+Alternate definition of determinism: how the world is at any point fixes how the world will be, in every respect, at all later times. See “indeterminism.”
 
-This is preposterous. Any knowledge that we have about other universes is parasitic on our knowledge of modal truths. First, we know the counterfactuals. Only then do we know what’s going on in other worlds. It’s only thanks to our knowledge that 6 divided by 2 is 3, along with out knowledge that Smith is six feet tall, that we know that Smith would be 3 feet tall in a world where he were half his actual height. It’s only thanks to our knowledge that Kennedy was an enormously popular first-term President, along with our knowledge that popular incumbent Presidents win re-election, that we know that Kennedy would have won in 1964 had his life not been cut short.
+Descriptive proposition: A proposition is descriptive if it isn’t normative. In other words, a proposition is descriptive if it, supposing it is correct, says how things are, not how they should be. Killing is frequent, especially during war is not a normative statement, since it merely says how things are, not how they should be. See “proposition” and “normative proposition.”
 
-These pedestrian points show that other worlds are useless in the way of giving us modal knowledge. It also shows that modal truths don’t hold in virtue of what goes on in other worlds. S is obviously correct. Whatever it is that makes it correct, we don’t have to leave this world to have access to it. It follows that, given any true counterfactual statement S, it is in virtue of what happens in this world, and this world alone, that S is true.
+Disjunct: In P or Q, each of P and Q is a “disjunct.” See “disjunction.”
 
-The real meanings of S and K are:
+Disjunction: A disjunction is any sentence composed of two sentences that are joined by an “or.” For example, either it’s raining or somebody turned the sprinkler on.
 
-(S*) the statement that Smith is 6-feet tall entails that the statement, for all values of x, ‹x is half Smith’s height› entails ‹x is 3-feet tall.›
+Duhem-Quine thesis: The thesis, which was advocated by W.V.O. Quine (1908–2001), that no theory does either a better job or a worse job than any other theory of modeling any given body of data. In other words, given any body of observations B and given any two theories T and T*, T does no better and no worse a job than T* of modeling B.
 
-and
+Quine’s argument was that, given any datum D that appears to confirm T and to disconfirm T*, one can make D disconfirm T and disconfirm T* by tinkering with one’s background assumptions.
 
-(K*) “Kennedy’s assassination caused an otherwise unthreatened Kennedy not to be reelected.”
+Quine’s thesis is either empty or it’s false. Scientific theories aren’t analytically entailed by the observations that support them. Induction isn’t deduction. This is an obvious triviality. So, assuming that what Quine is saying isn’t trivial, it must be to the effect that no theory does a better job or a worse job than any other theory of accounting for any given body of data. To account for a body of data is to show that the occurrence of each datum composing it is non-anomalous. Thus, Quine’s thesis, supposing it non-trivial, is to the effect that no theory does a better job than any other theory of removing causal anomalies from any given body of data.
 
-For further discussion of the nature of counterfactual truth, see Chapter 17.
+Thus interpreted, Quine’s thesis is clearly false. The acne of each of the millions of acne-sufferers who takes medication X gets ten times worse within ten minutes of the time at which said acne-sufferer takes X. Theory T entails that anyone who has acne who takes X will immediately be cured of his acne forever. Rival theory T* entails that theory T is false. According to Quine, by tinkering around with background assumptions, T models the observational data as well as T*. But that’s clearly false.
 
-7.0 Theoretical versus observational knowledge
+Quine says that, in situations like this, we should “plead hallucination.” In other words, we should assume that the observations in question, most of which are had by people who do not otherwise have any history of hallucinations, are hallucinations. If we make this assumption, we’re stuck with a huge number of otherwise non-existent anomalies. We’re stuck having to explain, or to regard it as incapable of explanation, why it is that people who never had hallucinations before all of a sudden started hallucinating; and we are also stuck having to explain/regard as inexplicable why it is that people who did have hallucinations before all of a sudden started having acne-related hallucinations that, in terms of their content and in terms of their etiology, are completely unlike the hallucinations they had previously.
 
-It seems that much of what we can know comes directly from sense-perception. I open my eyes in a well-lit room, and I can just see that there are chairs and people there.
+Empirical knowledge, analytic knowledge, synthetic, a priori, a posteriori: Empirical knowledge is knowledge that is based at least partly on the testimony of the senses. Not all knowledge is empirical; some is analytic.
 
-But much knowledge is theoretical. We don’t have direct knowledge of electrons or even of gravitational fields. We have direct knowledge of the effects of these things. (More accurately, we have relatively direct knowledge of such effects. We’ll see in a moment that our knowledge of these effects is itself indirect, even though it’s obviously less so than our knowledge of electrons, etc.) But in characterizing something directly perceived as the effect of “gravitation” or of the activity of “electrons,” we are going well beyond what we can literally see (or hear or touch, etc.), and we are assuming the existence of things whose existence can be justified only by theories of some kind or other. A theory is an explanation of what is directly experienced in terms of what is not directly experienced and whose existence is therefore not directly known.
+Analytic knowledge is knowledge that is arrived at strictly through the analysis of concepts.
 
-Freud and others have posited the existence of mental activity that we are not directly aware of and of which we are therefore “unconscious.” One obviously can’t be directly aware of unconscious mental activity. (Any mental activity that one is directly aware of is ipso facto conscious.) Thus, any knowledge that we have of the unconscious is inferential. In addition, such knowledge is also theoretical. But here we must take a moment to clarify the distinction between inferential and theoretical knowledge.
+Synthetic knowledge is non-analytic knowledge.
 
-A theory is an integrated set of statements that, if correct, describe some sector of reality that cannot be known strictly through sense-perception or introspection. All theoretical knowledge is inferential, but not all inferential knowledge is theoretical. If I see smoke, and I infer on that basis that there is fire, my inference isn’t theoretical. It doesn’t presuppose the truth of a theory. It assumes the truth of the statement “where there’s smoke, there’s fire,” which merely describes an observable concomitance, and therefore doesn’t qualify as a theory. But, supposing for argument’s sake that there is unconscious mental activity and that we can have knowledge of it, the inferences that yield such knowledge do presuppose theoretical knowledge. If I infer from the fact that you are accident-prone that you have hostility towards yourself, I am obviously making several assumptions as to the nature of the psyche. Further, those assumptions don’t merely register observable concomitances, and they aren’t independent of one another. Thus, those assumptions jointly constitute a theory. It follows that any knowledge that we have of the unconscious is of a theoretical character. In sections 7.0–7.1 we’ll say more about the distinction between theoretical and inferential knowledge.
+A priori knowledge is knowledge that is constitutive of our cognitive machinery; it’s knowledge that is hardwired into us and that we therefore don’t acquire.
 
-7.1 Is all knowledge theoretical?
+A posteriori knowledge is knowledge that is not a priori.
 
-Some epistemologists and cognitive scientists maintain that even perceptual knowledge is theoretical. This position may seem strange at first, but there is at least one reason to think that it may be true.`
+Empirical truth: An empirical truth is one that can be known only through sensory observation. It is only on the basis of sense-perception that one can know that Barack Obama is currently the U.S. President. That is why “Barack Obama is currently the U.S. President” expresses an empirical truth. See “analytic truth.”
+
+Empiricism: The doctrine that all knowledge is derived from sense-perception. See “rationalism” and “sense-perception.”`
     },
     {
       id: "section-6",
       title: "Section 6",
-      content: `Even though you don’t have to do any work to generate your own sense-perceptions, your mind and nervous system certainly have to do a great deal of work. Consider the disturbances of your sensory surfaces that lead to your sense-perceptions. If the surface of a rock or a piece of wood were similarly disturbed, no sense-perception would result. What is the difference between you and a rock? Your mind can, whereas a rock cannot, process the relevant disturbances in the right way. It’s quite extraordinary that your mind is able to do this; for all it is given are various disturbances that, in and of themselves, bear no resemblance, or only an extremely abstract resemblance, to the things off of which the relevant photons (or whatnot) are bouncing. Nonetheless, on the basis of this meager information, your mind is able to generate perceptual representations that accurately depict those objects. The gulf between input and output—between, on the one hand, the surface-stimulations on the basis of which your mind generates its perceptions and, on the other hand, those perceptions themselves—bears a striking resemblance to the gulf between, on the one hand, the data on the basis of which a theoretical physicist posits the existence of a swarm of a certain kind of sub-atomic particle and, on the other hand, that particle-swarm itself. In the case of the theoretical physicist, that gulf can be bridged only by a theory. This suggests that the same is true of the gulf between disturbances of your eyes and the perceptions in which those disturbances eventuate.
+      content: `Commentary: Many hold that it’s “scientific” to accept empiricism and “unscientific” to reject it. If, by “scientific,” one means “indicative of an inability to grasp principles of any sophistication,” this is correct. Otherwise, it’s false. If all knowledge were observation-based, knowledge of that very fact couldn’t be observation-based. In order for observation to tell you anything, it must be presupposed that observation is a source of knowledge. Therefore, observation can tell you that observation is the only source of knowledge only if it’s known independently of observation that observation is the only source of knowledge. So, were it known that all knowledge was observation-based, it wouldn’t be a truth that all knowledge was observation-based. Therefore, empiricism, if true, is either false or it cannot be known to be true. Therefore, empiricism is incoherent, and therefore false, or false. Therefore, it’s false.
 
-7.2 A priori versus a posteriori knowledge
+Encode: Anything that has a meaning is said to encode it. The content of a perception (i.e., what it tells you) is what it is “coded into it” (i.e., is what is encoded in it).
 
-Thus, one must have knowledge in order to acquire perceptual knowledge. Given that even a newborn can have sense-perceptions, it follows that knowledge of some kind is coded into the innate structures of our minds.
+Entailment/entails: P entails Q just in case it’s impossible for Q to be false if P is true. Thus Smith has five cars entails Smith has more than one car, since it isn’t possible for the second to be false if the first is true.
 
-Such knowledge is referred to as a priori knowledge. Thus, knowledge is a priori if it is coded into the very structures of our minds and therefore pre-exists any perceptions that we have.
+P entails Q if P is incompatible with not-Q. See “incompatible.”
 
-If knowledge is not a priori, then it is referred to as a posteriori. Thus, a posteriori knowledge is acquired knowledge, and a priori knowledge that is within us, in some form, from the outset.
+Entailment (alternate definition): P entails Q just in case there is no coherently conceivable circumstance where P is true and Q is false. So x is a triangle entails x has three sides because there is no coherently conceivable circumstance where the first is true and the second is false. See “coherently conceivable circumstance.”
 
-It is a matter of considerable debate whether there is a priori knowledge and, if so, precisely what it is that known a priori. (My own strongly held view is that there is a priori knowledge.) Among those who believe that we have a priori knowledge are Plato, Leibniz, Kant, and Chomsky. Among those who deny it are Aristotle, Locke, and Quine.
+Entailment (Second alternative definition): P entails the negation of Q just in case P and Q are incompatible. See “compatible.”
 
-7.3 A second reason to think that perceptual knowledge is theoretical
+Epistemic operator: An epistemic operator is one that, when joined with a sentence, yields a sentence that describes somebody’s beliefs or thoughts or feelings about the proposition expressed by the original sentence. Thus, “Jerry believes” is an epistemic operator, since, when placed in front of “that 1 + 1 = 2,” yields:
 
-Suppose that X is some stop sign. If you look at X from a certain distance—from, say, a hundred feet away—it will appear a certain way to you. Given only how X appears to you from that distance, you cannot tell whether you are looking at an object that is around 8-feet tall and a hundred feet away or an object that is 1,000-feet tall and much further away or an object that is 6 inches tall and very nearby. Nonetheless, you know, when you are looking at X, that it is not 1,000-feet tall and far away or 6-inches tall and very close, and that it is around 8-feet tall and about a hundred feet away. Given that X’s appearance, by itself, does not reveal this to you, how do you know it? It is your background knowledge that, in conjunction with how X appears to you under the circumstances described, enables you to assign the right height to X. A continuation of our story may clarify this. Your friend Larry is right next to X. You can see the comparative heights of X and Larry; you can see that Larry is around three-fourths the height of X. So it is because of X’s appearance plus this background knowledge that you are able to determine X’s height.
+(iii) “Jerry believes that 1 + 1 = 2,”
 
-This must be understood correctly. You can just see how tall, approximately, X is. But, for the reasons just given, it seems that background knowledge of the kind just described seems to be involved in, and to some degree to constitute, your seeing this.
+which describes Jerry’s attitude towards the proposition meant by “1 + 1 = 2.” And “Laura fears that” is an epistemic operator since, when placed in front of “that law school will be intolerably boring” yields
 
-An argument similar to that just given in connection with seeing X’s size can be given in connection with seeing any object’s size. Indeed, similar arguments can be given in connection with seeing any fact about any object—in connection with seeing how fast an object is moving, what shape it has, how far it is from one, and so on. And extensions of those arguments suggest what is true of seeing facts about physical objects is true of any kind of perceptual awareness of any fact about them.
+(iv) “Laura fears that law school will be intolerably boring,”
 
-7.4. Inferential vs. theoretical knowledge
+which describes Laura’s attitude towards the proposition meant by “that law school will be intolerably boring.”
 
-There is a reason to hold that not all knowledge is theoretical, namely that many inferences are involved in knowing a theory and, consequently, inferential knowledge is a precondition for theoretical knowledge. Some background points are needed to make it clear why, at least arguably, this holds.
+Any sentence containing an operator also contains an expression denoting a proposition; and, in that sentence, that operator is attributing some property to that proposition. (iii) contains the operator “it is possible that.” It also contains “that 1 + 1 = 2,” which denotes a proposition. And (iii) ascribes a property (that of being possible) to that proposition. See “modal operator” and “operator.”
 
-First of all, not all inferences—not even all inferences that lead to correct conclusions—yield knowledge. If I infer that Bob has cancer on the grounds that he has red hair, my inference doesn’t yield knowledge, even if, by coincidence, Bob does have cancer. The reason my inference doesn’t yield knowledge is that the “inference rule” implicit in it—in other words, the principle that licenses it—isn’t a good one. That inference rule is: “if a person has red hair, he or she has cancer.” Since that rule obviously isn’t “truth-conducive”—since, in other words, that rule isn’t likely to yield correct conclusions, given correct premises—no inference made on the basis of it is legitimate. So for an inference that yields a correct conclusion to yield knowledge, one must make that inference on the basis of a legitimate inference rule.
+Equivalence: P and Q are equivalent if each entails the other. This means that there is no coherently conceivable situation where the one holds but the other does not. So 1 + 1 = 2 and triangles have three sides are equivalent. Note: two statements that are equivalent may have little or nothing to do with each other in terms of content. We’ll revisit this point later. See “equivalent.”
 
-Theories are systems of statements standing in various dependence-relations with respect to one another. (The word “statement” here is not meant to have any linguistic overtones and should be taken as shorthand for “truth or falsehood.”) A dependence-relation holds between two statements if one of them supports the other—if, in other words, one of them provides some basis for inferring the other. Knowing that a dependence-relation holds between two statements involves either inferring the one from the other or, failing that, recognizing that such an inference could be legitimately made. For example, my recognizing that there is a dependence-relation between “there is fire at time t in place p” and “there is smoke at t* in p*,” where t* and p* are neighbors of t and p,” involves either my knowing one of them on the basis of the other or it involves my seeing that such inference would be legitimate. In either case, I have inferential knowledge. (Even if I happened to see the fire and the smoke, and thus didn’t have to infer “fire at t in p” from “smoke at t* in p*” or vice versa, my knowing that a dependence-relation holds between them involves my knowing that the one could be legitimately inferred from the other. And that knowledge, surely, deserves to be characterized as inferential.) Since, as we noted a moment ago, knowledge of dependence-relations precedes knowledge of theories, and since knowledge of such relations is inferential, it follows that inferential knowledge precedes theoretical knowledge.
+Equivalent: Two statements are equivalent if they entail each other. P and Q are equivalent iff P↔Q
 
-Of course, those who deny that all knowledge is theoretical don’t have this in mind. Usually those who hold that there is “direct” knowledge mean that there is no inferential knowledge—they use the terms “inferential” and “theoretically” interchangeably and therefore, since they’re not interchangeable, loosely.
+Commentary: Equivalent statements cannot differ in truth-value; in other words, they are both true or both false (one can’t be true while the other is false). But non-equivalent statements can have the same truth-value. (“JMK is a U.S. citizen” is true, and so is “JMK is a philosopher professor.” But they’re not equivalent.).See “entails.”
 
-7.4.1 Inferential vs. theoretical knowledge (continued)
+“Exactly if”: A synonym of “iff” (which is short for “if and only if”) and “exactly if” and “just in case.” See “iff.”
 
-To be made cogent, the foregoing discussion must be qualified in a couple of ways. These qualifications will bring out some principles whose importance extends far beyond the points just made.`
+Existential generalization (first meaning): It’s obvious that some sentences have the form “there is at least one thing that has property phi.” Here are some examples:
+
+(i) “There is at least one thing that is a human that plays golf,”
+
+(ii) “At least one number greater than two is an even prime.”
+
+(iii) At least one person wrote a book called War and Peace.
+
+(i)–(iii) are known as existence-claims, since each says that there exists a thing of a certain kind. Another term for “existence-claim” is existential-generalization. Existence-claims don’t always begin with “there is.” Often they begin with “something” or “someone.” Thus:
+
+(iii*) “someone wrote a book called War and Peace.”
+
+is an existence-claim.
+
+The differences between (iii) and (iii*) aren’t relevant to what we’re doing. As far as we’re concerned, they’re the same statement.
+
+Existential generalization (second meaning): An inference of the form “O has phi; therefore, something or other has phi,”—for example, “Bob is over 7-feet tall. Therefore, something is over 7-feet tall.”
+
+Export/exportation: To “export” an expression occurring in some sentence is to move it from the inside of that sentence to the outside. Consider the sentence “snow is not white.” That is equivalent with “it is not the case that snow is white.” In the latter sentence, the negation-sign has been pushed to the outside of the sentence. For this reason, the second sentence, unlike the first, makes it clear that the scope of the negation is (in each sentence) an entire sentence (viz. “snow is white”). Making the meanings of sentences clear almost often involves expression-exportation.
+
+Expression-types vs. expression-tokens: A given word can occur on several occasions. There have been countless utterances of the word “snow.” An utterance (or inscription) of that word is called a token of that word. The word itself is called a “word-type.” So word-tokens are bits of noise, ink, etc. Word-types are things of which these noises (etc.) are instances.
+
+“Exactly if”: See “iff.”
+
+Epistemically possible: A statement S is epistemically possible iff, given only what you know, it isn’t ruled out. So if, given only the data at your disposal, it cannot be ruled out that Smith is not in Greenland, then “Smith is not in Greenland” is an epistemic possibility. It’s obvious that epistemic possibility is a relative notion. At a given time, a given statement may be epistemically possible to some and not epistemically possible to others; and a given statement may be epistemically possible to a given person at one time but not at some other time. (If you go to Greenland, and see that Smith is there, then it’s no longer epistemically possible—for you—that Smith is not in Greenland.)
+
+Equivalent: Two statements are equivalent if each entails the other. See “entails.”
+
+Form of an expression: The sentences:
+
+(i) “Sally hates Bob”
+
+and
+
+(ii) “Bob adores Amanda”
+
+have the form
+
+(iii) x bears relation R to y.
+
+This is because (i) is what results when the variables in (iii) are replaced with constants, and so is (ii). In general, for two sentences S1 and S2 to have the same form is for there to be some open-sentence S3 such that each of S1 and S2 is what results when the free variables in S3 are replaced with constants.
+
+Formal entailment: See “formal truth.”
+
+Formal truth: Formal truth is a property of sentences. A sentence is formally true if every sentence having the same form is true. So “if Bill is tall, then it is not the case that it is not the case that Bill is tall” is formally true, since every sentence of the form “if S, then not S” is true. That sentence is also an example of a formal entailment. S1 formally entails S2 if the sentence “if S1, then S2” is formally true.
+
+Formalization: To formalize a discipline is to identify a set of open-sentences such that every proposition belonging to that discipline is either an instance of one of those open-sentences or is a formal consequence of some interpretation of those open-sentences.`
     },
     {
       id: "section-7",
       title: "Section 7",
-      content: `I said that a dependence-relation holds between two statements just in case one of them can be legitimately inferred from the other. Some might object to this on grounds like the following:
+      content: `Free variable: See “open-sentences.”
 
-Smith’s crashing the car might have resulted from his being drunk. So the statements “Smith was drunk at t” and “Smith crashed the car at t*.” But surely I cannot legitimately infer the second from the first. Given only that Smith is drunk, I can’t infer that he’ll crash his car. So, contrary to what you say, dependence-relations aren’t always backed by legitimate inference rules.
+Function: A rule that assigns no more than one object to each object in some specified class of objects. Thus, the rule that assigns the number two to the number one, and the number four to the number two, etc., is a function. (In other words, F(x) = 2x is a function.) But, importantly, not all functions involve numbers—a fact that Frege turned to good account.
 
-First of all, it wasn’t merely Smith’s being drunk that led to his crash. It was his being drunk while being behind the wheel. (In fact, more than this is involved. He wouldn’t have crashed had the car in front of him not slowed down or if he hadn’t been talking on his cell phone when this happened. It was a confluence of factors—his drunkenness, the behavior of the driver in front of him, his own distractedness—that led to the crash. Total causes are always confluences of circumstances. Thus, the dependence-relation in question holds, not between the two statements cited by the objector, but between “at t, Smith crashed” and “at immediately preceding time t*, Smith was driving while drunk and talking on his cell phone, when the car in front of him suddenly slowed down.” The second statement does make it reasonable to infer that, at or around t, Smith crashed.
+Functionalism: The doctrine that for x to be a mental state of a given kind (e.g., for it to be a belief that snow is white) is for it to have certain effects and certain causes. (More formally: given any mental category M, there are certain causes and certain effects such that, given any entity x, x falls into M iff x has those causes and those effects.) Thus, anything that has the causes and effects of (say) a belief that snow is white is itself, for that very reason, a belief that snow is white. See “materialism.”
 
-Admittedly, the second statement doesn’t make it certain that he crashed. This is because the presumption that, given the various factors at play (his drunkenness and distractedness, the sudden deceleration of the car in front of him, etc.) the imminent crash could still be headed off. Maybe the person in the passenger-seat of Smith’s car wrenched the steering wheel to the right, just in time to avoid the crash. Not likely, but possible. Maybe Smith is somebody whose driving is enhanced by drunkenness. Not likely, but possible. But even though, given the operative conditions, Smith’s crashing cannot be known with certainty to occur, it doesn’t follow that the inference from “Smith was drunk and chatting on his cell phone [etc.]” to “Smith crashed” isn’t legitimate or, therefore, isn’t licensed by a truth-conducive inference rule. What follows is that the inference rule in question is defeasible. An inference rule is defeasible if (i) it provides a reasonable presumption that, given certain premises, a certain conclusion holds, but (ii) that presumption may turn out to be false if other facts, not in evidence, happen to intercede.
+Hedonism (first meaning): The psychological doctrine that nobody can do anything other than pursue his or own pleasure. One problem with this doctrine is that not all forms of well-being are identical with the experiencing of pleasure. In fact, not all forms of enjoyment are identical with pleasure. I enjoy playing tennis. I experience pleasure when I have a few beers. My agency is implicated in the enjoyment I derive from tennis. The joy I derive from tennis is joy that I earn. By contrast, the joy I derive from alcohol is not joy that I earn. My agency isn’t involved. (My agency is involved in lifting the bottle to my mouth. But whereas that act is only a means to the actual source of pleasure—namely, the biochemical reactions that take place in my liver—the act of hitting a good backhand is itself a source of joy; it is constitutively, as opposed to merely instrumentally, involved in the joy I experience when I play tennis.) The word “pleasure” denotes enjoyment of this (non-agential) kind. The contempt that puritans have for pleasure is rooted in the fact that, whereas one’s agency and, therefore, one’s self are implicated in the joy that (for example) playing tennis brings, they are not implicated in the joy brought by narcotics-use and (with some qualifications) by sexual activity. So even though it probably isn’t psychologically healthy to have such a severe attitude towards such pleasures, the puritan’s view of them embodies the important insight that, so far as one seeks pleasure, one seeks an effacement of self. Thus, a certain respect for human beings (qua agents) is inherent in the puritan’s view, and a respect for people (qua agents) is absent from the hedonist’s view. Where the puritan goes wrong is in his failure to see that a psychobiological prerequisite for mental health, and thus for retention of one’s agency, is a certain amount of passive gratification.
 
-There is a big difference between an inference rule that is defeasible, on the one hand, and one that is simply bad (i.e., not truth-conducive), on the other. A bad inference rule provides no reason for inferring one thing from another. A defeasible inference rule (when good) does provide such a reason. It doesn’t provide as good a reason as a non-defeasible inference rule. But that doesn’t mean that it’s not good at all; goodness (truth-conduciveness) comes in degrees.
+Hedonism (second meaning): The ethical doctrine that nobody ought to do anything other than pursue his or own pleasure.
 
-7.4.2 Rules vs. principles
+Higher-order property: A property of a property. The property of being a bird has many properties. It has the property of being such that there are instances of it. In other words, it has the property of being instantiated.
 
-There’s also a big difference between a principle and a rule. Rules are about outcomes. Principles are about tendencies. Rules have the form: “if this, then that.” (If it’s a raven, then it’s black.) They’re categorical. (All members of the category raven are members of the category black.) A rule that admits exceptions is false. (A single non-black raven falsifies the rule that all ravens are black.) A correct rule can be obtained by replacing a counter-exampled rule with one that is duly hedged with exception clauses. (So, supposing that Smith is the one non-black raven, then “all ravens other than Smith are black” is indeed a correct rule.)
+The property of being a golden mountain does not have that property, since there are no instances of it. It thus has the property of being uninstantiated.
 
-But a duly hedged rule is not a principle. Principles are not watered down rules. It is no accident that so many drunk drivers crashed; it’s not a statistical fluke. Nor is it parasitic on some other, more robust connection. In a society where the government forced blond people to live near nuclear waste, there would be a connection. Drunk driving is to crashing what being exposed to radiation (as opposed to being blonde in the society just described) is to getting cancer.
+Instantiatedness and un-instantiatedness are the two most important higher-order properties.
 
-As we’ll see in Chapter 17, empiricists think of principles as being watered-down rules—as being expressed by categorical statements to which there are exceptions. This isn’t the right way to think about them. Principles are better thought of as registering the existence of defeasible forces. Being drunk can be thought as a car-crash-conducive force (or, more likely, confluence of forces) that, like most forces, can be overridden. Note that, whereas inference-rules are defeasible in a logical sense, forces are defeasible in a causal sense.
+The property of being a person has the property of being such that each of its instances also has the property of being a mammal.
 
-8.0 Knowledge of ourselves and others
+Many sentences (propositions) that appear to be about individuals are in fact about properties. Frege discovered this, and it is undoubtedly the most important insight in the history of semantics. The expressions “exist” and “doesn’t exist” refer to higher-order properties. So “even numbers exist” means: the property of being an even number is instantiated. Thus, when appropriately re-parsed, “exist” proves to mean is instantiated and “even number,” in that context, proves to mean the property of being an even number.
 
-A person’s knowledge of himself is obviously much better than his knowledge of others. You obviously have a much more accurate understanding of your own mind than you do of the other people’s minds. Nonetheless, we can, within limits, have some knowledge of what others are thinking.
+And “even prime numbers greater than two don’t exist” means: the property of being an even number greater than two is un-instantiated. Thus, when that sentence is duly re-parsed, “don’t exist” means is un-instantiated, and (in that context) “even prime numbers greater than two” means: the property of being an even number greater than two.
 
-It is a matter of considerable dispute how we can acquire such knowledge. But here is a hypothesis that, I think, must surely be correct—at least for some, though perhaps not all, instances of knowledge of others.
+“Iff,” “just in case,” “exactly if,” “↔’: “Iff ” abbreviates “if and only if.” “P iff Q” means that P and Q are equivalent. “just in case” and “exactly if” are synonyms of “iff.” So “P just in case Q” means the same thing as “P iff Q,” and each means the same thing as “P exactly if Q”; and each of those means the same thing as “P→Q.”
 
-We can, at least within limits, have direct knowledge of what is going on within our own minds. And we often know how we are likely to behave in response to an experience of a given kind. When others behave in a given way, I tend to ascribe to them the kind of mental state that accompanies instances of my behaving in that way. I know that when I am in pain, I tend to wince or clutch at the wounded part of my body (or some such). So when I see somebody else behaving in that way, I tend to assume that he or she is in pain. Comparable points hold with respect to our ascriptions of other kinds of mental states to others.
+Incompatibilism: The doctrine that there cannot be personal freedom in a deterministic world. “Compatibilism” is the doctrine that incompatibilism is false. See “determinism” and “compatibilism.”
 
-8.1 Self-knowledge
+Incompatible: P and Q are incompatible if they can’t both be true. Thus, P and Q are incompatible if, supposing that the one is true, the other is false. So JM is a philosophy professor is incompatible with JM is not an instructor of any kind, since they cannot both be true. See “compatible.”
 
-People know much about themselves. I know that, right now, I have the intention of producing a helpful essay on the theory of knowledge. I know that, right now, I’m in a pretty good mood. I know that I enjoy playing the piano. I know that I wish that I could play as well as Arthur Rubenstein; I also know that I’m sad that I cannot play as well he could. All of you have comparable knowledge about yourselves.
+Identity of Indiscernibles: If x has every property that y has, and vice versa, then x is numerically identical with y.
 
-A striking feature of at least some of our self-knowledge is how direct it is. My knowledge that I’m in a pretty good mood is even more direct than knowledge that I am now typing on a computer. But how is this possible? Isn’t my knowledge that I’m now typing on a keyboard as direct as knowledge can be?
+Indeterminism: The doctrine that some things are uncaused. See “determinism.”
 
-No. My knowledge that I’m typing on a keyboard is based on the sensory experiences I’m having. These experiences are both visual and tactile. (“Tactile” means “having to do with the sense of touch.”) But, given only the nature of those experiences, it is a possibility, if only a theoretical one, that I’m dreaming or hallucinating.
+Indexical: An indexical is an expression whose referent depends in a systematic manner on the context of utterance. (More precisely, an indexical is an expression-type E such that the semantic rule for E is to the effect that what a given token of E refers to is a function of some fact about the context of utterance.) If, on April 25, 2009, I say “today it’s sunny,” my utterance of “today” picks out April 25, 2009. If, on Feb. 4, 2024, I say “today it’s not sunny,” my utterance of “today” picks out Feb. 4, 2024. (That is why those utterances don’t contradict each other and, therefore, can both be true.) In general, an utterance of “today” refers to the day on which that utterance occurs. Thus, what such an utterance refers to depends in a principled (rule-governed) and therefore systematic way on some fact about the context. Thus, “today” is an indexical. Other examples of indexicals are: “yesterday,” “now,” and “here.” See “ambiguity.”
 
-My having accurate perceptions of, for example, the computer screen in front of me involves my body’s being stimulated in very specific ways by causal processes that originate with that computer screen. (Light waves must bounce off of that computer screen and disturb my retinas.) Further, those light waves mustn’t be distorted or altogether cut-off by intervening influences. If there were an uneven, thick piece of glass between me and the screen, those light waves would be distorted, and my perception of the screen would be inaccurate. If there were a piece of thick wood between me and the glass, those light-waves would be cut off, and I wouldn’t see the screen at all. So my having an accurate perception of the screen involves more than just my having a certain visual experience: that experience must be caused in a very specific way by very specific events in the external world (i.e., the world outside of my body).`
+Indicative conditional: A conditional that isn’t a counterfactual conditional. In other words, the antecedent of an indicative conditional isn’t assumed to be false (though it isn’t assumed to be true). “If Smith is at the airport, then he’s probably at the baggage carousel” is an indicative conditional, since it is left open whether or not Smith is at the airport. “If Smith had been at the airport, he would have been at the baggage carousel” is a counterfactual conditional, since it is being presumed that Smith was not at the airport. See “conditional” and “counterfactual.”
+
+Indiscernibility of Identicals: Same as Leibniz’s Law (if x has every property that y has, and vice versa, x and y are numerically identical). See “numerical identity.”
+
+Individual: In analytic philosophy, the word “individual” has two meanings. First meaning: An individual is anything about which statements are being made. Rocks, trees, and lizards are individuals in a given context, provided that, in that context, statements are being made about them. If, in that context, no statements are being made about the property of being green, then, in that context, that property doesn’t qualify as an “individual.” But in other contexts it might so qualify. Second meaning: Individuals are discrete, spatiotemporal entities—they are “things,” in the narrowest sense of the word. For reasons that are given in Chapter 16, this means that an individual is any causal series. See “causal series.”`
     },
     {
       id: "section-8",
       title: "Section 8",
-      content: `A corollary is that an experience that is just like the one I’m having, but that is caused in the wrong way; it isn’t a perception of the screen. Suppose that, using precision instruments, an extremely skillful surgeon is creating disturbances of my retinas that are exactly like the disturbances that would ordinarily be created by
+      content: `Informal analytic truth: A statement is analytically true if it’s non-empirically true (i.e., if its negation is prohibited from being true by the structures of concepts and by logical laws). An analytic truth is informal if other statements of the same form are false. Thus, any case of knowledge is a case of belief is an analytic truth, since its negation is incoherent, and it’s not formally true since it has the same form as any case of knowledge is a case of happiness, which is false. See “analytic” and “entailment.”
 
-light bouncing off of a nearby computer screen. In that case, I will have an experience just like that of seeing a computer screen, even though I’m not seeing a computer screen.
+Instance of an open-sentence: Given some open-sentence O, if some actual sentence S is what results when the free variables in O are replaced with constants, S is an instance of O. So “Smith is tall” is an instance of ‹x is tall›, and “Smith is tall” is also an instance of ‹Smith has property phi.› See “open-sentence” and “quasi-quotation.”
 
-There are typically many different ways of creating a given effect. If you want to hang a painting on the wall, there are a lot of different ways to do it. If you want to make it look as though Smith killed Jones, there are a lot of different ways to do that. One way, of course, would be to get Smith to kill Jones (by, for example, paying him to do so). Another would be to frame Smith. Thus, even if Smith is innocent, he can be made to look guilty. Similarly, even if there’s no computer screen nearby, my retinas and, consequently, my nervous system, can be made to undergo the kinds of disturbances that would ordinarily be caused by light-rays that had bounced off of a computer screen.
+Instance of a property: If something has a property, then it is an instance of that property. We are all instances of the property of being human. Instances of properties are not identical with those properties themselves. I am not identical with the property of being human since my fellow humans are not instances of me. See “instantiate” and “property.”
 
-Of course, remarks similar to those just made about visual experiences hold with respect to all other kinds of sensory experience. (I’ll leave it to you to think of examples of this.)
+Instantiate: Anything that has a given property is an instance of it; and anything that is an instance of a given property instantiates it. You are human; so you instantiate the property of being human. See “property” and “instance.”
 
-Basically, sensory experiences, like forensic data, can be “forged”; they can be “fakes.”
+Intensional vs. extensional definition: If a class has infinitely many members, then it must be defined intensionally. An intensional definition of a class is one that picks out the members of that class by citing some property had by all and only those members. So the class of even numbers is intensionally defined as the class that contains every number that is divisible by two and that doesn’t contain anything else.
 
-But such fakery seems impossible when it comes to at least certain kinds of self-knowledge. I can have an experience just like that of seeing a computer screen even if I’m not seeing a computer screen. But could I have an experience just like that of experiencing intense pain if I weren’t experiencing intense pain? Surely not. After all, an experience just like that of intense pain is an intense pain. Of course, what we just said about pain is true of many other psychological conditions.
+If a class has only finitely many members, then it is possible to give an enumerative definition of it. Consider the class of even numbers greater than zero but less than 10. It can be enumeratively defined as the class that contains 2, 4, 6, and 8.
 
-Thus, where some psychological occurrences are concerned, the appearance and the reality merge. By contrast, where knowledge of the external world is concerned, the appearance and the reality are always distinct and are often (in fact, usually) separated by a large tract of space. (Even where touch is concerned, the object touched is remote from the events in your central nervous system that mediate your experience of the object.) Thus, from an evidential, and in fact a spatial, point of view, knowledge of at least some facts about one’s psychological condition is considerably more direct than knowledge of facts about the external world—even when the externalities in question are literally being seen (or touched or heard, etc.).
+Technically, enumerative definitions are intensional definitions. If you identify a class by listing its members, you are identifying a property that they and they alone have. For example, if you identity C as the class containing 2, 4, 6, and 8, you are identifying C as the class containing all and only those objects x such that x have the property of being identical with 2 or 4 or 6 or 8. See “intension vs. extension.”
 
-8.2 Some limits to self-knowledge
+Intension vs. extension: Intensions are to predicates what senses are to referring terms, and extensions are to predicates what referents are to referring terms. So if Beethoven’s nine symphonies are Smith’s nine favorite pieces of music, then “symphony composed by Beethoven” has the same extension as “one of Smith’s top nine favorite pieces of music,” meaning that, for any object x, ‹x is one of Smith’s top nine pieces of music› is true iff ‹x is a symphony composed by Beethoven.›
 
-Notwithstanding what was just said, there are reasons to believe that, in many cases, self-knowledge is as difficult to obtain as knowledge of the external world—that, in fact, knowledge of some facts about our own minds is as theoretical and indirect as our knowledge of sub-atomic events.
+But obviously those sentences have different intensions. After all ‹x is a symphony composed by Beethoven› entails ‹x is a symphony›, whereas ‹x is one of Smith’s top nine favorite pieces of music› does not entail that. See “predicate” and “quasi-quotation marks.”
 
-Before we can discuss these reasons, we must define a term and we must also make a distinction. The term to be defined is “consciousness.” In everyday speech, that word is ambiguous. Sometimes, it simply means “knowledge” or “awareness.” For example, in the sentence, “Smith’s consciousness of the complexities involved in running a municipality is extremely limited,” the word “consciousness” seems to have more or less the same meaning as the term “knowledge” or “awareness.”
+Interpretation: As it is used in everyday life, an “interpretation” of a given body of data is a hypothesis as to what is meant by that data. As it used in philosophy, the word “interpretation” sometimes bears this meaning; but it sometimes bears a very different one. An “interpretation,” in the distinctly philosophical sense of the word, is an assignment of meaning to an expression that contains undefined or only partially defined constituents. (In what follows, the words “interpretation” and “interpret” (etc.) will be used only in the second, strictly philosophical sense.)
 
-In philosophical contexts, the word “consciousness” has a different and narrower meaning. In such contexts, it refers to one’s immediate experience. (Henceforth, we will use the term “consciousness” only in its narrow, philosophical sense.)
+It is statement-forms, not statements proper, that are interpreted. (A statement-form is an open-sentence.) The reason is that anything with an undefined constituent ipso facto fails to say anything true or false. To interpret an open-sentence is to assign constants to the variables. So one way to interpret “x is even and y is odd” would be to assign the numbers two and three to “x” and “y,” respectively. That interpretation of that statement-form validates it, meaning that the resulting sentence is correct. By assigning three and two to “x” and “y” respectively, we’ve produced an interpretation of it that fails to validate it. And by assigning Barack Obama to “x’” and the property of being the U.S. President in 2009 to “phi,” I’ve produced an interpretation of “x is phi” that validates it.
 
-This must be understood aright. The term “consciousness” does not refer to the objects of your experience. Right now, let us suppose, you are feeling a cool breeze. The cool breeze is something that you are conscious of. In other words, it is an object of consciousness. But that cool breeze isn’t identical with your consciousness or with any part of your consciousness. What is a part of your consciousness is the sensation that the cool breeze causes you to have. What is also a part of your consciousness is your visual perception of the piece of paper that the cool breeze is blowing across your front lawn. But, to echo what we said a moment ago, the piece of paper itself is not identical with your consciousness or even with a part of it, even though it is something that you are conscious of (i.e., it is an object of your consciousness).
+Oftentimes, expressions that seem not to contain free variables do. For example, “Jim is a nice guy” is so vague, that until a specific meaning has been assigned to “nice,” nothing has really been said. Where expressions of this sort are concerned, context tends to supply the missing interpretations, that being why we don’t see “nice” as being a variable, like “phi.” Also, with “nice,” there is an understood, and quite restricted, range of possible interpretations, whereas with “phi,” that range is likely to be more open-ended. Thus, we’re quick to see “phi” for the variable that it is, but not so quick to do so with “nice.”
 
-Here we must make a delicate point. Many constituents of our minds exist even when we are sleeping and even when, more generally, they are not occupying our consciousness in any way. You believe that 1 + 1 = 2. But it is only very rare occasions that this belief of yours is occupying your consciousness. Nonetheless, you obviously don’t lose that belief when it’s not occupying your consciousness. You still have that belief. This is
+“Just in case”: See “iff.”
 
-made clear by the fact that it can readily make an appearance in your consciousness. For example, if I tell you that I’ll give you an A in the class if you answer the question “what is 1 + 1?”, you will without any difficulty be able to draw on your belief that 1 + 1 = 2, even though, in all likelihood, that belief was remote from your consciousness prior to my asking you that question.
+Leibniz’s Law: “According to Leibniz’s Law, if x and y are numerically identical, then the one has any property had by the other. So if Ben Franklin is smart, so is the inventor of bifocals.”
 
-So that belief, existing as it does when it is outside of consciousness, is not a part of consciousness. It is not, as we will henceforth put it, a constituent of your consciousness.
+Logical form: The logical form of a sentence S is what is represented by a sentence S* that makes it clear what S entails and what entails S. Consider the sentence:
 
-Thus, there are instances of knowledge that are not consciousness. And there are instances of consciousness that are not knowledge. The euphoria induced by a drug is an instance of consciousness; it is a component of somebody’s immediate experience. But it isn’t an instance of knowledge. (This is consistent with the fact that somebody experiencing such a euphoria could, and probably would, have knowledge of that experience, just as you have knowledge of the piece of paper blowing across your lawn).
+(a) “nothing snores.”
 
-8.2.1 An important fact about consciousness
+Given its grammar, (a) seems to license the inference that there exists some strange entity—the nothing, or some such—that snores. But (a) doesn’t warrant this inference. What (a) means is perspicuously represented by:
 
-One feature of consciousness (as philosophers use that term) is that, if something has consciousness, then there is “something it is like” to be that thing. If you are in pain, then there is “something it is like” to be you. So the presence of consciousness in something is sufficient for there to be “something it is like” to be that thing. Further, the presence of consciousness in something is necessary for there to be “something it is like” to be that thing.
+(b) “the property of snoring is un-instantiated.”
 
-There is nothing it is like to be pinecone, since pinecones are not conscious. But if, by some miracle, a pinecone were to become conscious, then there would be something it was like to be that pinecone. The presence of consciousness in something is thus both necessary and sufficient for there to be something it is like to be that thing. In fact, consciousness may be identified with a thing’s having the property there being something it is like to be that thing.
+Unlike (a), (b) isn’t misleading as to what can be inferred from it. But (a) and (b) encode the very same proposition. Since (a) and (b) satisfy these conditions, (b) is a representation of (a)’s logical form. If the relationship borne by a sentence S1 to another sentence S2 parallels that borne by (a) to (b), S2 gives S1’s logical form. See “entailment” and “meaning vs. entailment-relations.” See “logically perfect language.”
 
-8.2.2 An important fact about your belief that 1 + 1 = 2
+Logically perfect language: Let L be a language having the following property. Given any sentence S belonging to L, S’s logical and grammatical forms coincide. In that case, L is a logically perfect language.
 
-These points help clarify our earlier point that your belief that 1 + 1 = 2 is not a constituent of your consciousness (even though it may occupy your consciousness, just as the spectacle of litter blowing across a street may occupy your consciousness without, of course, being a veritable ingredient of that consciousness). Although there is something it is like to have a pain or a tickle, or to experience a sense-perception, there isn’t anything it is like to believe that 1 + 1 = 2.`
+There can be no such language. There could exist such a language only if a sentence’s entailment-relations could always be read off of its grammatical surface. This would be possible only if all entailment were formal entailment. But entailment is not, in general, formal entailment. Formal entailment is parasitic on informal entailment, and formal analytic truth is parasitic on informal analytic truth. The reasons for this are given in Chapters 1 and 18.
+
+Main connective: See “connective.”
+
+Materialism: The doctrine that mental entities (e.g., beliefs) are identical with physical entities (e.g., brain states).
+
+Meanings vs. entailment relations: For two sentences to have the same meanings, it is necessary that they be equivalent (i.e., that they be such that the one is true if and only if the other is true). So if P entails something that Q does not entail, then P and Q don’t have the same meaning. For example: “Jim is an avid reader” entails that Jim can read, whereas “Jim is a lousy soccer player” does not entail that. Therefore, those two sentences have different meanings.`
     },
     {
       id: "section-9",
       title: "Section 9",
-      content: `Of course, that belief may have effects on your consciousness—in other words, it may generate constituents of consciousness (without itself being such a constituent)—and there is something it is like to experience those constituents. For example, your having that belief may lead to your getting an A on a test, which in turn may fill you with joy.
+      content: `But even though, in order for two sentences to be equivalent, it is necessary that the one entail any sentence entailed by the other, that isn’t sufficient for sameness of meaning. For any x, ‹x is a unique even prime› is equivalent with ‹x is the unique number n such that n = 2 if there is no completeness proof for arithmetic and n = 3 otherwise.› Neither sentence entails anything not also entailed by the other. But those sentences obviously differ in meaning.
 
-8.2.3 A consequence of this important fact: the existence of the unconscious
+For two sentences to have the same meaning, it is necessary, not only that they entail the same things, but that they do so in the same way. Even though, for any x, ‹x is a unique even prime› entails the same things as ‹x is the unique number n such that n = 2 if there is no completeness proof for arithmetic and n = 3 otherwise›, they entail those same things in different ways. For example, the way that ‹x is even› is derived from the first is very simple, whereas the way it is derived from the second is very complex.
 
-Thus, your belief that 1 + 1 = 2 is not a constituent of your consciousness. It is not like a pain or a tickle or a perception. But it is clearly “conscious” in some sense of the word. (It is not buried in your subconscious; it isn’t like the previously discussed processes by which your mind converts disturbances of your sensory surfaces into perceptions.) It is not a part of your consciousness. So in that sense it is unconscious. So to the extent that it is “conscious,” it is in the sense that you are conscious of it.
+Modal operator: A modal operator is an operator (i.e., a device that, when coupled with a sentence or ordered n-tuple of sentences, yields a new sentence) that describes the modal status of that proposition, meaning that it says of that proposition that it is can be true, must be true, can be false, or must be false. Thus, “it is necessary” is a modal operator, since, when placed in front of “that 1 + 1 = 2,” yields:
 
-What we just said about that particular belief is true of many, if not all, beliefs and, indeed, of many desires, aspirations, regrets, intentions, and emotions. Consider your intention to receive a degree from an institution of higher learning. That intention obviously has effects on what you do. (You choose to show up to class, take 
+(i) “it is necessarily the case that 1 + 1 = 2,”
 
-exams, and so on.) And it therefore obviously has effects on what is occupying your consciousness. (Because of that intention, you are now reading a handout and are therefore having various perceptions and feelings that are constituents of your consciousness.) But that intention cannot be identified with any constituent of your consciousness. (That intention continues to exist even when you are asleep.) That intention is better thought of a structural fact about your mind that underlies and regulates the events that populate your consciousness, without itself being such an event. Similar remarks hold with respect to (for example) your affection for certain people, your dislike of other people, your confidence in your ability to (for example) play tennis, your doubts about your ability to (for example) play the harmonica, and so on.
+which describes the proposition meant by “1 + 1 = 2” as necessarily true. And “it is possible” is a modal operator, since, when placed in front of “that Smith is in France,” yields:
 
-These points give us insight into an issue of great importance. You don’t have to be conscious of anything that you are in fact conscious of. You are now conscious of a piece of paper (or computer screen) in front of you. But you don’t have to be, and in a few minutes you won’t be. You may, at a certain moment, be conscious of the fact that you believe that 1 + 1 = 2. But you obviously don’t have to be conscious of the fact. In fact, most of the time, you are not thinking about that fact and therefore aren’t conscious of it (though you readily become so). So the truth is that we don’t have to be, and in fact are usually not, conscious of much of what is in our own minds. This shows that, contrary to what a number of authors have alleged, there is at least some reason to accept the thesis, which is urged by thinkers in the psychoanalytic tradition, that we are not conscious of much of what is in our own minds.
+(ii) “it is possible that Smith is in France,”
 
-Of course, thinkers in that tradition hold not only that we aren’t conscious of much of what occurs in our own minds, but also that emotional blocks may lead to our having very wrong and distorted and impoverished beliefs about our own minds. Whether that thesis is correct lies outside the scope of this book. But what seems reasonably clear is that there are good grounds for at least one contention of that school of thought—namely, that we are, at any given time, unaware of many of the events that constitute our very own mental lives. And, once this is granted, it becomes a garden-variety empirical question whether, unless we take special measures to learn about ourselves, we have more than a superficial understanding of our own minds.
+which describes the proposition meant by “Smith is in France” as potentially true.
 
-9.0 Knowledge by acquaintance versus knowledge by description
+In (i), “that 1 + 1 = 2” is said to be governed by “it is necessarily the case,” meaning only that it denotes the proposition to which the property of being necessarily true is being attributed. In (iv), “that law school will be intolerably boring” is governed by “Laura fears” since it denotes the proposition to which the property of being feared by Laura is being attributed.
 
-At the beginning of this chapter, we distinguished between two kinds of knowledge. The one consists of awareness of people (or, more generally, objects); the other consists of awareness of truths. There is reason to think that up to a point, but probably not entirely, the first kind of knowledge collapses into the second. The reason for this is that, with certain very specific exceptions, awareness of objects is identical with knowledge of truths of a certain kind—that, more specifically, it is identical with knowledge of truths to the effect that certain descriptions are in fact satisfied.
+Anything within an expression governed by an operator is said to fall within the scope of that operator. In (ii), “France” falls within the scope of “it is possible.” In (iii), “two” falls within the scope of “Jerry believes that.” See “operator” and “epistemic operator.”
 
-A story will help clarify what it means to say that a description is “satisfied.” In order to collect insurance money, an unscrupulous store owner falsely claims that he is robbed. He gives a description of the (nonexistent) perpetrator of the (non-existent) crime. He goes to the police station and tells the police: “the person who robbed me was a tall male; he had a tattoo that said “I love mom” on his forehead; he had pointy gold teeth . . .” Here the store owner is really saying that there exists an object (a person) that has certain characteristics. To put it another way, he is saying that a certain description is satisfied, that description being “entity that is a human being who robbed me and has pointy gold teeth and is male and . . .” Any statement to the effect that a description is satisfied is known as an existence-claim. So the store owner is affirming the following existence-claim:
+Model: To “model” a collection of data is to produce a hypothesis that accounts for it.
 
-(1) There exists an object that is a person, that robbed me, that is a male, that has pointy gold teeth, that has a tattoo that says “I love mom” on his forehead . . .
+Model (second meaning): A model of a set of open-sentences is an assignment of meanings to the undefined, or partially defined, expressions occurring in a set of open-sentences. Consider the following open-sentences:
 
-That existence-claim is false, of course, the reason being that the relevant description (the underlined part of 2) is not satisfied.
+(1) There is nothing that bears R to N.
 
-But, of course, many existence-claims are true, the reason being that many descriptions are satisfied. For example, the following existence-claim is true:
+(2) Anything x bears R to one, and only one, thing y.
 
-(2) There exists a person who is currently (in Feb. 2008) the U.S. president.
+(3) If x bears R to y, and y bears R to z, then x bears R to z.
 
-And the reason that 2 is true is, of course, that the relevant description (the underlined part of 2) is satisfied. (It is satisfied by George W. Bush.)
+(4) If x bears R to y, y doesn’t bear R to x.
 
-9.1 Theoretical knowledge as descriptive knowledge
+Whether (1)–(3) come out true depends on what we take “N” and “R” to stand for, and also on what we take “anything” and “nothing” to mean. Do we mean anything at all? Or do we mean anything falling into some specific class of objects (e.g., the class of numbers or of aquatic mammals)? The same question mutatis mutandis arises in connection with “nothing.” (If we take “anything” to mean “any whole number,” then the universe of discourse is the class of whole numbers. If we take it to mean “any penguin,” then the universe of discourse is the class of penguins.)
 
-Whenever knowledge is theoretical or otherwise indirect, it is descriptive (i.e., it consists of knowledge of the truth of an existence-claim). We are aware of the existence of electrons. But we don’t see them or otherwise sense-perceive them; and we certainly don’t have the kind of direct experience of them that we have of some of our own psychological states (e.g., our joys and sorrows). So in what sense are we are of electrons? The answer: we know the truth of various existence-claims that they satisfy, for example:
+To answer these questions is to provide an “interpretation” of these expressions. An “interpretation” of a set of open-sentences is thus an assignment of definite meanings to the undefined or partially defined expressions occurring in it. If, given a particular interpretation X (1)–(3) come out true, X is a “model” of (1)–(3). If, given X, (1)–(3) comes out false, then X doesn’t model them.
 
-(e) there exist various macroscopic, and therefore perceptible, phenomena that, given known physical laws, are most plausibly explained in terms of theories positing the existence of negatively charged particles orbiting around the nuclei of atoms . . .
+Here’s one interpretation of (1)–(3). Take the universe of discourse to be the whole numbers (zero, one two, etc.). N is zero, and R is the relation of being the immediate predecessor of. Relative to this interpretation, (1)–(3) come out true. This interpretation is therefore a model of (1)–(3).
 
-We are aware of electrons in the sense that we know the truth of existence-claims that they satisfy. Since, as we discussed, an existence-claim is a statement to the effect that a description is satisfied, our awareness of electrons is entirely descriptive in nature.
+Here’s a different interpretation of (1)–(3).Take the universe of discourse to be the class of people. Take N to be Dick Cheney, and take R to be the relationship that a child bears to either one of its parents. This interpretation fails to model (1)–(3). There are several reasons for this. Thus, interpreted, (1) says Dick Cheney isn’t a parent, which is false; (2) says that nobody has more than one parent, which is false; and (3) says that grandparents are immediate parents, which is false.
 
-Remarks similar to those just made about our knowledge of electrons hold with respect to our knowledge of anything theoretical or, indeed, anything whose existence is inferred, as opposed to known directly.
+Molecular proposition: A proposition that has another proposition as a proper part. For example, if grass is green, then something is green is a molecular proposition, since it has two propositions as proper parts of itself, namely, grass is green and something is green. Other examples of molecular propositions are Bob is short and Mary is tall; Mary is smarter but Sally is smarter than Mary.
 
-9.2 Perceptual knowledge as descriptive knowledge
+Some propositions that are in fact molecular don’t appear to be at first. For example, John wants to catch a fish is a molecular proposition, since it’s the same as John wants it to be the case that John catches a fish, and John catches a fish is a proposition. See “atomic proposition.”
 
-Our knowledge of directly perceived objects is strictly descriptive. Consider your current visual perception. What it tells you is that a certain existence-claim is true, that existence-claim being along the following lines:
+Molecular sentence: A sentence that has another sentence as a proper part (e.g., “grass is green and snow is white”). Some sentences are molecular that don’t initially appear to be. For example, “John wants to catch a fish” is molecular since it’s really an abbreviation for: “John wants it to be the case that John catches a fish.”
 
-(sp) There exists a piece of paper that is in such and such a location with respect to me, that has such and such a shape and color, that has such and such discolorations on it . . .`
+Many of the expressions we’re about to define (e.g., “quantified generalization”) are used in connection with propositions and with sentences.
+
+Mutatis mutandis: This means provided that the relevant changes are made. Suppose that you and I have different employers and also that your boss hates my boss with such vitriol that he will reward anyone who harms my boss in any way. In that case, the statement: “I’ll get fired if I punch my boss, and you’ll get fired if you do the very same thing” is false. Supposing that I punch my boss, your doing the very same thing would consist in your punching my boss, which wouldn’t get you fired. But if you were to punch your boss, you would get fired. Thus, the right statement is: “I’ll get fired if I punch my boss, and you’ll get fired if you do the very same thing mutatis mutandis.”
+
+Necessary: A proposition is necessary if there is no coherently conceivable circumstance where it is false. Example of such a proposition: 1 + 1 = 2. See “contingent,” “possible,” and “proposition.”
+
+Negation: The negation of P is not-P. So the negation of a proposition is the statement that says that P is false. (Ockham uses the obsolete term “contradictory opposite” instead of “negation.”)
+
+Necessity, sufficiency: “If P then Q” means that there’s no way that P can be true unless Q is true. This, in its turn, means that the truth of Q is necessary for that of P and, also, that the truth of P is sufficient for the truth of Q. See “entails.”
+
+Necessity, sufficiency (revisited): “P entails Q” means the same thing as “Q is necessary for P,” which in turn means the same thing as “P is sufficient for Q.” See “entails.”
+
+Normative proposition: A proposition is normative if it says how things should be. Killing is wrong is a normative proposition, since it says that killing shouldn’t occur. See “proposition” and “descriptive proposition.”
+
+Numerically identical: x and y are numerically identical if they are the very same thing. So Benjamin Franklin is numerically identical with the person who invented bifocals. If you punch Ben Franklin, you are also punching the inventor of bifocals and vice versa.`
     },
     {
       id: "section-10",
       title: "Section 10",
-      content: `Perception is description. It is inconceivable that one should have a perception that didn’t describe the world in a certain way and that did not, therefore, say of the world that it contained an object of having certain characteristics. (Even if you are looking into empty space, your perception is to the effect that the description stretch of empty space is satisfied by at least one entity in the world.) Thus, a given perception tells you that some existence-claim is satisfied, and perceptual awareness is therefore descriptive in nature.
+      content: `Observable characteristic: Any characteristic of a thing that one can see or otherwise sense-perceive. One can see that a thing is red. One can feel that a thing is solid. Thus, redness and solidity are, in at least some instances, observable characteristics. One cannot see that a thing consists of such and such micro-particles. Thus, the property of being composed of such things is not an observable one.
 
-This shows that awareness of sense-perceived objects, and therefore of other people, is identical with knowledge of truths of a certain kind (existence-claims), vindicating our earlier suggestion that knowledge of objects at least sometimes collapses into knowledge of truths.
+It’s obvious that whether a given characteristic is observable or not is typically context-dependent. A thing’s being red or solid might be as theoretical a fact as its consisting of molecules of a certain kind. To creatures of our intelligence level, but of one-trillionth our size, the fact that my desk is solid could be known only through elaborate inferences; and its being solid would not, in that context, be something that could be observed.
 
-Are there any cases where knowledge is not descriptive? The answer seems to be “yes.” If you have an intense pain, it seems that your awareness of that pain is utterly direct and doesn’t involve your knowing that some existence-claim is satisfied. The pain is right there, so to speak, in the theatre of your consciousness, and it needn’t be represented to you through the intermediary of some description. So we have non-descriptive knowledge of at least some of our psychological states. But, for the most part, it seems that our knowledge is descriptive.
+Still, the distinction between observable and unobservable characteristics is a good one. But, when saying that x’s having phi is (un)observable, one must realize that what one is saying is elliptical for a relational statement of the form: given the nature of physical relationship to x, x’s having phi is, with respect to us, an (un)observable fact.
 
-9.3 Procedural versus declarative knowledge
+Occurrence: An occurrence of an expression is a token of it. The expression “snow” occurs three times (i.e., there are three occurrences of it) in the following sentence: “Jim likes snow and I love snow but Mary hates snow.” See “expression-token.”
 
-We have found that, at least arguably, there are some cases of awareness that are not awareness of truths. At least arguably, we can be directly aware of some of our own psychological states and can therefore be aware of them without being aware of truths that describe or otherwise implicate them. Are there other kinds of awareness or of knowledge that are not awarenesses of truth?
+Open-sentences: Consider the sentence “Bill Gates is wealthy.” That sentence is true. Replace “Bill Gates” with a variable—with an “x.” The result is ‹x is wealthy›, which is neither true nor false. ‹x is wealthy› is an “open-sentence.” (The characters flanking that expression are known as quasi-quotation marks. They may, for the time being, be treated as quotation-marks.)
 
-Some philosophers and psychologists say “yes,” the reasoning being as follows:
+In general, an open-sentence is an expression that contains a free variable and is therefore neither true nor false.
 
-(KH) We must distinguish knowledge-that from knowledge-how. I know that Paris is the capital of France. This is knowledge of a truth. It is knowledge-that. I know how to ride a bike. This is knowledge, but it isn’t knowledge of a truth. It is knowledge-how, not knowledge-that.
+A free variable is one for which no reference is supplied either by the context or by preceding material. So if, out of the blue, I say ‹x is even›, my utterance contains a free variable, and is therefore neither true nor false.
 
-Any skill is a case of knowledge-how. It’s easily shown that knowledge-how and knowledge-that are fundamentally different things. No matter how much I know about the physics and geometry of bike-riding, I may not be able to ride a bike at all; and no matter how good I am at riding a bike, I may not be able to tell you the first thing about the geometry or physics involved.
+A bound variable is a variable that isn’t free. Thus, a bound variable is one that is assigned a referent by the context or by preceding material. Consider the sentence:
 
-No amount of knowledge-that adds up to a skill, and no amount of skill adds up to knowledge-that. So knowledge-how is not knowledge-that, but it is, of course, knowledge of some kind or other.
+(LU) “For any human being x, if x isn’t loved by anyone, x isn’t happy.”
 
-But it’s a spurious argument for a false conclusion. Knowledge of a language is knowledge-how. To be able to speak English is to have a skill. But that skill involves having knowledge-that, for you must know various syntactic and semantic truths (e.g., the truth that “snow” picks out snow) to speak English. Knowledge of a language is operationalized semantic and syntactic knowledge. In general, procedural knowledge is operationalized declarative knowledge. (By “declarative knowledge,” I mean knowledge of truths.)
+LU says that, given a human being, if that human being isn’t loved, then that same human being isn’t happy. Thus, the italicized part assigns a referent to the occurrences of the variable (the “x”). The occurrences of “x” in the underlined part of LU are bound.
 
-Of course, not all procedural knowledge starts out as declarative knowledge. (Your ability to ride a bike didn’t start out as non-procedural knowledge. It was procedural all along.) Moreover, one has no conscious access to the declarative knowledge internal to one’s procedural knowledge. (One has conscious access only to analogues of that knowledge. A given piece of knowledge may be stored at many different cognitive levels. Knowledge is oftentimes “over-represented.” A baseball player who is also a physicist may have two distinct pieces of knowledge of some one fact.) Contrary to what Ludwig Wittgenstein (1889–1951) and John McDowell (1942– ) hold, the conclusion to be drawn from these facts is not that knowledge-that is no part of knowledge-how, and is instead that the mind is compartmentalized, and the right hand doesn’t always know what the left is doing.
+An open-sentence isn’t true or false. But replacing the free variables in an open-sentence may result in a true sentence. If an open-sentence is such that replacing the variables in it sometimes/always/never results in a true sentence, that open-sentence is said to be “true for some/all/no values of its variables.”
 
-10.0 Intuitive versus discursive knowledge
+Thus, “x is an even number” is true for some values of its variables (since “two is an even number” is true but “three is an even number is false”); and “x is identical with x” is true for all values of its variables; and “x is not identical with x” is false for all values of its variables.
 
-Whenever we know something without knowing how we know it, we have intuitive knowledge. Whenever we know something and we do know how we know, we have discursive knowledge. So to know something intuitively is to “just know it,” whereas to know something discursively is to know it while also knowing the grounds on the basis of which one knows it.
+Commentary: Logicians generally say that their discipline studies relations holding among sentences. This isn’t true. It studies relations holding among the sentence-schemata. “Grass is green and show is white” entails “snow is white.” The logician is interested in this fact only to the extent that it alerts him to the corresponding generalization, viz. for any sentences P and Q, ‹P and Q› entails ‹P. › But ‹P and Q› and ‹P› are not sentences; they’re open-sentences; they’re sentence-like entities that contain free variables and, unlike real sentences, are therefore neither true nor false.
 
-Some short stories will clarify these points.
+Operator: An “operator” is any expression that, when joined with a sentence, forms a new sentence. So “it is possible” is an operator, since, when conjoined with “Smith is in France,” a new sentence is formed, namely “it is possible that Smith is in France.” And “George believes” is also an operator for the same reason.
 
-Story #1. Timmy, who is 10 years old, is in a classroom and he is looking at a figure on the blackboard. The teacher points to the figure and asks Timmy “what shape does that have?” Timmy correctly says “it’s a circle.” The teacher asks: “how do you know? Why is it a circle as opposed to oval?” Timmy says: “I just know. It’s just obvious that it’s a circle.”
+There are many kinds of operators; but two kinds are of special importance: modal operators and epistemic operators. See “predicates” and “quasi-quotation marks.”
 
-Story #2. Jones, who is a math major, is in a classroom and he is looking at a figure on the blackboard. The professor points to the figure and asks Jones “what shape does that have?” Jones says “it’s a circle.” The professor asks: “how do you know? Why is it a circle as opposed to oval?” Jones says: “because, if x and y are any two arbitrarily short segments of that shape’s periphery, x’s degree of curvature equals y’s.”
+“Other things being equal”: See “ceteris paribus.”
 
-Commentary: Obviously both Jones and Timmy know that the figure on the board is a circle. But Jones knows something that Timmy does not know. But what, exactly? A possible answer is this: “Timmy doesn’t
+Perception: See “sense-perception.”
 
-know why the figure is a circle, whereas Jones does have that knowledge.” But surely Timmy’s belief is based on the very fact about the figure’s shape that Jones has described. It seems to me that—in some way, at some level—Timmy is aware of the fact about that figure that Jones is describing. He doesn’t know it in the same way as Jones—but he still knows it. So it is wrong, or at least very misleading, to say that Timmy doesn’t know what it is about that figure that makes it a circle.
+Performative utterance: When, in the context of a marriage ceremony, the priest says “I now pronounce you man and wife,” the priest is not (so it would seem, and so we’ll momentarily assume) reporting an existing fact. (I’ll explain the raison d’être for the hedge in a moment.) He is not affirming the already existing truth that he is now in the process of forging a marital bond between the two individuals before him. In uttering those words, he is creating a fact, not reporting a fact.
 
-10.1 How intuitive and discursive knowledge differ
+A sentence-utterance functioning in this way is known as a “performative” utterance. Other examples of Performatives are utterances of “I christen this ship the Mel Gibson,” “I hereby challenge you to a duel,” and “I promise to pay you back with interest if you loan me the money.”
 
-Here’s what I think. Jones does, whereas Timmy does not, know on what grounds he himself is judging the figure to be a circle. Timmy and Jones both believe that the drawing is a circle, and (so we may assume) each believes it for the right reasons. But Jones knows, whereas Timmy does not know, what the considerations are that are moving him to make that judgment. The difference between Timmy and Jones is that Jones has a kind of self-knowledge that Timmy lacks.
+The concept of a performative was first clearly identified by J.L. Austin in his (1955) lectures at Harvard, which were published in 1976 under the title How to do things with Words. Austin’s points are anticipated, albeit obscurely, by Wittgenstein (1958).
 
-10.2 How intuitive and discursive knowledge differ (continued)
+Austin said, very plausibly, that performative utterances are neither true nor false. In saying “I now pronounce you man and wife,” the priest isn’t describing an existing fact, and his words are therefore neither true nor false—or so it would seem.
 
-Here’s another hypothesis (which, I think, is compatible with the one just given). Even though both Jones and Timmy know that the drawing is a circle, Jones knows this in two distinct ways, whereas Timmy knows it in only one way. Timmy has a strictly visual (or, in any case, sensory) knowledge of this fact, whereas Jones has what might be described as propositional knowledge of this same fact. Let us now develop this point.
+But in his (2004) book Philosophy in the 20th Century (Volume II), Scott Soames brilliantly shows that this is false. Consider the statement:
 
-First of all, a proposition is what is meant by a sentence—it is the information encoded in a sentence. The information provided by sentences has two striking features: first, it is very schematic; second, it is the kind of information that can be grasped only through an act of judgment, as opposed to perception. (These two facts are related.)
+(S) “Supposing for argument’s sake that I now pronounce you man and wife, it is incumbent on you to love and cherish each other.”
 
-Suppose you see a certain man, whom you know to be Smith, next to a certain telephone pole, and you report that fact by saying:
+(S) is synonymous with:
 
-(SP) “Smith is next to that telephone pole.”`
+(S*) Supposing it true that I now pronounce you man and wife, it follows that it’s true that it is incumbent on you to love and cherish each other.”
+
+S is meaningful; in fact, it’s correct (or at least could be, given certain reasonable assumptions about the individuals in question). Let O be the occurrence in S of “I now pronounce you man and wife.” If O cannot be meaningfully supposed true, S is meaningless, and therefore neither true nor false. Bearing this in mind, let O* be some occurrence of “I now pronounce you man and wife” that is occurring on its own. O and O* obviously have the same meaning. Since O is capable of being meaningfully supposed true, the same is true of O*, and Austin is therefore wrong to say otherwise.
+
+An argument similar to the one just given shows that a celebrated contention of Wittgenstein’s is false. Wittgenstein (1958) said that, when one says “I am sad”—when, in general, one makes any statements about one’s state of mind—one isn’t really saying anything. Saying “I am sad,” Wittgenstein says, is no more a bona
+
+fide speech act than is grimacing or moping about. In saying this, Wittgenstein was trying to undermine the view that sentences report facts; he was trying to vindicate his provocative—but, when scrutinized, quite hollow—contention that “words are deeds.” (This contention is one to which Austin gave some substance in his theory of performative utterances.)
+
+We can use an analogue of Soames’ argument to refute this contention of Wittgenstein’s. If, as Wittgenstein alleges, a stand-alone occurrence of “I am sad” is neither true nor false, as it’s merely a glorified frown, then it’s counterpart in an utterance of
+
+(S#) “if it’s supposed true that I am sad, then I am in a mood that is, in at least some respects, less than optimal”`
     },
     {
       id: "section-11",
       title: "Section 11",
-      content: `Compare what you actually see to SP. You don’t just see Smith. You see an individual with very specific characteristics (a specific shape, a specific posture or series of specific postures, wearing specific clothes, having hair of a specific color, and so on). And you don’t just see a telephone pole. You see an object having a specific shape, in a specific location, with a specific color (and with specific discolorations on it), with wires of a certain kind attached to certain parts of it, and so on. Thus, the sentence provides a very schematic and abstract representation of the information provided to you by your visual perception. So, from one viewpoint, the sentence under-represents the content of your visual perception.
+      content: `is equally meaningless, an immediate corollary being that any utterance of S# is meaningless. But such an utterance is quite meaningful; in fact, such utterances are correct.
 
-But, from another viewpoint, the sentence over-represents the content of your perception. Given only what you see—given only what your eyes are telling you—it could be that you are seeing somebody other than Smith; it could be that you are seeing somebody who looks just like him but isn’t him—or even that you aren’t seeing a person at all and are in fact seeing a robot. When you characterize that thing as “Smith,” you are making a judgment as to who and what that thing is; you are making a judgment as to the biological species and as to the specific identity of that individual. Though partially based on what your eyes are now telling you, that judgment incorporates information that is not derived from that specific perception—information that is derived from past meetings with various individuals and from inferences drawn therefrom.
+Also, if you say “I am sad,” you are obviously reporting a fact. That’s why your utterance could be false—you could be lying after all. Thus, utterances of “I am sad,” and first-person reports generally, can be meaningful, and usually are, contrary to what Wittgenstein is alleging.
 
-And given only what your eyes are telling you, you don’t know that you are seeing a telephone pole. A telephone pole is something that serves a specific function within a complicated network of social and physical relations. When you are staring at the telephone pole, you cannot literally see it performing these functions. Thus, implicit in your characterization of that thing as a “telephone” pole is a judgment as to its social function. And, though partially derived from your sense-perception, the grounds for that judgment have roots in
+Personal stratum of cognition: The totality of mental events within one’s own mind that could in principle fall within the scope of introspective awareness. Mental events in your mind mediate between sensory input and cognitive output. You could not become introspectively aware of these. Nor are you aware of the cognitive events in your own mind that mediate language-learning and comprehension. So far as you can become aware of them, it is in the way that you can be aware of sub-atomic particles, and not in the direct, introspective way in which you are aware of your own sensations. No amount of psychoanalytic intervention could make you introspectively aware of them, and they are therefore “deeply” unconscious, to use Chomsky’s term. But, given psychoanalytic intervention, you could become introspectively aware of the unconscious events and conditions posited by Freud. Thus, the Freudian unconscious falls within the scope of the personal stratum of cognition, as does everything that, without such intervention, is accessible to introspection. The cognitive processes mediating language-comprehension, perception, etc., are not done by you, even though they happen in your mind. There is thus a sense in which they are impersonal (or subpersonal). They constitute a framework underlying the events constitutive of the personal stratum of cognition and, for that reason, are accessible to it.
 
-past experiences of yours and also in inferences drawn therefrom. So, from that viewpoint, SP over-represents what your eyes are telling you on this occasion.
+So far as I know, Chomsky (1959) deserves credit for being the first to delineate the concept of subpersonal thought, and also for being the first to put the concept of subpersonal mentation to scientific use. In doing the former, he opened up new vistas, not just in psychology, but in epistemology and philosophy generally. There are allusions to the subpersonal in Chapter VII of Freuds (1901) work The Interpretation of Dreams. The main contention of Kant’s (1789) work, The Critique of Pure Reason, presupposes its existence. Perception and thought, Kant contends, result from a convergence of (i) disturbances of our sensory surfaces and (ii) concepts that are hardwired into us and constitute our innate cognitive endowment. Kant makes it very clear that it is not until after these concepts have processed these disturbances that there occurs any mental activity that could be attributed to a person. So Kant clearly believes that personal mental activity presupposes the existence of pre-personal—or, as we might also put it, subpersonal—mental activity. Chomsky often cites Kant as one of his forbears.
 
-Similar points hold with respect to the differences between Timmy and Jones. Jones isn’t simply seeing a certain object’s shape; he isn’t simply uploading perceptual information. He is making a judgment about that information. (So Jones is generating “meta-information.”) By contrast, Timmy is just uploading the information.
+Perspicuous/perspicuity: A sentence is “perspicuous” if it is clear in the sense that its inferential structure (what it entails and what entails it) can be read off of its grammatical structure. A perspicuous, set-theoretic translation of “2 + 2 = 4” would be totally unclear to most people, even though “2 + 2 = 4” is very clear (in the psychological sense). That’s why “clear” and “perspicuous” aren’t interchangeable. Perspicuity is a logical property; clarity is a psychological property. Perspicuity is to some extent a contextual notion. Depending on what one’s background assumptions are, one sentence may or may not be more perspicuous than some other synonymous sentence. But, other things being equal, the more syntactic structure a sentence has, the more perspicuous it is. The reasons for this are given in Chapter 18, Section 4.1.)
 
-A related point is that, although both Timmy and Jones know that the drawing is a shape, Jones knows this fact in more ways than Timmy. This can be understood in terms of our earlier point that knowledge is descriptive. Here the fact known is that the drawing is a circle. Timmy knows one description of that fact—he knows a visual or graphic description of that fact. But Jones knows both this graphic description and a conceptual or propositional representation of it.
+Possible: A proposition is possible if there is some coherently conceivable circumstance where it is true. Example of such a proposition: Mary owns a BMW. See “contingent,” “necessary,” and “proposition.”
 
-We thus seem to have two answers to the question “what does Jones know that Timmy doesn’t?” First, Jones has a certain kind of self-knowledge that Timmy lacks: Jones does, whereas Timmy does not, know what the considerations are that led him to believe (rightly) that the drawing is a circle. Second, Jones knows the fact in question under two different descriptions (one pictorial, the other conceptual), whereas Timmy knows it only under one description.
+Predicate: In the sentence, “Smith is tall,” the predicate is “tall.” A “predicate” is generally said to be an expression that refers to a property. But this isn’t a good definition. The expression “the property of being tall” is not a predicate; it’s actually a singular term. But “tall” is a predicate. So is “smart.”
 
-10.3 The paradox of analysis
+In general, a predicate is an expression that, when joined in a grammatically acceptable manner with a singular term, yields a sentence that attributes a property to the individual referred to by that term. “Smart” is a predicate because, when joined (in a grammatically acceptable way) with “Sally,” the result is a sentence that attributes smartness to Sally, viz. “Sally is smart.”
 
-These points may give us some insight into an old philosophical dispute. Consider the statement:
+Predicates may be identified with open-sentences. See “intensions vs. extensions” and “open-sentences.”
 
-(CR) x is a circle if and only if x is a two-dimensional figure of uniform curvature.
+Primitive expression: Synonymous with “semantically simple expression.” A primitive expression is one that doesn’t consist of other expressions. Examples of such expressions are “red” or “sweet.”
 
-Obviously CR is informative. It isn’t like the statement:
+Occurrences of primitive expressions are not as easy to identify as one might think. Let T be an utterance of “snow is white.” One would think that, in T, the occurrence of “snow” is semantically simple.
 
-(CC) x is a circle if, and only if x is a circle.
+Chomsky would say that it contains a phonetically unrealized case-marker. Chomsky’s reasons for taking this view are extremely compelling. See Chomsky (1965, 1998).
 
-CR is an example of a conceptual analysis. A conceptual analysis is a statement that lays bare the structure of a concept.
+Probability: This word is “ambiguous.” It has (at least) two meanings. First, there is the statistical meaning of “probability.” If there are 10 balls in the urn, only one of which is white, the statement “x is a white ball in the urn” has a statistical probability of 1/10.
 
-According to G.E. Moore, it is paradoxical to suppose that conceptual analyses can be informative. There is, he says, a “paradox of analysis.” Moore’s reasoning seems to be this. The sentence “water is H2O” expresses an analysis of water. In that sentence, the words flanking the “is” refer to the same substance. If they didn’t, that sentence wouldn’t express a correct analysis. For the same reason, the expressions flanking the “iff” in a sentence express a conceptual analysis must refer to the same concept. But if they did, then CR would be trivial, like CC, and thus fail to be an analysis.
+Then there is explanatory probability. P makes Q probable in the explanatory sense if, given what it is that is already believed, there are more causal anomalies if P is true and Q is false than there are if, other things being equal, P is true and Q is true.
 
-This is not good reasoning. True—“water is H2O” expresses a “chemical analysis”; and, in it, the two words flanking the “is” co-refer. True—CR expresses a “conceptual analysis.” But it doesn’t follow that, in it, the expressions flanking the “iff” must co-refer. Moore’s reasoning is comparable to that of somebody who thinks that, since so and so isn’t interested in having “legal” (law-related) discussions, so and so has no wish to have “legal” (law-permitted) discussions.
+It is argued in Chapter 11 that explanatory probability cannot be reduced to, or understood in terms of, statistical probability.
 
-In any case, Moore’s paradox is easily enough dissolved. The truth that one grasps in virtue of knowing that:
+Property: A property is a characteristic. Other words for “property” are “attribute” and “feature.” This is the same as saying that a property is anything of which there can be instances. Put another way, a property is anything that can be had—“had” in the sense in which one has a characteristic, not in the sense in which one has a car. So the “had” in question is that of attribution, not of possession. A property is anything that can be meaningfully attributed to something.
 
-(i) x is a circle
+Commentary: some exotic properties: Consider the number two. There are instances of this property. Any pair of objects is such an instance. The number two can thus be thought of as a property had by all pairs of objects and by nothing else.
 
-is different from the truth that one grasps in virtue of knowing that:
+Anything of which there are instances is a property. (But there are some properties of which there are no instances; e.g., the property of being a perfectly moral human. But that property is composed entirely of things of which there are instances. So it’s possible—though I haven’t personally verified it—that every property either has instances or is composed of properties that have instances. Question: are there properties that counterexample this conjecture?)
 
-(ii) x is a two-dimensional figure of uniform curvature.
-
-Both of those truths describe the same fact—the fact that a certain object has a certain shape. But a given fact can obviously be described in different, but equally correct ways. The fact that x is a triangle can be described by saying that x is the area bounded by three straight edges, any two of which intersect, but not all of three of which do so. And that same fact can be described by saying that x is a three-sided, straight-edged, closed, planar figure. And:
-
-(iii) x is a triangle iff x is the area bounded by three straight edges, any two of which intersect, but not all of three of which do so iff x is a three-sided, straight-edged, closed, planar figure
-
-is just another way of saying that there are three different ways of describing x’s shape.
-
-11.0 Justification vs. discovery
-
-The question:
-
-(1) What events in Newton’s mind led to his coming up with his theory of gravitation?
-
-must be distinguished from the question:
-
-(2) What merit does that theory have?
-
-One can know the answer to the one question without knowing the answer to the other. To know why Newton had such and such beliefs, I don’t need to know whether those beliefs are correct or otherwise meritorious, and to know whether those beliefs are correct or otherwise meritorious, I don’t need to know why Newton had them.
-
-Given a belief, the question “is it correct?” is to be distinguished from the question “how was it arrived at?” and knowing the answer to the one question doesn’t necessarily involve knowing the answer to the other.
-
-“Justification isn’t discovery.” Philosophers of science often say this. In so doing, they’re affirming the points just made.
-
-11.1 The connection between justification and discovery
-
-Granting that an idea’s pedigree is to be distinguished from its merits, it’s misleading to say that justification isn’t discovery. To discover something is to come to know it. Knowing something involves having a justified belief in it. The justification for that belief will be encoded in the thoughts that led to that belief. No justification, no knowledge. No knowledge, no discovery. Thus, justification is discovery—or at least a good part of it.
-
-We must distinguish discovering something from merely coming to believe it. One cannot discover something without coming to believe it, but one can come to believe something without discovering it. Coming to believe something doesn’t necessarily involve being justified in believing it or, therefore, in knowing it or, therefore, in discovering it.`
+The numeral “2”—that is, the sign for the number two—is also a universal. But it’s distinct from the number two itself. The numeral “2” is, for reasons that we discussed a little while ago, a property of certain ink marks and bursts of sounds. (Those ink marks, etc., are tokens of that numeral.) But the number two is a property of pairs of objects. “2” is no more identical with the number two than the name “John-Michael” is identical with the person John-Michael.`
     },
     {
       id: "section-12",
       title: "Section 12",
-      content: `But to the extent that a person’s thought-processes are expressions of intellectual ability, and not of prejudice or some other discovery-thwarting factor, that person’s beliefs are likely to be justified and, consequently, that person won’t come to believe something without being justified in doing so. Given that the conjectures that led to great scientific and intellectual advances are obviously reflections of intellectual ability, as opposed to blind luck, it follows that oftentimes the justification for such a conjecture is to be found in its psychological antecedents. It follows that justification is inherent, not just in scientific discovery, but also in scientific proto-discovery. In other words, it’s inherent not only in the processes that lead to advances, but in the processes that lead to the conjectures that lead to such advances.
+      content: `Works of music are properties. Instances of those properties are what we refer to as “performances.” Consider the first movement of Beethoven’s “Moonlight Sonata.” I played it a few minutes ago. But that work of music didn’t cease to exist when I stopped performing it. Of course, it’s likely that other people are performing it. But it wouldn’t cease to exist if, for a 10-minute period, nobody were to perform it. The “Moonlight
 
-Great ideas often consist of many intricately interconnected subsidiary ideas. The odds of accidentally stumbling upon those ideas, as opposed to arriving at them on the basis of knowledge and insight, are exceedingly slim. Unless Newton and Keynes were just lucky, which is unlikely, the thoughts they had along the way to making their discoveries were driven by an understanding of how the evidence at their disposal ought to be interpreted. Those thoughts were therefore to the effect that, since such and such evidence justifies thus and such contentions, thus and such contentions ought to be accepted; therefore, thus and such contentions are true. So, setting aside cases where the discoverer was simply lucky, the psychology and the logic of discovery mirror each other.
+Sonata” isn’t identical with any particular stream of sound. Therefore, it isn’t identical with any stream of sound at all. The “Moonlight Sonata” is a property of certain streams of sound—of streams of sound that have certain melodic and harmonic properties. When somebody plays that Sonata on the piano, that person is producing a stream of sound that has the right properties and is therefore an instance—or, as we would usually say, a performance—of that sonata. (Other works of art, e.g., paintings, appear to be concrete objects. The Mona Lisa is a concrete object; it could be destroyed. Works of visual art seem, in general, to be spatiotemporal and thus to be property-instances, as opposed to properties. Whether works of literature are properties or property-instances is a delicate question that will be set aside.)
 
-Pascal said “it is through intuition that we discover; it is through logic that we prove.” This is wrong. It is through logic that we discover and it is through logic that we prove. For there is no discovery without justification. An unjustified intuition isn’t a discovery at all. And if an unjustified intuitions happens to be right, it’s a matter of luck. While some non-trivial theoretical innovations may be made through luck, most of them are not. (I doubt that any of them are.) And a correct belief arrived at through intuition, as opposed to luck, is ipso facto justified. Proof is the identification of the logic embodied in discovery.
+Propositions: The things that are meant by true or false utterances or inscriptions.
 
-11.2 Discovery vs. prediscovery
+Commentary: Propositions aren’t sentences; propositions are sentence-meanings, not sentences per se.
 
-“For all we know,” many a philosopher of science says, “it was Newton’s being hit on the head by an apple that led him to posit the inverse-square law. So we can’t expect to find much of relevance to the justification of a conjecture in the processes that led to it. While it may be of interest to psychoanalysts, the psychological back story is no concern of those interested in the logical structure of science.”
+Propositions are not spatiotemporal. The proposition snow is white does not have a location in space or time, even though particular instances of white snow obviously do have such a location.
 
-Not everybody who is hit on the head becomes an innovator in physics. So far as a blow to the head had anything to do with Newton’s discoveries, it was only by way of its triggering an intricate train of thought. We must distinguish the instigators of a thought process from the thought process itself. Being hit on the head was no part of Newton’s discovery process. It was, at most, a part of his discovery pre-process. The blow, supposing that it happened, merely activated the relevant processes and therefore wasn’t constitutive of them.
+Propositions are not psychological entities; they are mind-independent entities.
 
-11.3 The roots of the problem
+Believing a proposition is something mental; but the thing believed is not. More generally, grasping a proposition is something mental; but the thing grasped is not.
 
-The connection between discovery and justification is easy to overlook if one doesn’t bear in mind the following three points:
+Let’s suppose that:
 
-(1) Having a justification for a belief doesn’t always involved knowing what that justification is.
+(1) “Smith believes that the inventor of bifocals is 6-feet tall’
 
-(2) Knowing that justification doesn’t always involve being able to say what it is. (One can’t always articulate what one knows.)
+is true.
 
-(3) Being able to articulate that justification is different from actually doing so and, therefore, from transmitting that justification to others.
+What is the object of Smith’s belief? What is the thing believed in—the thing that, in having that belief, he believes to be true?
 
-11.3.1 (1) explained
+It’s tempting to say that it’s something mental—that it’s some mental event or psychological condition. But this is wrong. Smith’s having that belief is indeed a psychological condition. But the thing believed is not. The believing is mental; the believed is not. In other words, the thing that, by virtue of having that belief, Smith regards as true isn’t a mental or psychological event or condition (or whatnot) at all. Here’s why.
 
-There is often a delay between having a justification for a belief and knowing what that justification is. My intuition tells me that so and so is ill-intentioned, even though, on the surface, he is behaving amicably; that a given sentence is grammatical, even though my grammar book classifies it as ungrammatical; that a given animal is about to attack, even though it isn’t giving off any of the obvious signs.
+Whatever it is, that thing is something that others grasp. (And, what follows, it is also something people besides Smith could grasp, even if they don’t.) Those who agree with Smith (about the height of the inventor of bifocals) believe it true; those who disagree believe it false. But they all grasp that thing.
 
-We trust our intuitions, and our confidence in them is usually vindicated. (Speaking personally, I always regret second-guessing my intuitions.) But when we have them, we don’t know why they are to be trusted. If we did, they wouldn’t be intuitions, since an intuition is, by definition, a belief whose justification, if it exists, is unknown to the person having the belief.
+Supposing that any given one of those people were to perish, and that all his or her mental contents were therefore to vanish, these other people could (and probably would) continue to grasp that thing; they could continue to believe it true or false or probable or whatnot. If Smith and I both believe that the inventor of bifocals is 6-feet tall, Smith’s dying won’t prevent me from continuing to believe it or, therefore, from continuing to be able to believe it. Smith’s death, though tragic, is irrelevant.
 
-Some have said that, for this very reason, intuitions are never knowledge. “If one has grounds for believing something,” it is said, “one knows what those grounds are.”
+By the same logic, appropriately generalized, given any two people who believe or otherwise grasp any proposition, the existence of the one person’s mind and mental states is independent of the other person’s believing (or otherwise grasping) that proposition. Any one person’s mental states and events can cease to exist without in any way jeopardizing anyone’s ability to believe or disbelieve that the inventor of bifocals is 6-feet tall.
 
-This reasoning couldn’t possibly be more off the mark. It is only to the extent that one hasn’t fully internalized the relevant principles that one’s thought fails to be intuitive. It is only pedants and neophytes who rely on discursive thought. Good pianists don’t have to think before they hit every note. Bad pianists do. Good pianists, unlike their bad counterparts, have internalized the relevant rules and, for that reason, don’t need crutch of conscious, discursive mentation. Relying no consciously executed operations to apply rules is like relying on an instruction manual.
+Thus, the thing that Smith believes—the object of his belief—is something that continues to exist even if any given person’s mental events and conditions cease to exist. Therefore, that thing isn’t identical with anyone’s mental states or, needless to say, with anyone’s mind in its entirety. Nor is it identical with any thing’s mental states. Supposing that non-humans—animals orMartians or whatever—have beliefs concerning the height of the inventor of bifocals, everything we just said holds of those beliefs. Since that thing isn’t identical with the mind or mental states of any entity, it can’t be identical with any mental entity. To deny this would be to affirm the absurdity that there is a mental thing which isn’t any particular mental thing.
 
-Discursive thought is remedial thought, and thought is non-remedial only insofar as it’s intuitive. It doesn’t follow that all non-discursive is good. But it does follow that not all intuitive thought is bad. Given that knowledge is intuitive only in so far as its possessor doesn’t know the justification for it, it follows that one can be justified in having a certain belief without knowing what that justification is.
+What, more exactly, is the nature of this thing? What, in general, are propositions? (In other words, what is the nature of the things that are the objects of belief and disbelief? We don’t have to worry about that right now; it’s irrelevant to what we’re about to say. But it is thoroughly answered in Chapter 3.)
 
-Nonetheless, philosophers of science tend to hold that one has a justification only when one states, or at least can readily state, one’s justification. For this reason, they’re forced to say intuitions are never justified. Given that scientific breakthroughs result largely from intuitive thought and often themselves take the form of intuitions, philosophers of science have no choice but to see the generation of discoveries as having no connection, or only a fortuitous connection, to the eventual justification of them.
+Additional commentary: Propositions have the distinctive and crucially important property of being non-derivatively true or false. What does this mean? Propositions are obviously true or false. (It’s true that Finland is in Europe; it’s false that it’s an island in the Pacific Ocean.)
 
-11.3.2 (2) explained
+To be sure, things other than propositions are true or false (e.g., sentences and beliefs). The sentence “Finland is in Europe” is true. But that sentence is true only by virtue of its association with the corresponding proposition. That sentence is true only because it expresses a true proposition. So it’s really the proposition that deserves to be described, without qualification, as “true”; and when we say of the sentence that it’s “true,” we’re using the word “true” to pick out a related, but distinct, property; we’re using it to pick out the property of encoding something that’s true.
 
-One can know one’s reason for having a given belief without being able to state them. A skillful interrogator may know why he believes that the suspect his lying but not able to say why he thinks this. His judgments are made on the basis of subtle cues that he might have a hard time articulating. Articulating one’s knowledge may involve translating it from one medium into another. This is the case with the interrogator. His judgments are responses to visual information. Articulating those judgments would involve translating that information into a non-visual medium.
+And these, it must be stressed, are very different properties. It’s one thing to have the property of being true. (The proposition Finland is in Europe has that property. It’s quite another to have the property of encoding something true.) The sentence “Finland is in Europe” has that property. But the corresponding proposition does not have it, since propositions, unlike sentences, don’t encode anything.
 
-Imagine the following. Max believes that metal usually expands when heated, and this belief of his is thoroughly justified. (He’s done numerous experiments, absorbed copious amounts of theory, and so on.) But for some reason Max refuses to state his reasons for having that belief. Max’s situation is very different from the interrogator’s. Unlike the interrogator, Max knows what the justification for his belief is. In any case, even though Max’s belief is thoroughly justified, it could be said that Max has “failed to justify” it. Thus, the expression “unjustified belief” is ambiguous. On the one hand, it can refer to beliefs that aren’t justified. On the other, it can refer to beliefs the justifications of for which, if they exist, haven’t been stated.
+What we just said about sentences is true of beliefs. My belief that Finland’s in Europe is “true.” But it’s true only because of its association with a true proposition. In other words, it’s “true” in the sense that it has for its content something that is true. Put another way, the thing which that belief is a belief in is true, and the belief is “true” only in the second-class sense that it has this association with this other thing—this other being something that, unlike the sentence, is true in a first-class, non-derivative sense.
 
-11.3.3 (3) explained`
+Propositions are thus “non-derivatively true,” whereas beliefs and sentences are “derivatively true.” For this reason, propositions are sometimes defined as “non-derivative bearers of truth and falsity.”
+
+We thus have three different definitions of “proposition”: (i) thing meant by a sentence; (ii) thing towards which one can have an attitude (e.g., belief, disbelief, fear, hope); (iii) non-derivative bearer of truth or falsity. While no one of these definitions is 100% accurate each is accurate to a high degree of approximation; and while no two of them are precisely equivalent (i.e., while no two of them pick out precisely the same class of entities), any two of them are almost equivalent (i.e., the classes picked out by any two of them overlap to a very high degree).
+
+Propositional attitudes: Propositions are the things we affirm. They are also the things towards which belief, doubt, fear, and all other attitudes are directed. One can’t just believe; one must believe that snow is white or that grass is green. One can’t just fear; one must fear that Mary will come home before tomorrow, or some such.`
     },
     {
       id: "section-13",
       title: "Section 13",
-      content: `Even though a given scientist has cogent reasons for accepting a given hypothesis, and makes every effort to communicate them to others, it doesn’t follow that others know what those reasons are. Others may not understand what that scientist is saying—maybe his theories are too advanced for them. Maybe they do understand what he’s saying but haven’t yet a chance to authenticate his results. Until they have good reason to accept the scientist’s testimony, his justification for accepting the theory in question isn’t yet theirs.
+      content: `We’ll see in a moment that there are things other than propositions that we believe, doubt, etc. But, though it’s therefore not entirely accurate to say that propositions are the things we believe, doubt, etc., it’s a good point of departure; and, for the time being, we’ll assume it’s truth.
 
-When epistemologists say that a belief is justified, they mean that the person who has it is justified in having it. When philosophers of science say that a belief is justified, they mean either what epistemologists mean or, what is more likely, they mean that people in general are justified in having it.
+In believing that Sally will come home tomorrow, one has a certain propositional attitude. In fearing it, one has a different propositional attitude. The proposition is the same, but the attitude has changed. In wondering whether Sally will come home, one has yet another attitude towards that same proposition. Belief, doubt, wonder, etc., are thus “propositional attitudes.”
 
-There was a time when many people believed that smoking causes lung cancer, but when only a few researchers actually knew it, since those researchers alone knew the relevant clinical data. During that time, it would have been correct to describe “the widespread belief that smoking causes cancer” as unjustified.
+Knowing what is going on in somebody’s mind consists largely, though by no means entirely, in knowing what that person’s propositional attitudes are. And to know this, one must know which propositions are the objects of that person’s mentation; and one must also know, for any given one of those propositions, which attitude that person has towards it. To know what is going in Larry’s mind, it isn’t enough to know that the object of his thoughts is the proposition Sally will come tomorrow; one must also know what sort of attitude he has towards that proposition. Does he believe it? Hope that it’s true? Fear that it’s true? And one must have comparable knowledge of every other proposition that is the object of Larry’s thought. If one doesn’t have such knowledge, one is ignorant of an extremely important dimension of Larry’s existence; and if one does have it, one knows much about Larry—but not everything.
 
-In general, there are many cases where the belief in such and such is unjustified and therefore isn’t knowledge, even though specific scientists had already discovered such and such and, therefore, knew it and, therefore, were justified in believing it. It thus happens that such and such is discovered before the belief in it is 
+Why not everything? Because not everything mental is a propositional attitude. Nothing that isn’t content-bearing is a propositional attitude. (To say of something mental that it’s “content-bearing” is to say that it bears some kind of message. So my current visual perception is content-bearing, since it tells me that there’s a computer screen in front of me. My headache isn’t content-bearing, since it doesn’t bear any message;
 
-justified. It’s obvious why this might lead one to hold that discovering might precede justification and thus have nothing to do with it, and this is exactly what philosophers of science were led to hold. But it’s the wrong conclusion to draw. No one person can discover something without knowing it or, therefore, be justified in believing it. The scientists who discovered that smoking causes cancer were justified in believing it. Their non-scientific contemporaries were not justified in believing it—but they didn’t know it either. And when in due course they did know it, it was only because they were justified in believing it. Nowhere in all this do justification and discovery pull apart.`
+it’s merely felt.) And many mental entities that are content-bearing aren’t propositional attitudes, the reason being that not all contents are propositions. See “propositions.”
+
+Qua: Synonym of “in virtue of.” Larry eats a fish. He’s allergic to all food-products that contain protein X. This particular fish (though not others) contains X. So Larry falls ill. Jerry eats a fish; he isn’t allergic to fish, but the fish he eats is rotten. So he falls ill. What made Larry sick wasn’t his eating a fish; it was his eating something that had X in it. That thing happened to be a fish, but that wasn’t what was operative. Thus, it wasn’t in virtue of his eating a fish, but in virtue of his eating something containing X, that Larry became sick. Put another way, it was his eating a fish qua thing that contained X, not a fish qua fish, that made Larry sick. Similarly, it was Jerry’s eating a fish qua rotten thing, not a fish qua fish, that made him sick.
+
+Qualitatively identical: x and y are qualitatively identical if they resemble each other to a maximally high degree but may nonetheless be distinct individuals. So if you have an identical twin—a twin who looks, thinks, talks, acts (and so on) just like you—then you are qualitatively identical with that person. But you are not numerically identical with that person, since you are not literally the very same individual as that other person.
+
+Quantified generalization: Any sentence or proposition that says of some property how many instances it has. Thus, nothing snores is a quantified generalization since it says of the property of being a snorer that it has no instances. For the same reason mutatis mutandis, each of the following is a quantified generalization: everything snores, something snores, three things snore, and most things snore. See “quantifier.”
+
+Quantifier: An expression that, when coupled with a predicate yields a sentence saying how many things of a given kind have that property. A predicate may roughly be said to be an expression denoting a property (e.g., “snore,” “is tall”). (Why only roughly? See below.) “All people” is a quantifier, since, when coupled with “snore,” which denotes the property of snoring, yields “all people snore,” which says how many things of a certain kind have the property of snoring. “No fish” is a quantifier since, given the expression snore, yields the sentence “no fish read Shakespeare,” which says how many things of a given kind have the property of reading Shakespeare.
+
+In logic and the philosophy of language, one often uses artificial analogues of expressions like “all,” “some,” “none,” etc. In logic, the sentence “all people snore” is represented as “for any x, if x is a person, then x snores.” And “some people snore” becomes “for some x, x is a person and x snores.” The reason why artificial quantifiers (e.g., “for any x,” “for some x”) are used in lieu of their natural-language counterparts (“all,” “some”) is that, for the reasons discussed in the previous chapter, the logical form of quantified statements is concealed unless these replacements are made. For example, “no person snores” has the same grammatical form as “John snores,” which misleadingly suggests that, like the latter, the former attributes the property of snoring to some entity. But “nothing snores” does not do that; that’s the very opposite of what it does. What “no person snores” says is this: “for any x, if x is a person, then x does not snore.” The latter sentence clearly doesn’t attribute the property of snoring to anyone or anything, and is, in this respect, more perspicuous than its natural language counterpart.
+
+The reason it’s only roughly correct to say that “predicates” denote properties is that “the property of snoring” and “the property of being tall” clearly pick out properties—but they aren’t predicates. See “predicate.”
+
+Commentary: All quantifiers are considered to be connectives. Thus “for all x,” “for no x,” etc. are connectives. Here is a very rough explanation of the rationale for this practice. Consider the sentence “all people snore.” This can be thought of as saying that each possible sentence of the form “x snores,” where x is some person, is true. So it can be thought of as saying that “John snores,” “Sally snores,” are all true. Thus, “for all x,” can be thought of as an expression that, when given “Sally snores,” “John snores,” etc., as inputs, yields another sentence, viz. “it is true that John snores, Sally snores [etc.].” I must point out that this explanation is very approximate. But the technicalities that would have to be gone through to make it completely accurate are not, at this stage, very important.
+
+Given that all quantifiers are connectives, it follows that all quantified generalizations are considered to be molecular propositions. See “quantified generalization.”
+
+Quasi-quotation marks: In logic and the philosophy of language we often wish to talk about whole classes of sentences having a given form. We might wish to say, for example, that all sentences of the same form as “grass is green or it is not the case that grass is green” are true, that all sentences of the same form as “grass is green and it is not the case that grass is green” are false, that all things have the property of being self-identical, that no thing has the property of a being a square circle.
+
+But it’s hard to do this without producing a nonsense-statement. Consider the following statement:
+
+(1) For any proposition P, the expression “P or not-P” is true.`
+    },
+    {
+      id: "section-14",
+      title: "Section 14",
+      content: `(1) seems okay at first. But it isn’t. It’s false. This is because “P or not-P” isn’t a sentence. If, out of the blue, I say to you “x is larger than four,” I haven’t said anything, since “x” is a variable, not a numeral. (If I don’t say it out of the blue, and it’s understood that “x” has a certain referent, then it may be true.) Similarly, so “P or not-P” is no meaningful statement can contain a free variable. If I say to you, “P or not-P,” I haven’t said anything, the reason being that “P” is a variable. “P or not-P” isn’t true or false, and it’s no more capable of being true or false than an out-of-the-blue utterance of “x is larger four.” Given that “P or not-P” is never true, it follows that (1) is false. After all, (1) says that “P or not-P” is always true—when, in fact, it’s never true (or false).
+
+But what (1) is meant to express, even though it fails to do so, is that, given the expression “P or not-P,” the result of replacing both occurrences of “P” with a true or false sentence is itself a truth. (For example, if we replace those occurrences with “snow is white,” the result is “either snow is white or it is not the case that snow is white,” which is true.)
+
+The sentence:
+
+(2) For any proposition P, the expression ‹P or not-P› is true
+
+is an abbreviation for
+
+(2) Given the expression “P or not-P,” the result of replacing both occurrences of “P” with a true or false sentences is itself a truth.
+
+(1) is often abbreviated into:
+
+(3) For any P, ‹P or not-P› is true,
+
+which, in its turn, is often abbreviated into:
+
+(4) P or not-P.
+
+The strange rectangular expressions in (3) are known as “quasi-quotation marks.” Putting quasi-quotation marks around an expression results in an expression that refers to everything in the original expression besides the variables. So ‹if x is larger than y and y is larger than z, then x is larger than z› is an expression that refers to everything in the expression in between the quasi-quotation marks besides the occurrences of “x,” “y,” and “z.” Quasi-quotation marks are the invention of Willard van Orman Quine (1941).
+
+Quasi-quotation marks are extremely useful. Without them, or some other comparable device, we couldn’t express the truth expressed by the sentence:
+
+(4) For all values of x, y, and z, the sentence ‹if x is larger than y and y is larger than z, then x is larger than z› is true.
+
+Quasi-quotes, though seldom overtly present in discourse, are very often implicitly so. I’ve shown elsewhere that, without them, it isn’t possible to make what is meant by expressions that have “discourse-internal referents,”—for example, the occurrences of “that person” in the sentence: “if a person is mean to everyone, that person will have no friends and that person will therefore be unhappy.”
+
+Some more illustrations: The sentence:
+
+(5) For any individual x, the expression “x is identical with x” is true,
+
+is false. This is because “x is identical with x” is no more true or false than an out-of-the-blue utterance of “x is even.” What is true is the statement that:
+
+(6) A true sentence results if the occurrences of “x” in “x is identical with x” are replaced with an expression, the same one in both cases, of an expression that picks out some object.
+
+The standard way of abbreviating (5) is:
+
+(7) For any x, ‹x is identical with› is true.
+
+Quasi-quotes will occur frequently in the chapters on the philosophy of language. It’s not always easy to know when they occur; and I often lapse, using quotation marks instead of them, or just omitting them. When I do this, mentally insert them—otherwise what I’m saying will be false. (I appreciate it.) See “quotation marks.”
+
+Quotation marks: The word “snow” has four letters. But snow doesn’t have four letters. So the sentence “snow has four letters” is false. Snow is white, crystalline substance, which consists, not of letter, but of H2O molecules. In the philosophy of language, we often wish to refer to expressions themselves—we often wish to talk, not about snow (the substance), but “snow” (the word that substance).We do this by putting quotation marks around the expression to which we refer. So “snow” refers to the word that refers to the substance. See “quasi-quotation marks.”
+
+Rationalism: The doctrine that not all knowledge is derived from sense-perception, the reason being that some knowledge is acquired through the analysis of concepts. Rationalists typically hold that knowledge is a prerequisite for our acquiring sensory information and also for our making any inferences from it. Since such knowledge couldn’t possibly be observation based, it must have some other basis, this other basis being “pure reason.” Rationalists hold that knowledge of logical norms is non-perceptual, their argument being that sense-perception apprises us of what is, not of what ought to be (even in a narrowly logical sense). See “empiricism.”
+
+Reductio ad absurdum: An argument that proves its point by showing that the negation of that point, if assumed true, leads to a contradiction (a statement of the form Q and not-Q). Suppose that P is true, that you know this, and wish to prove it to a friend of yours who doubts it. One way of doing so is to assume the negation of P and then show that has a self-contradictory result. Your position is that there are no even primes greater than two. The negation of your position is that there are even primes greater than two. You apprise your friend of your viewpoint. He disagrees. You respond by saying: “Let’s suppose you’re right. In that case, there is some number n that is greater than two and is even and is prime. Being prime, n is divisible only by itself and one. Being greater than two, n ≠ 2. And being even, n is divisible by two. Thus, n is divisible by itself and one and by two. Therefore it isn’t divisible only by itself and one. So n both is, and is not, divisible only by itself and one. You’ve reduced your friend’s position to absurdity.
+
+Refer: The word “refer” is ambiguous. It may refer to a property of actions or to a property of expressions. (In the present work, it is almost always used to denote a property of expressions.)
+
+In an utterance of the sentence “when I was discussing the difference between real virtue and feigned virtue, I was referring to your father,” the occurrence of the word “referring” picks out a characteristic of a certain speech act. Given some object O, a given act A that is performed by so and so is a case of so and so’s referring to O if, in performing A, it was so and so’s intention to make a statement about O. Let’s refer to this sort of reference as “reference*.”
+
+In the sentence, “the name ‘Socrates’ refers to a certain philosopher,” the occurrence of the word “refers” picks out a property of expressions, not of actions. To say that an expression E refers to some object O is to say that, in virtue of containing E, a sentence ipso facto concerns O. “Socrates” refers to Socrates because, in virtue of having the form “...Socrates...,” a sentence says that Socrates has...x...(“Socrates is tall” says that Socrates has the property of being a thing x such that x is tall. “Plato admires Socrates” says that Socrates has the property of being a thing x such that Plato admires x.) Let us refer to this sort of reference as “reference#.”
+
+Some authors have tried to show that reference# was identical with reference* or, at the very least, capable of being understood in terms of it. This is radically absurd. Reference* presupposes reference#. Nobody could refer* to anything unless there were already meaningful expressions and, therefore, referring# terms. In Chapter 4, Sections 5.3.2–5.3.4, it is explained why this is so. (So far as I know, it was John Searle, in his classic (1966) work Speech Acts, who made this important point for the first time in print.)
+
+Referent: the reference of an expression is what it refers to. See “refer.”
+
+Scope: See “modal operator.”`
+    },
+    {
+      id: "section-15",
+      title: "Section 15",
+      content: `Second-order desire: A desire about a desire (e.g., a desire to refrain from acting on one’s desire to have a cigarette).
+
+Self-contradictoriness: Any statement that has the form ‹P and not-P› or that implies a statement of that form is self-contradictory. All self-contradictory statements are false. Anything that entails a self-contradictory statement is false.
+
+Semantic externalism: The doctrine that what our words and sentences mean isn’t determined wholly by what our thoughts are, but also by environmental factors of which we may be unaware.
+
+Semantic rule: A rule that assigns meaning to an expression. It’s a semantic rule of English that “snow” refers to a certain crystalline white substance, and “water” refers to H2O, etc.
+
+At least some semantic rules assign meaning to expression-types, on the basis of which tokens of those types have this or that meaning depending on the circumstances. Thus, the meaning of the word-type “I” doesn’t assign this or that individual to it. “I” per se doesn’t refer to you or me or anyone else. But “I” does have a meaning. That meaning is a rule to the effect that tokens of it refer to the people who produced those tokens. See “expression-type.”
+
+Sentential force: Some sentences are true or false (e.g., “snow is white”). But some are neither true nor false. Imperatives (i.e., orders—e.g., “get out of here”) and interrogatives (i.e., questions—e.g., “what’s a hypotenuse?) are neither true nor false. True or false sentences are known as indicatives, and they therefore differ in respect of force from both interrogatives and imperatives.
+
+Sense vs. reference: “The inventor of bifocals” refers to Benjamin Franklin, and so does “the first postmaster general.” But, even though those expressions co-refer, they have different senses. Although Benjamin Franklin was the first postmaster general, it isn’t in virtue of his having this property that “the inventor of bifocals” refers to him. And although Benjamin Franklin was the inventor of bifocals, it isn’t in virtue of his having this property that “the first postmaster general” refers to him. It is in virtue of his being a unique first postmaster general and a unique inventor of bifocals that Benjamin Franklin is the referent of, respectively, “the first postmaster general” and “the inventor of bifocals.” The sense of an expression is the property that an object
+
+must have to be its referent. So supposing that O is the referent of some expression R, and that it is in virtue of O’s having property P that R refers to O, P is the “sense” of R.
+
+Commentary: Those who hold that definite descriptions are quantifiers, as opposed to referring terms, will reject what was just said. See Chapter 6. See “definite descriptions” and “quantifier.”
+
+Sense-perception: Sight, hearing, touch, taste, smell, and one’s bodily kinesthetic sense (the feeling of resistance one experiences when trying to move objects—this sensory modality involves touch but isn’t identical with it). The two distinguishing features of sense-perception are (i) that it yields knowledge that is (at the personal level of cognition) non-inferential, and (ii) perceptual information varies in real-time with the states of affairs it concerns. See “personal stratum of cognition.”
+
+Sets and classes: A class is simply a collection of some kind—for example, the class of numbers, the class of even numbers, the class of people, the class of people who are taking philosophy 101 this semester, the class of smart people, the class of talented athletes.
+
+The word “set” is sometimes used instead of “class.” We’ll use these terms interchangeably. (Some set-theorists, e.g., Quine (1956), do not do so.)
+
+Commentary: The sets that are of intellectual interest are usually ones whose members have some property in common with one another that nothing else has in common with any of them. So, for example, we talk about the set of whole numbers, the set of people who have survived pancreatic cancer, the set of people who are currently philosophy professors. Let S1, S2, and S3 be these three sets. Every member of S1 has the property of being a whole number and nothing that isn’t a member of S1 has that property. Thus, the property of being a whole number generates S1. The property of being a survivor of pancreatic cancer and the property of being a philosophy professor generate S2 and S3, respectively.
+
+Technically, given any set, there is some property that all and only its members have in common. But oftentimes these properties are very contrived. Let S be the set consisting of Smith and the number two. Everything in S has the property of being identical either with Smith or with the number, and nothing outside of that set has that property. But, of course, we’re usually interested in sets that are generated by explanatorily more robust properties (e.g., the property of being a number).
+
+Additional commentary: Sets ≠ properties: Some have held that sets are with properties. Their argument: “Smith is a person” (i.e., “Smith has the property of being a person”) is equivalent with “Smith is a member of the class of people,” and the same thing mutatis mutandis holds of any statement that attributes any property to anything.
+
+But sets are not properties, and it’s easy to identify the fallacy in the foregoing argument. “Smith is a person” is not equivalent “Smith is a member of the class of people.” Let S be the class of people currently alive, and suppose that both Smith and Jones are members of S. Remember that sets are individuated by their memberships. Thus, S couldn’t possibly exist unless Jones did as well. But Smith could exist and be a person in a world where Brown and, therefore, S failed to exist. So “Smith is a person” is not equivalent with “Smith is a member of S.”
+
+Sets are modally and temporally frozen. Properties are modally and temporally elastic. A given property may have different instances at different times and in different universes. (Some properties are modally frozen—e.g., the property of being an even number. But such properties are not representative of properties in general, and we may disregard them in what follows.) Thus, for any property phi (with the parenthetically noted exceptions) and any set S, ‹x has phi› is not equivalent with ‹x is a member of S.›
+
+Simpliciter: This means without qualification. “There is no such thing as motion simpliciter—one must be moving relative to this or that framework.”
+
+Singular term: Any terms refers to an individual (e.g. “Socrates,” “Shamu”). See “referring term.”
+
+Slingshot-style arguments: Consider the following sentences:
+
+(1) Mozart was a composer.
+
+(2) The class of all things x such that Mozart was a composer and x is self-identical is identical with the class of all things x such that x is self-identical.
+
+(3) The class of all things x such that Bill Clinton was U.S. President in 1997 and x is self-identical is identical with the class of all things x such that x is self-identical.
+
+(4) Bill Clinton was U.S. President in 1997.
+
+Here is the position of those who believe in the cogency of slingshot-style arguments:
+
+(SS) (1) is logically equivalent with (2). Therefore, (1) and (2) must co-refer, supposing that either refers to anything. (It is being assumed, very reasonably, that logically equivalent expressions cannot have different referents.)
+
+(3) is what results when a referring term in (2) is replaced with a co-referring term. (“The class of all things x such that Mozart was a composer and x is self-identical” refers to the class of all self-identical objects, and so too does “the class of all things x such that Bill Clinton was U.S. President in 1997 and x is self-identical.”) Since intersubstituting co-referring terms preserves reference, it follows that (2) and (3) co-refer, supposing that either refers to anything.
+
+(3) is equivalent with (4). Therefore, (3) and (4) must co-refer, supposing that either refers to anything.`
+    },
+    {
+      id: "section-16",
+      title: "Section 16",
+      content: `Therefore, (1) and (4) must co-refer, supposing that they refer to anything.
+
+If the occurrences in (1)–(4) “Mozart was a composer” and “Bill Clinton was U.S. President in 1997” are replaced with occurrences of any two true sentences, the argument that results is cogent. Thus, any two true sentences co-refer, supposing that any true sentence refers to anything. (For the same reason mutatis mutandis, any two false sentences co-refer, supposing that any false sentence refers to anything.)
+
+The property of being true is the one semantically significant thing that (1) and (4) have in common. So, supposing that sentences refer to anything, (1) and (4) must refer to the property of being true, and true sentences must in general be assumed to refer to the property of being true. (For the same reason mutatis mutandis, false sentences must refer to the property of being false.)
+
+In general, a slingshot-style argument is one to the effect that, since logically equivalent expressions can’t have different referents and since intersubstituting co-referring terms preserves truth-value, some class that would seem to comprise several objects (for example, the class of things that are referred by true sentences) in fact only comprises one object (for example, the property of being true).
+
+SS is a poor argument that embodies a spurious understanding of reference, the same being true of every other slingshot-style argument. Suppose for argument’s sake that “the class of all things x such that Mozart was a composer x is self-identical” is functioning as a device of reference. In that case, it’s picking out the class of self-identical objects, and what (2) is saying about it is that it’s identical with itself; in other words, (2), thus interpreted, is saying that:
+
+(2*) the class of self-identical objects is identical with the class of self-identical objects.
+
+But (2*) is not equivalent with (1). Therefore, if the definite descriptions in (1) and (2) are assumed to be referring terms—which is precisely what they are being assumed to be—(2) isn’t equivalent with (1). For the same reason mutatis mutandis, (4) is not equivalent with (3) if “the class of all things x such that Bill Clinton was U.S. President in 1997 and x is self-identical” is taken to be a device of reference.
+
+In order for (2) to be equivalent with (1), the former must be taken to say that:
+
+(2#) there exists a class to which a thing belongs iff Mozart is a composer and that thing is self-identical; and there exists a class to which a thing belongs iff that thing is self-identical; and the first class is identical with the second class.
+
+But if (2) is interpreted in this way, the definite description occurring in it is a quantifier, not a referring term. In which case, (3) is not what result when a referring term is replaced with a co-referring term. (It’s what results when a non-referring term is replaced with a non-referring term.)
+
+So SS is a failure.
+
+Also, it’s obvious that “snow is white” doesn’t co-refer with “the property of being true” (or with “the True”). In virtue of having the form, “...the property of being true...” a sentence is about the property of being true. (“Everything Bill says has the property of being true” says of the property of being true that it is instantiated by everything that Bill says.) But in virtue of having the form “...snow is white...” a sentence is about the proposition that snow is white. (“If snow is white, then snow isn’t green” says that the proposition that snow is white, if true, has the proposition that snow isn’t green as a consequence. Of course, “if snow is white, then snow isn’t green” can, like any other sentence, be interpreted as concerning the property of being true—it can be interpreted as saying that the property of being true is a characteristic of the proposition that snow isn’t green if it’s white. But it isn’t in virtue of it’s containing an occurrence of “snow is white” that “if snow is white, then snow isn’t green” concerns that property.) So unless the concept of reference is warped beyond all recognition—unless the term “reference” is redefined to as to validate this argument—what SS establishes, supposing its premises true, is false. In any case, we’ve seen independently of this that not all of it’s premises are true.
+
+But Donald Davidson took it for granted that SS is cogent. And he argued that, given the (alleged) fact that SS is cogent, it follows that there is only one fact. His argument is simple. Put the expression “the fact that” in front of each of (1)–(4). The same principles that show that (1) and (4) must co-refer also shows that “the fact that Mozart was a composer” co-refers with “the fact that Bill Clinton was U.S. President in 1997).”
+
+Davidson concluded, absurdly, that these two facts are identical—and that, in general, there is only one fact. Having, in his mind, established that there is only one fact, he argued that mental states are not representations. Since there is only one fact, Davidson argued, no two mental states represent different facts. On this basis, Davidson concluded that differences between mental states—between, for example, my perception of the piano in my living room and your perception of the ink-marks in front of you—are not representational differences. Why is this? Because, says Davidson, representations, supposing them to exist, are representations of facts; and, as we’ve just seen, there is only one fact. Therefore, Davidson concludes, my perception of the piano in my living room is representationally just like your perception of these ink-marks. Thus, the differences between those perceptions have nothing to do with any representational differences that there might be between them. Which means that, if there are any such differences, they are innocuous. Which, in its turn, means that either (i) that neither perception represents anything or (ii) that, if either perception does represent something, it is irrelevant to how that perception differs from other perceptions (or mental states of other kinds) and, therefore, to how what perception is. Which, give or take some unimportant nuances, means that neither represents anything.
+
+Davidson’s position (that no mental entity represents anything) is obviously false, and his argument for it fails for the same reason that SS fails. But Davidson’s argument involves a blunder of which SS is innocent. For a mental state to be representational is not for there to be some fact that it represents. It is for that mental state to be to the effect that there exists some fact. Suppose that I hallucinate that there is a pink elephant in my living room. (Assume that, in actuality, there is no such elephant.) My hallucination is representational. It isn’t like a rock. But there is no elephant x such that my hallucination represents some pink elephant x such that x is in my living room. My hallucination is representational in the sense that it is to the effect that that there exists some pink elephant x such that x is in my living room. (See Chapter 1, Section 3.2 for further clarification.)
+
+In his (ironically named) book Facing the Facts, Stephen Neale puts forth what he believes to be an improvement on SS. Neale’s argument involves the following four assumptions:
+
+G1: The sentence “Fa” stands for the same fact as the sentence “a=the unique thing x such that (x = a and Fx).” (In this context, “=” is to be taken to mean “is identical with.”)
+
+G2: Any sentence can be put into subject-predicate form.
+
+G3: What a complex expression refers to is a function of what it’s parts refer to.
+
+G4: Definite descriptions are referring terms. “The even prime” is an expression that picks out the number two.
+
+Assume that for some individuals a and b, and some properties G and F, the following are true: “Fa,” “Gb,” and “a ≠ b”; and suppose that these sentences stand for facts F1, F2, and F3, respectively.
+
+Consider the following seven sentences.
+
+1. Fa. By assumption.`
+    },
+    {
+      id: "section-17",
+      title: "Section 17",
+      content: `2. a ≠ b. By assumption.
+
+3. Gb. By assumption.
+
+4. a = the unique thing x such that (x = a and Fx). Follows from 1, by G1.
+
+5. a = the unique thing x such that (x = a and x ≠ b). Follows from 2, by G2.
+
+6. b = the unique thing x such that (x = b and Gx). Follows from 3, by G1.
+
+7. b = the unique thing x such that (x = b and x ≠ a). Follows from 2, by G1.
+
+1 and 4 stand for the same fact, namely F1. 2, 5, and 7 all stand for the same fact, namely F2. And 3 and 6 stand for the same fact, namely F3. “The unique thing x such that (x = a and Fx)” co-refers with “the unique thing x such that (x = a and x ≠ b)”, since both expression refer to a. Therefore, 5 is what results when the definite description in 4 is replaced with a co-referring definite description. Therefore, 4 and 5 refer to the same fact. Since they refer, respectively, to F1 and F2, it follows that F1 and F2 are the same fact. “The unique thing x such that (x = b and x ≠ a)” co-refers with “the unique thing x such that (x = b and Gx),” since both expressions refer to b. Therefore, 7 is what results when the definite description in 6 is replaced with a co-referring definite description. Therefore, 6 and 7 refer to the same fact. Since they refer, respectively, to F3 and F1, it follows that F3 and F1 are the same fact. Now, if G4 is wrong, then definite descriptions are not referring terms, which case 5 is not what results when the definite descriptions in 4 is replaced with a co-referring expression, and 7 is what not results when the definite description in 6 is replaced with a co-referring expression. But assuming that G4 is right, we’ve established that F1 = F2. Therefore F1 = F2 = F3, and “Fa” therefore co-refers with “Gb” and also with “a ≠ b.” So, assuming that definite descriptions are what they appear to be, viz. referring terms, it follows there is only one fact.
+
+As Neale points out, this result, if it is in fact true, is astonishing. But, as Neale then points out, G2 allows us to go further. Let S and S* be any two distinct statements that are true. (So S and S* needn’t have subject-predicate form.) According to G2, S and be put in subject-predicate form, and so can S*. Given any existing individual a, S can be rendered as “a is an x such that S”; and given any existing individual b, S* can be rendered as “b is an x such that S*.” And once that is granted, it follows, by the foregoing argument, that S and S* stand for the same fact. It follows that, given G1-G4, any two true sentences stand for the same fact.
+
+Evaluating Neale’s argument: The problems with this argument are very similar to the problems with Davidson’s. Consider line 4 of Neale’s argument:
+
+4. a = the unique thing x such that (x = a and Fx).
+
+If this sentence is read attributively (in other words, if the definite descriptions in them are treated as quantifiers, as opposed to referring terms), then it is logically equivalent with
+
+1. Fa,
+
+in which case those two sentences can therefore be seen as standing for the same fact. But if 4 is read referentially (in other words, if the definite descriptions in them are treated as referring terms, as opposed to quantifiers), then 4 stands for the same fact as:
+
+4R: a = a,
+
+in which case 1 and 4 cannot plausibly be seen as standing for the same fact. For exactly similar reasons, 5, 6, and 7 must be read attributively if they can plausibly be regarded as standing for the same facts as, respectively, 2, 3, and 4. In general, G1 is false if 4–7 are read referentially, 4–7 must therefore be read attributively. Bottom line: Neale’s argument fails if 4–7 are read referentially. It also fails, for obvious reasons, if they’re read attributively.
+
+Sorites paradox: Any paradox like the following. Somebody with zero dollars is poor. Giving one dollar to a poor person won’t make him stop being poor. So, no matter how many times you give a dollar to a poor person, he won’t stop being poor. Therefore, a person who has been given $500,000,000 dollars is poor. A sorites paradox always consists of a base-clause (e.g., “a person with zero dollars is poor”), an inductive clause (e.g., “if a person with n dollars is poor, so is a person with n + 1 dollars), and an obviously false conclusion that seems to follow (e.g., “a person with a billion dollars is poor”).”
+
+Commentary: My solution to this paradox: Statements of the form “x is rich” are elliptical for statements of the form “x is rich compared to y,” where y is either some person or some benchmark. When the benchmark is identified, the underlined sentence is seen to be false. If Frank is the person/benchmark in question, and Frank has $1,000,000, then there is a number n (namely, 999,999.7) such that a person with n dollars is not rich and such a person with n dollars is rich.
+
+Special compositionality: A special form of compositionality, which we will refer to as “special compositionality,” concerns reference. According to special compositionality, what a referring term refers to is a function of what its parts refer to. “The author of War and Peace” refers to one person. “The author of Crime and Punishment” refers to someone else. Why do those expressions refer to different people? Because War and Peace doesn’t refer to the same book as Crime and Punishment. This shows that what “The author of War and Peace” refers to depends on, and is thus “a function of,” War and Peace refers to, and it shows the same thing mutatis mutandis to be true of “The author of Crime and Punishment.” Given obvious extensions of this argument, it follows that in general what referring terms refer to depends on what their parts refer to. See “compositionality.”
+
+Speech act: Assertions are speech acts, and so are promises, orders, exhortations, and so on. A rough definition of “speech act” is “any case of somebody’s deliberately uttering or otherwise tokening a sentence.”
+
+A person may produce a burst of noise, and know it to be a sentence, but not thereby have performed a speech act. Knowing that you find loud “s”-sounds completely intolerable, I shout out “snow sometimes symbolizes sorrow” while in your presence. Even though I knew the noises I was making to be a sentence-token, it wasn’t my intention in producing them to token a sentence, and I therefore wasn’t performing a speech act.
+
+Surd: A “surd” is anything that cannot coherently be supposed to exist. Thus, square circles are surds, and so are events that pre-date themselves.
+
+Though pedagogically effective, this definition is logically defective. There exists nothing that cannot possibly exist. (There exists no object x such that x cannot possibly exist. Thus, there is nothing to which, in saying that “surds” are things that cannot possibly exist, we are saying that “surd” refers. (There exists no x such that, in saying that the word “surd” refers to x, we are saying that “surd” refers.)
+
+The word “surd” can be non-defectively defined only in a circuitous manner. For any property phi, the sentence ‹anything having phi is a surd,› means that the laws of logic prohibit phi from being instantiated. (Given that not all sentences containing the word “surd” have the form ‹anything having phi is a surd,› this definition needs fine-tuning. But whereas the problems with our initial definition were substantive, the problems with this definition are merely technical.)
+
+Supervenience: Two organisms that are microphysically exactly alike are also biologically exactly alike. Thus, the microphysical locks the biological into place. Put another way, the biological supervenes on the microphysical.
+
+Two statues that are physically exactly alike are ipso facto aesthetically exactly alike. Thus, the aesthetic supervenes on the physical. Two situations that are physically and psychologically are ipso facol morally exactly alike. Thus, the moral supervenes on the physical and the psychological (taken together).`
+    },
+    {
+      id: "section-18",
+      title: "Section 18",
+      content: `Synthetic knowledge: Knowledge is synthetic when what one knows is given by a synthetic truth. See “synthetic truth.”
+
+Synthetic truth: A statement is synthetic if it isn’t analytic. See “analytic” and “synthetic knowledge.”
+
+Tautology/truism: A tautology (or truism) is a trivially true statement—for example, “there are three feet in a yard” or “Tuesdays come after Mondays” or “there are two weeks in a fortnight.”
+
+Theory of Descriptions: The position, first advocated in 1905 by Bertrand Russell, that definite descriptions are not devices of reference and are instead quantifiers. “The inventor of bifocals” seems to refer to Benjamin Franklin. But “the inventor of bifocals snored” is true iff exactly one thing invented bifocals, and any such snored. “Smith kicked the inventor of bifocals is true iff exactly one thing invented bifocals, and Smith kicked any such thing. What this shows is that, in virtue of containing an occurrence of “the inventor of bifocals,” an expression encodes an existence-claim. This, in its turn, suggests that “the inventor of bifocals,” and by parity of reasoning all other definite descriptions, are quantifiers, not singular terms.
+
+Truth: A true proposition is said to be one that “corresponds to the facts.” But this statement is useless, since the expression “corresponds to the facts” is as obscure as the expression “true.”
+
+Given any proposition, there is some condition that is fulfilled if, and only if, that proposition is true. Conditions may be identified with properties. Therefore, truth may be identified with instantiatedness, and propositions (i.e., the things that have the property of being true) are properties (or, strictly speaking, sets there). See Chapter 3.
+
+Many philosophers (e.g., Ayer, Hempel, Strawson, Wittgenstein) were, at least at certain junctures in their careers, of the view that “truth” (and “true” and other such terms) were meaningless. There is, it was said, no difference between saying “the sentence ‘snow is white’ is true” and “snow is white”; therefore, the words “it is true that” (and “it is a truth that,” and so on) are useless. Wittgenstein was vehement in his advocacy of this viewpoint, which is known as “deflationary” (or the “redundancy”) analysis of truth. The deflationary analysis is false. If “white” meant “black,” but the English language were otherwise unchanged, “snow is white” would be true in a world where snow was black and false in a world where snow was white. So
+
+(1) “snow is white”
+
+is not equivalent with
+
+(2) “the sentence ‘snow is white’ is true.”
+
+(1) makes a statement about snow; it doesn’t say anything about language. (2) makes a statement about language; it doesn’t say anything about snow. (2) concerns the word “snow.” But snow isn’t a word; it’s a substance.
+
+This brings us to next problem with the deflationary analysis. (2) is a true statement. There is no way to make that statement without using the word “true” or some equivalent. If you just say “snow is white,” you are not, as we just say, saying anything about the word “snow.” (What you are saying, in saying “snow is white,” would be true in a world where there were no words, but where snow was white.)
+
+Also, any sentence containing a quantifier contains an occurrence, if only a phonetically unrealized one, of the word “true” or of some equivalent. To say
+
+(SD) “some dolphins can read”
+
+is to say that
+
+(SD) for some dolphin x, the proposition x can read is true.
+
+Truth-value: A true sentence has the truth-value true, and a false sentence has the truth-value false. The truth-values true and false can be thought of as, respectively, the property of being true and the property of being false.
+
+If two sentences are both true or they are both false, they have the same “truth-value.” So “1 + 1 = 2” and “2 + 2 = 4” have the same truth-value—they have truth-value true. And so “1 + 1 = 3” and “2 + 2 = 5” have the same truth-value—the truth-value false.
+
+Universal generalization: A sentence expresses a “universal generalization” if the main connective of that sentence is a universal quantifier. A connective is an expression that, when given a sentence, or open sentence, or ordered n-tuple of (open) sentences, yields a new sentence. Thus “and” is a connective because, when given the pair of sentences (“grass is green,” “snow is white”), it yields the sentence “grass is green and snow is white.” (In what follows, “sentence” will be short for “sentence or open sentence of ordered n-tuple of sentences or open-sentences.”)
+
+Commentary: Many statements that seem to be conditionals are not, and are instead universal generalizations. For example if a thing likes apples, it is friendly, is a universal generalization, not a conditional. The reason: it’s identical with the proposition: all things are such that they are friendly if they like apples. Put another way, it’s identical with: for any x, if x likes apples, x is friendly. Thus, the “main connective” of the sentence “if a thing likes apples, it is friendly” isn’t “if,” and is instead “for any object x”; and for this reason, it’s a universal generalization, not a conditional.
+
+Utilitarianism: The doctrine that an act is morally correct to the extent that it promotes human welfare, and morally incorrect to the extent that it undermines it. See “consequentialism.”
+
+Vagueness: See “ambiguity vs. vagueness.”
+
+Valid: An argument is valid iff the conclusion cannot possibly be false, if premises are true. A valid argument can have false premises. (For example: Premise: All people have feathers. Premise: All things that have feathers drink to excess. Conclusion: All people drink to excess.) A valid argument with true premises is a sound argument. (For example: Premise: JMK has a car. Premise: All cars are motorized vehicles. Conclusion: JMK has a motorized vehicle.)
+
+Validate: See “interpretation.”
+
+Virtue theory: The doctrine composed of the following two assertions: (i) a morally correct life is one in which one flourishes. (ii) One’s own flourishing depends constitutively on one’s having character traits (or “virtues”) that conduce to the flourishing of others.
+
+ENDNOTES`
     }
   ]
 };
