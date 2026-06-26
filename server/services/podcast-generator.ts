@@ -2,13 +2,13 @@ import type { AIModel } from "@shared/schema";
 import OpenAI from "openai";
 import Anthropic from '@anthropic-ai/sdk';
 
-const openai = new OpenAI({
-  apiKey: process.env.OPENAI_API_KEY || process.env.OPENAI_API_KEY_ENV_VAR || "",
-});
+function getOpenAI() {
+  return new OpenAI({ apiKey: process.env.OPENAI_API_KEY || process.env.OPENAI_API_KEY_ENV_VAR || "" });
+}
 
-const anthropic = new Anthropic({
-  apiKey: process.env.ANTHROPIC_API_KEY || process.env.ANTHROPIC_API_KEY_ENV_VAR || "",
-});
+function getAnthropic() {
+  return new Anthropic({ apiKey: process.env.ANTHROPIC_API_KEY || process.env.ANTHROPIC_API_KEY_ENV_VAR || "" });
+}
 
 export async function generatePodcastScript(
   sourceText: string, 
@@ -108,7 +108,7 @@ async function generatePodcastAIResponse(model: AIModel, prompt: string): Promis
 }
 
 async function generateOpenAIPodcastResponse(prompt: string): Promise<string> {
-  const response = await openai.chat.completions.create({
+  const response = await getOpenAI().chat.completions.create({
     model: "gpt-4o",
     messages: [
       { role: "system", content: "You are an expert podcast script writer. Create engaging, conversational content suitable for audio narration. IMPORTANT: Write ONLY the spoken content with no stage directions, music cues, sound effects, or bracketed instructions. Start directly with natural speech suitable for text-to-speech conversion." },
@@ -122,7 +122,7 @@ async function generateOpenAIPodcastResponse(prompt: string): Promise<string> {
 }
 
 async function generateAnthropicPodcastResponse(prompt: string): Promise<string> {
-  const response = await anthropic.messages.create({
+  const response = await getAnthropic().messages.create({
     model: "claude-sonnet-4-20250514",
     system: "You are an expert podcast script writer. Create engaging, conversational content suitable for audio narration. IMPORTANT: Write ONLY the spoken content with no stage directions, music cues, sound effects, or bracketed instructions. Start directly with natural speech suitable for text-to-speech conversion.",
     messages: [{ role: "user", content: prompt }],
