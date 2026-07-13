@@ -1,4 +1,4 @@
-import { chatMessages, instructions, rewrites, quizzes, studyGuides, studentTests, users, sessions, purchases, testResults, podcasts, visits, type ChatMessage, type InsertChatMessage, type Instruction, type InsertInstruction, type Rewrite, type InsertRewrite, type Quiz, type InsertQuiz, type StudyGuide, type InsertStudyGuide, type StudentTest, type InsertStudentTest, type User, type InsertUser, type Session, type InsertSession, type Purchase, type InsertPurchase, type TestResult, type InsertTestResult, type Podcast, type InsertPodcast, type Visit } from "@shared/schema";
+import { chatMessages, instructions, rewrites, quizzes, studyGuides, studentTests, users, sessions, purchases, testResults, podcasts, visits, type ChatMessage, type InsertChatMessage, type Instruction, type InsertInstruction, type Rewrite, type InsertRewrite, type Quiz, type InsertQuiz, type StudyGuide, type InsertStudyGuide, type StudentTest, type InsertStudentTest, type User, type InsertUser, type Session, type InsertSession, type Purchase, type InsertPurchase, type TestResult, type InsertTestResult, type Podcast, type InsertPodcast, type Visit, pageVisits, type PageVisit, type InsertPageVisit } from "@shared/schema";
 import { db } from "./db";
 import { eq, desc, gte } from "drizzle-orm";
 
@@ -32,6 +32,9 @@ export interface IStorage {
   recordVisit(userId: number | null, email: string | null): Promise<void>;
   getVisits(limit: number): Promise<Visit[]>;
   getVisitTimestampsSince(since: Date | null): Promise<Date[]>;
+  recordPageVisit(visit: InsertPageVisit): Promise<void>;
+  getPageVisits(limit: number): Promise<PageVisit[]>;
+  getAllPageVisitData(): Promise<{ ip: string | null; country: string | null; region: string | null; city: string | null; visitedAt: Date }[]>;
   updateUserCredits(userId: number, credits: number): Promise<User | null>;
   updateUserLastLogin(userId: number): Promise<void>;
   deleteUser(userId: number): Promise<void>;
@@ -311,6 +314,31 @@ export class MemStorage implements IStorage {
     return this.visits
       .filter(v => !since || v.visitedAt >= since)
       .map(v => v.visitedAt);
+  }
+
+  private pageVisits: PageVisit[] = [];
+  private currentPageVisitId = 1;
+
+  async recordPageVisit(visit: InsertPageVisit): Promise<void> {
+    this.pageVisits.push({
+      id: this.currentPageVisitId++,
+      ip: visit.ip ?? null,
+      path: visit.path ?? null,
+      userAgent: visit.userAgent ?? null,
+      country: visit.country ?? null,
+      region: visit.region ?? null,
+      city: visit.city ?? null,
+      email: visit.email ?? null,
+      visitedAt: new Date(),
+    });
+  }
+
+  async getPageVisits(limit: number): Promise<PageVisit[]> {
+    return this.pageVisits.slice(-limit).reverse();
+  }
+
+  async getAllPageVisitData(): Promise<{ ip: string | null; country: string | null; region: string | null; city: string | null; visitedAt: Date }[]> {
+    return this.pageVisits.map(v => ({ ip: v.ip, country: v.country, region: v.region, city: v.city, visitedAt: v.visitedAt }));
   }
 
   async updateUserCredits(userId: number, credits: number): Promise<User | null> {
@@ -619,6 +647,24 @@ export class DatabaseStorage implements IStorage {
       ? await db.select({ visitedAt: visits.visitedAt }).from(visits).where(gte(visits.visitedAt, since))
       : await db.select({ visitedAt: visits.visitedAt }).from(visits);
     return rows.map(r => r.visitedAt);
+  }
+
+  async recordPageVisit(visit: InsertPageVisit): Promise<void> {
+    await db.insert(pageVisits).values(visit);
+  }
+
+  async getPageVisits(limit: number): Promise<PageVisit[]> {
+    return await db.select().from(pageVisits).orderBy(desc(pageVisits.visitedAt)).limit(limit);
+  }
+
+  async getAllPageVisitData(): Promise<{ ip: string | null; country: string | null; region: string | null; city: string | null; visitedAt: Date }[]> {
+    return await db.select({
+      ip: pageVisits.ip,
+      country: pageVisits.country,
+      region: pageVisits.region,
+      city: pageVisits.city,
+      visitedAt: pageVisits.visitedAt,
+    }).from(pageVisits);
   }
 
   async updateUserCredits(userId: number, credits: number): Promise<User | null> {

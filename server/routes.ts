@@ -11,6 +11,7 @@ import { generatePDF } from "./services/pdf-generator";
 import { transcribeAudio } from "./services/speech-service";
 import { register, login, createSession, getUserFromSession, canAccessFeature, getPreviewResponse, isAdmin, hashPassword } from "./legacy-auth";
 import { setupAuth, isAdmin as googleIsAdmin } from "./auth";
+import { pageVisitTracker, registerVisitAnalyticsRoutes } from "./visit-tracking";
 import { createPaypalOrder, capturePaypalOrder, loadPaypalDefault, verifyPaypalTransaction } from "./safe-paypal";
 import { isAdmin as isAdminHelper, canAccessFeature as canAccessHelper, getPreviewText } from "./services/auth-helpers";
 import { chatRequestSchema, instructionRequestSchema, rewriteRequestSchema, quizRequestSchema, studyGuideRequestSchema, studentTestRequestSchema, submitTestRequestSchema, podcastRequestSchema, registerRequestSchema, loginRequestSchema, purchaseRequestSchema, type AIModel } from "@shared/schema";
@@ -19,12 +20,16 @@ import multer from "multer";
 declare module 'express-session' {
   interface SessionData {
     userId?: number;
+    adminUnlocked?: boolean;
   }
 }
 
 export async function registerRoutes(app: Express): Promise<Server> {
   // Google OAuth + database-backed session store (canonical auth implementation)
   setupAuth(app);
+
+  // Track every page load (all visitors, with IP geolocation)
+  app.use(pageVisitTracker());
 
   // Hard server-side gate: EVERY app API requires a Google sign-in.
   // (Google auth endpoints are registered inside setupAuth above, so they
@@ -35,6 +40,10 @@ export async function registerRoutes(app: Express): Promise<Server> {
     if (req.isAuthenticated && req.isAuthenticated()) return next();
     return res.status(401).json({ error: "Google sign-in required" });
   });
+
+  // Password-protected Administrative analytics endpoints
+  // (registered after the Google gate: requires sign-in AND the page password)
+  registerVisitAnalyticsRoutes(app);
 
   // Configure multer for audio file uploads
   const upload = multer({ 
