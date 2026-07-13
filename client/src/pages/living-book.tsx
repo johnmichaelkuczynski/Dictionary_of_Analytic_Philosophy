@@ -15,6 +15,7 @@ import StudentTestModal from "@/components/student-test-modal";
 
 import ChunkingModal from "@/components/chunking-modal";
 import AuthModal from "@/components/auth-modal";
+import { GoogleAuth } from "@/components/google-auth";
 import PaymentModal from "@/components/payment-modal";
 import { PodcastModal } from "@/components/podcast-modal";
 
@@ -280,6 +281,9 @@ export default function LivingBook() {
                 selectedModel={selectedModel} 
                 onModelChange={setSelectedModel} 
               />
+
+              {/* Google Sign-In */}
+              <GoogleAuth />
 
               {/* Authentication section - MOBILE RESPONSIVE */}
               {isAuthenticated && user ? (

@@ -9,7 +9,8 @@ import { AzureSpeechService } from "./services/azure-speech";
 import { getFullDocumentContent } from "./services/document-processor";
 import { generatePDF } from "./services/pdf-generator";
 import { transcribeAudio } from "./services/speech-service";
-import { register, login, createSession, getUserFromSession, canAccessFeature, getPreviewResponse, isAdmin, hashPassword } from "./auth";
+import { register, login, createSession, getUserFromSession, canAccessFeature, getPreviewResponse, isAdmin, hashPassword } from "./legacy-auth";
+import { setupAuth } from "./auth";
 import { createPaypalOrder, capturePaypalOrder, loadPaypalDefault, verifyPaypalTransaction } from "./safe-paypal";
 import { isAdmin as isAdminHelper, canAccessFeature as canAccessHelper, getPreviewText } from "./services/auth-helpers";
 import { chatRequestSchema, instructionRequestSchema, rewriteRequestSchema, quizRequestSchema, studyGuideRequestSchema, studentTestRequestSchema, submitTestRequestSchema, podcastRequestSchema, registerRequestSchema, loginRequestSchema, purchaseRequestSchema, type AIModel } from "@shared/schema";
@@ -22,17 +23,8 @@ declare module 'express-session' {
 }
 
 export async function registerRoutes(app: Express): Promise<Server> {
-  // Session configuration
-  app.use(session({
-    secret: process.env.SESSION_SECRET || 'living-book-secret-key',
-    resave: false,
-    saveUninitialized: false,
-    cookie: {
-      secure: false, // Set to true in production with HTTPS
-      httpOnly: true,
-      maxAge: 30 * 24 * 60 * 60 * 1000, // 30 days
-    },
-  }));
+  // Google OAuth + database-backed session store (canonical auth implementation)
+  setupAuth(app);
 
   // Configure multer for audio file uploads
   const upload = multer({ 
@@ -40,10 +32,15 @@ export async function registerRoutes(app: Express): Promise<Server> {
     limits: { fileSize: 10 * 1024 * 1024 } // 10MB limit
   });
 
-  // Helper function to get current user
+  // Helper function to get current user (legacy session or Google/passport session)
   const getCurrentUser = async (req: any) => {
-    if (!req.session?.userId) return null;
-    return await storage.getUserById(req.session.userId);
+    if (req.session?.userId) {
+      return await storage.getUserById(req.session.userId);
+    }
+    if (req.isAuthenticated?.() && req.user) {
+      return await storage.getUserById(req.user.id);
+    }
+    return null;
   };
 
   // Test database connection endpoint

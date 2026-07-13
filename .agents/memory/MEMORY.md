@@ -1,0 +1,1 @@
+- [Drizzle push prompts](drizzle-push-prompts.md) — drizzle-kit push blocks on interactive TUI prompts (e.g. adding unique constraints); piped input fails, apply additive DDL via psql instead.

@@ -1,6 +1,6 @@
-import { chatMessages, instructions, rewrites, quizzes, studyGuides, studentTests, users, sessions, purchases, testResults, podcasts, type ChatMessage, type InsertChatMessage, type Instruction, type InsertInstruction, type Rewrite, type InsertRewrite, type Quiz, type InsertQuiz, type StudyGuide, type InsertStudyGuide, type StudentTest, type InsertStudentTest, type User, type InsertUser, type Session, type InsertSession, type Purchase, type InsertPurchase, type TestResult, type InsertTestResult, type Podcast, type InsertPodcast } from "@shared/schema";
+import { chatMessages, instructions, rewrites, quizzes, studyGuides, studentTests, users, sessions, purchases, testResults, podcasts, visits, type ChatMessage, type InsertChatMessage, type Instruction, type InsertInstruction, type Rewrite, type InsertRewrite, type Quiz, type InsertQuiz, type StudyGuide, type InsertStudyGuide, type StudentTest, type InsertStudentTest, type User, type InsertUser, type Session, type InsertSession, type Purchase, type InsertPurchase, type TestResult, type InsertTestResult, type Podcast, type InsertPodcast, type Visit } from "@shared/schema";
 import { db } from "./db";
-import { eq, desc } from "drizzle-orm";
+import { eq, desc, gte } from "drizzle-orm";
 
 export interface IStorage {
   createChatMessage(message: InsertChatMessage, sessionKey: string): Promise<ChatMessage>;
@@ -25,6 +25,13 @@ export interface IStorage {
   createUser(user: InsertUser): Promise<User>;
   getUserById(id: number): Promise<User | null>;
   getUserByUsername(username: string): Promise<User | null>;
+  getUserByEmail(email: string): Promise<User | null>;
+  getUserByGoogleId(googleId: string): Promise<User | null>;
+  createUserWithGoogle(data: { username: string; googleId: string; email: string | null; displayName: string | null }): Promise<User>;
+  updateUserGoogle(userId: number, data: { googleId?: string; displayName?: string | null }): Promise<User>;
+  recordVisit(userId: number | null, email: string | null): Promise<void>;
+  getVisits(limit: number): Promise<Visit[]>;
+  getVisitTimestampsSince(since: Date | null): Promise<Date[]>;
   updateUserCredits(userId: number, credits: number): Promise<User | null>;
   updateUserLastLogin(userId: number): Promise<void>;
   deleteUser(userId: number): Promise<void>;
@@ -252,6 +259,58 @@ export class MemStorage implements IStorage {
 
   async getUserByUsername(username: string): Promise<User | null> {
     return this.usersByUsername.get(username) || null;
+  }
+
+  async getUserByEmail(email: string): Promise<User | null> {
+    return Array.from(this.users.values()).find(u => u.email === email) || null;
+  }
+
+  async getUserByGoogleId(googleId: string): Promise<User | null> {
+    return Array.from(this.users.values()).find(u => u.googleId === googleId) || null;
+  }
+
+  async createUserWithGoogle(data: { username: string; googleId: string; email: string | null; displayName: string | null }): Promise<User> {
+    const id = this.currentUserId++;
+    const user: User = {
+      id,
+      username: data.username,
+      email: data.email,
+      passwordHash: "",
+      credits: 0,
+      createdAt: new Date(),
+      lastLogin: new Date(),
+      googleId: data.googleId,
+      displayName: data.displayName,
+    };
+    this.users.set(id, user);
+    this.usersByUsername.set(user.username, user);
+    return user;
+  }
+
+  async updateUserGoogle(userId: number, data: { googleId?: string; displayName?: string | null }): Promise<User> {
+    const user = this.users.get(userId);
+    if (!user) throw new Error("User not found");
+    const updatedUser = { ...user, ...data };
+    this.users.set(userId, updatedUser);
+    this.usersByUsername.set(user.username, updatedUser);
+    return updatedUser;
+  }
+
+  private visits: Visit[] = [];
+  private currentVisitId = 1;
+
+  async recordVisit(userId: number | null, email: string | null): Promise<void> {
+    this.visits.push({ id: this.currentVisitId++, userId, email, visitedAt: new Date() });
+  }
+
+  async getVisits(limit: number): Promise<Visit[]> {
+    return this.visits.slice(-limit).reverse();
+  }
+
+  async getVisitTimestampsSince(since: Date | null): Promise<Date[]> {
+    return this.visits
+      .filter(v => !since || v.visitedAt >= since)
+      .map(v => v.visitedAt);
   }
 
   async updateUserCredits(userId: number, credits: number): Promise<User | null> {
@@ -508,6 +567,58 @@ export class DatabaseStorage implements IStorage {
   async getUserByUsername(username: string): Promise<User | null> {
     const [user] = await db.select().from(users).where(eq(users.username, username));
     return user || null;
+  }
+
+  async getUserByEmail(email: string): Promise<User | null> {
+    const [user] = await db.select().from(users).where(eq(users.email, email));
+    return user || null;
+  }
+
+  async getUserByGoogleId(googleId: string): Promise<User | null> {
+    const [user] = await db.select().from(users).where(eq(users.googleId, googleId));
+    return user || null;
+  }
+
+  async createUserWithGoogle(data: { username: string; googleId: string; email: string | null; displayName: string | null }): Promise<User> {
+    // Ensure username uniqueness by appending a suffix if needed
+    let username = data.username;
+    let suffix = 1;
+    while (await this.getUserByUsername(username)) {
+      username = `${data.username}${suffix++}`;
+    }
+    const [user] = await db.insert(users).values({
+      username,
+      email: data.email,
+      passwordHash: "",
+      credits: 0,
+      googleId: data.googleId,
+      displayName: data.displayName,
+      lastLogin: new Date(),
+    }).returning();
+    return user;
+  }
+
+  async updateUserGoogle(userId: number, data: { googleId?: string; displayName?: string | null }): Promise<User> {
+    const [user] = await db.update(users)
+      .set({ ...data, lastLogin: new Date() })
+      .where(eq(users.id, userId))
+      .returning();
+    return user;
+  }
+
+  async recordVisit(userId: number | null, email: string | null): Promise<void> {
+    await db.insert(visits).values({ userId, email });
+  }
+
+  async getVisits(limit: number): Promise<Visit[]> {
+    return await db.select().from(visits).orderBy(desc(visits.visitedAt)).limit(limit);
+  }
+
+  async getVisitTimestampsSince(since: Date | null): Promise<Date[]> {
+    const rows = since
+      ? await db.select({ visitedAt: visits.visitedAt }).from(visits).where(gte(visits.visitedAt, since))
+      : await db.select({ visitedAt: visits.visitedAt }).from(visits);
+    return rows.map(r => r.visitedAt);
   }
 
   async updateUserCredits(userId: number, credits: number): Promise<User | null> {
