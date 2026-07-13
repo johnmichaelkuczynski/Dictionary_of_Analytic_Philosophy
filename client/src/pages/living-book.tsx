@@ -225,7 +225,7 @@ export default function LivingBook() {
                   {bookContent.title}
                 </h1>
                 <a 
-                  href="mailto:zhi@zhicourses.org"
+                  href="mailto:zhi@zhisystems.org"
                   className="text-xs text-blue-600 hover:text-blue-800 hover:underline hidden sm:block"
                 >
                   Contact Us
