@@ -1,1 +1,2 @@
 - [Drizzle push prompts](drizzle-push-prompts.md) — drizzle-kit push blocks on interactive TUI prompts (e.g. adding unique constraints); piped input fails, apply additive DDL via psql instead.
+- [Deployment run command needs NODE_ENV=production](deployment-node-env.md) — without it the built server starts in dev mode and the live site crashes with Internal Server Error.
