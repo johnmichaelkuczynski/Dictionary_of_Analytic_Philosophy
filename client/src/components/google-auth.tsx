@@ -1,8 +1,11 @@
 import { useQuery, useMutation, useQueryClient } from "@tanstack/react-query";
+import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
-import { LogOut } from "lucide-react";
+import { LogOut, BarChart3 } from "lucide-react";
 import { SiGoogle } from "react-icons/si";
 import { useToast } from "@/hooks/use-toast";
+
+const ADMIN_EMAIL = "johnmichaelkuczynski@gmail.com";
 
 interface GoogleUser {
   id: number;
@@ -39,6 +42,9 @@ export function GoogleAuth() {
 
   const isGoogleUser = data?.authenticated && data.user;
 
+  const isAdminUser =
+    isGoogleUser && data!.user!.email?.toLowerCase() === ADMIN_EMAIL;
+
   if (isGoogleUser) {
     return (
       <div className="flex items-center space-x-1 sm:space-x-2 border-l pl-1 sm:pl-2 ml-1 sm:ml-2">
@@ -48,6 +54,19 @@ export function GoogleAuth() {
             <div className="text-xs text-muted-foreground">{data!.user!.email}</div>
           )}
         </div>
+        {isAdminUser && (
+          <Link href="/administrative">
+            <Button
+              variant="outline"
+              size="sm"
+              className="flex items-center space-x-1 whitespace-nowrap"
+              data-testid="link-administrative"
+            >
+              <BarChart3 className="h-4 w-4" />
+              <span className="hidden sm:inline">Administrative</span>
+            </Button>
+          </Link>
+        )}
         <Button
           variant="ghost"
           size="sm"

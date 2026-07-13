@@ -10,7 +10,7 @@ import { getFullDocumentContent } from "./services/document-processor";
 import { generatePDF } from "./services/pdf-generator";
 import { transcribeAudio } from "./services/speech-service";
 import { register, login, createSession, getUserFromSession, canAccessFeature, getPreviewResponse, isAdmin, hashPassword } from "./legacy-auth";
-import { setupAuth } from "./auth";
+import { setupAuth, isAdmin as googleIsAdmin } from "./auth";
 import { createPaypalOrder, capturePaypalOrder, loadPaypalDefault, verifyPaypalTransaction } from "./safe-paypal";
 import { isAdmin as isAdminHelper, canAccessFeature as canAccessHelper, getPreviewText } from "./services/auth-helpers";
 import { chatRequestSchema, instructionRequestSchema, rewriteRequestSchema, quizRequestSchema, studyGuideRequestSchema, studentTestRequestSchema, submitTestRequestSchema, podcastRequestSchema, registerRequestSchema, loginRequestSchema, purchaseRequestSchema, type AIModel } from "@shared/schema";
@@ -25,6 +25,16 @@ declare module 'express-session' {
 export async function registerRoutes(app: Express): Promise<Server> {
   // Google OAuth + database-backed session store (canonical auth implementation)
   setupAuth(app);
+
+  // Hard server-side gate: EVERY app API requires a Google sign-in.
+  // (Google auth endpoints are registered inside setupAuth above, so they
+  // remain reachable. Legacy endpoints like /api/login still exist but are
+  // only reachable AFTER a Google sign-in, preserving the internal credit
+  // flow without opening any anonymous path.)
+  app.use("/api", (req: any, res, next) => {
+    if (req.isAuthenticated && req.isAuthenticated()) return next();
+    return res.status(401).json({ error: "Google sign-in required" });
+  });
 
   // Configure multer for audio file uploads
   const upload = multer({ 
@@ -57,7 +67,7 @@ export async function registerRoutes(app: Express): Promise<Server> {
   });
 
   // Admin reset endpoint
-  app.post("/api/admin-reset", async (req, res) => {
+  app.post("/api/admin-reset", googleIsAdmin, async (req, res) => {
     try {
       const { username } = req.body;
       if (username !== "jmkuczynski") {
