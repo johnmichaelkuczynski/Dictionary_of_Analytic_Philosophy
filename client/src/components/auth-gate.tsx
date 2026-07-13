@@ -3,6 +3,7 @@ import { useQuery } from "@tanstack/react-query";
 import { Button } from "@/components/ui/button";
 import { BookOpen, Loader2 } from "lucide-react";
 import { SiGoogle } from "react-icons/si";
+import { GoogleAuthBar } from "@/components/google-auth";
 
 interface AuthStatus {
   authenticated: boolean;
@@ -67,5 +68,12 @@ export function AuthGate({ children }: { children: ReactNode }) {
     );
   }
 
-  return <>{children}</>;
+  return (
+    <>
+      <div className="sticky top-0 z-[60]">
+        <GoogleAuthBar />
+      </div>
+      {children}
+    </>
+  );
 }

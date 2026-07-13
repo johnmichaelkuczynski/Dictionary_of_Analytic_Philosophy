@@ -15,7 +15,6 @@ import StudentTestModal from "@/components/student-test-modal";
 
 import ChunkingModal from "@/components/chunking-modal";
 import AuthModal from "@/components/auth-modal";
-import { GoogleAuth } from "@/components/google-auth";
 import PaymentModal from "@/components/payment-modal";
 import { PodcastModal } from "@/components/podcast-modal";
 
@@ -215,7 +214,7 @@ export default function LivingBook() {
   return (
     <div className="bg-background text-foreground min-h-screen">
       {/* Header */}
-      <header className="bg-card shadow-sm border-b border-border sticky top-0 z-50">
+      <header className="bg-card shadow-sm border-b border-border sticky top-10 z-50">
         <div className="max-w-7xl mx-auto px-2 sm:px-4 lg:px-8">
           <div className="flex items-center justify-between h-16">
             <div className="flex items-center space-x-1 sm:space-x-3">
@@ -281,9 +280,6 @@ export default function LivingBook() {
                 selectedModel={selectedModel} 
                 onModelChange={setSelectedModel} 
               />
-
-              {/* Google Sign-In */}
-              <GoogleAuth />
 
               {/* Authentication section - MOBILE RESPONSIVE */}
               {isAuthenticated && user ? (
